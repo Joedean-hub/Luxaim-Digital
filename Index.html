@@ -1,0 +1,986 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Luxaim Digital — Full-Stack Development and Graphic Design by Joseph Lucky Timothy.">
+<title>Luxaim Digital | Digital Experiences</title>
+
+<style>
+:root {
+  --navy: #101b2b;
+  --orange: #d99a50;
+  --cream: #f3f0e9;
+  --white: #ffffff;
+  --muted: #aab3c0;
+  --dark: #0b1421;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--navy);
+  color: var(--cream);
+  line-height: 1.7;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  width: min(1120px, 90%);
+  margin: auto;
+}
+
+header {
+  background: rgba(16, 27, 43, 0.97);
+  border-bottom: 1px solid rgba(255,255,255,.08);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav {
+  min-height: 78px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.logo img {
+  width: 45px;
+  height: 45px;
+  object-fit: contain;
+}
+
+.logo span {
+  color: var(--orange);
+}
+
+.nav-links {
+  display: flex;
+  gap: 28px;
+  list-style: none;
+  font-size: 13px;
+}
+
+.nav-links a {
+  color: var(--muted);
+  transition: .3s;
+}
+
+.nav-links a:hover {
+  color: var(--orange);
+}
+
+.menu-btn {
+  display: none;
+  background: none;
+  border: 0;
+  color: white;
+  font-size: 27px;
+  cursor: pointer;
+}
+
+.hero {
+  min-height: 690px;
+  display: flex;
+  align-items: center;
+  padding: 90px 0;
+  background:
+    radial-gradient(circle at 85% 30%, rgba(217,154,80,.12), transparent 35%),
+    linear-gradient(135deg, #101b2b, #0b1421);
+}
+
+.hero-content {
+  display: grid;
+  grid-template-columns: 1.2fr .8fr;
+  align-items: center;
+  gap: 70px;
+}
+
+.eyebrow {
+  color: var(--orange);
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: clamp(42px, 6vw, 72px);
+  line-height: 1.12;
+  margin-bottom: 24px;
+  letter-spacing: -2px;
+}
+
+.hero h1 span {
+  color: var(--orange);
+}
+
+.hero-description {
+  color: var(--muted);
+  font-size: 16px;
+  max-width: 540px;
+  margin-bottom: 32px;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 25px;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: bold;
+  transition: .3s;
+}
+
+.btn-primary {
+  background: var(--orange);
+  color: var(--dark);
+}
+
+.btn-primary:hover {
+  background: #efb66f;
+  transform: translateY(-3px);
+}
+
+.btn-outline {
+  border: 1px solid rgba(255,255,255,.35);
+  color: white;
+}
+
+.btn-outline:hover {
+  border-color: var(--orange);
+  color: var(--orange);
+}
+
+.hero-image {
+  position: relative;
+  max-width: 370px;
+  margin: auto;
+}
+
+.hero-image::before {
+  content: "";
+  position: absolute;
+  inset: -15px 15px 15px -15px;
+  border: 2px solid var(--orange);
+  z-index: 0;
+}
+
+.hero-image img {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 440px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 3px;
+  background: #26364a;
+}
+
+.hero-image .image-caption {
+  position: absolute;
+  z-index: 2;
+  bottom: 20px;
+  left: 20px;
+  background: var(--navy);
+  padding: 10px 16px;
+  font-size: 12px;
+  border-left: 3px solid var(--orange);
+}
+
+.brand-strip {
+  background: var(--cream);
+  color: var(--navy);
+  padding: 25px 0;
+}
+
+.brand-strip .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.brand-strip strong {
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+.brand-strip span {
+  color: #687384;
+  font-size: 12px;
+}
+
+section {
+  padding: 100px 0;
+}
+
+.section-heading {
+  margin-bottom: 50px;
+}
+
+.section-heading .eyebrow {
+  margin-bottom: 12px;
+}
+
+.section-heading h2 {
+  font-size: clamp(32px, 4vw, 46px);
+  line-height: 1.2;
+}
+
+.section-heading h2 span {
+  color: var(--orange);
+}
+
+.section-heading p {
+  color: var(--muted);
+  max-width: 580px;
+  margin-top: 16px;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: .85fr 1.15fr;
+  gap: 70px;
+  align-items: center;
+}
+
+.about-photo {
+  background: #26364a;
+  padding: 12px;
+}
+
+.about-photo img {
+  width: 100%;
+  height: 440px;
+  object-fit: cover;
+}
+
+.about-text h3 {
+  font-size: 28px;
+  margin-bottom: 18px;
+}
+
+.about-text p {
+  color: var(--muted);
+  margin-bottom: 18px;
+}
+
+.about-details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-top: 28px;
+}
+
+.detail {
+  border-left: 2px solid var(--orange);
+  padding-left: 14px;
+}
+
+.detail strong {
+  display: block;
+  font-size: 13px;
+}
+
+.detail span {
+  color: var(--muted);
+  font-size: 12px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <a href="#home" class="logo">
+        <img src="logo.png" alt="Luxaim Digital logo">
+        <div>LUXAIM <span>DIGITAL</span></div>
+      </a>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="container hero-content">
+    <div>
+      <p class="eyebrow">Welcome to Luxaim Digital</p>
+      <h1>We turn ideas into <span>digital experiences.</span></h1>
+      <p class="hero-description">
+        I'm Joseph Lucky Timothy, a Full-Stack Developer and Graphic Designer
+        passionate about building meaningful digital experiences through
+        technology, creativity and continuous learning.
+      </p>
+
+      <div class="buttons">
+        <a href="#portfolio" class="btn btn-primary">Explore My Work</a>
+        <a href="#contact" class="btn btn-outline">Let's Connect</a>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img src="joseph.jpg" alt="Joseph Lucky Timothy">
+      <div class="image-caption">Joseph Lucky Timothy · Founder</div>
+    </div>
+  </div>
+</section>
+
+<div class="brand-strip">
+  <div class="container">
+    <strong>CREATIVITY</strong>
+    <span>Design with purpose</span>
+    <strong>TECHNOLOGY</strong>
+    <span>Build with intention</span>
+    <strong>INNOVATION</strong>
+    <span>Grow through ideas</span>
+  </div>
+</div>
+
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-photo">
+        <img src="joseph.jpg" alt="Joseph Lucky Timothy portrait">
+      </div>
+
+      <div class="about-text">
+        <div class="section-heading">
+          <p class="eyebrow">A little about me</p>
+          <h2>Technology meets <span>creativity.</span></h2>
+        </div>
+
+        <h3>Hello, I'm Joseph.</h3>
+
+        <p>
+          I'm a technology enthusiast with a background in Computer Science,
+          full-stack development training and graphic design. I enjoy
+          exploring how technology can solve everyday problems and how
+          thoughtful design can make digital experiences more engaging.
+        </p>
+
+        <p>
+          My journey is built around curiosity, discipline and the willingness
+          to keep learning. I'm continuously developing my technical and
+          creative skills while working towards building solutions that
+          combine functionality with visual appeal.
+        </p>
+
+        <div class="about-details">
+          <div class="detail">
+            <strong>Based in</strong>
+            <span>Nigeria</span>
+          </div>
+          <div class="detail">
+            <strong>Focus</strong>
+            <span>Development & Design</span>
+          </div>
+          <div class="detail">
+            <strong>Education</strong>
+            <span>OND Computer Science</span>
+          </div>
+          <div class="detail">
+            <strong>Brand</strong>
+            <span>Luxaim Digital</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ADD THIS PART DIRECTLY AFTER PART 1'S ABOUT SECTION.
+For a valid combined file, remove the closing </main>, </body>, and </html>
+from the end of Part 1 before adding this continuation. -->
+
+<style>
+.services {
+  background: #0b1421;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.service-card {
+  padding: 32px;
+  background: #152338;
+  border: 1px solid rgba(255,255,255,.07);
+  transition: .3s;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--orange);
+}
+
+.service-number {
+  color: var(--orange);
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+.service-card h3 {
+  margin: 22px 0 12px;
+  font-size: 21px;
+}
+
+.service-card p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+.skill {
+  padding: 20px;
+  background: #152338;
+  border-bottom: 2px solid var(--orange);
+  text-align: center;
+  font-size: 14px;
+}
+
+.skills-note {
+  color: var(--muted);
+  margin-top: 25px;
+  font-size: 13px;
+}
+
+.portfolio {
+  background: #0b1421;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.project-card {
+  background: #152338;
+  overflow: hidden;
+}
+
+.project-card img {
+  width: 100%;
+  height: 270px;
+  object-fit: cover;
+  background: #26364a;
+}
+
+.project-info {
+  padding: 24px;
+}
+
+.project-info small {
+  color: var(--orange);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.project-info h3 {
+  margin: 10px 0;
+  font-size: 21px;
+}
+
+.project-info p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.project-note {
+  color: var(--muted);
+  font-size: 12px;
+  margin-top: 25px;
+}
+
+.journey-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+}
+
+.journey-item {
+  padding: 0 0 25px 22px;
+  border-left: 2px solid var(--orange);
+  margin-bottom: 25px;
+}
+
+.journey-item small {
+  color: var(--orange);
+  letter-spacing: 1px;
+}
+
+.journey-item h3 {
+  margin: 8px 0;
+  font-size: 19px;
+}
+
+.journey-item p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.contact {
+  background: #0b1421;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+}
+
+.contact-intro {
+  color: var(--muted);
+  margin-top: 18px;
+}
+
+.contact-detail {
+  padding: 17px 0;
+  border-bottom: 1px solid rgba(255,255,255,.1);
+}
+
+.contact-detail small {
+  color: var(--orange);
+  display: block;
+  margin-bottom: 5px;
+  letter-spacing: 1px;
+}
+
+.contact-detail a,
+.contact-detail span {
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+
+.contact-panel {
+  padding: 35px;
+  background: #152338;
+}
+
+.contact-panel h3 {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.contact-panel p {
+  color: var(--muted);
+  margin-bottom: 25px;
+}
+
+footer {
+  padding: 30px 0;
+  background: #080f19;
+  border-top: 1px solid rgba(255,255,255,.08);
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.footer-content p {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.footer-brand {
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.footer-brand span {
+  color: var(--orange);
+}
+
+@media(max-width: 800px) {
+  .hero-content,
+  .about-grid,
+  .contact-grid,
+  .journey-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 70px 0;
+  }
+
+  .hero-content {
+    gap: 55px;
+  }
+
+  .hero-image {
+    width: 80%;
+  }
+
+  .about-grid {
+    gap: 35px;
+  }
+
+  .service-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 78px;
+    left: 0;
+    right: 0;
+    background: #101b2b;
+    padding: 25px 5%;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+}
+
+@media(max-width: 520px) {
+  section {
+    padding: 70px 0;
+  }
+
+  .hero h1 {
+    letter-spacing: -1px;
+  }
+
+  .hero-image {
+    width: 90%;
+  }
+
+  .hero-image img {
+    height: 350px;
+  }
+
+  .service-grid,
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .brand-strip .container {
+    justify-content: flex-start;
+  }
+
+  .about-details {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .contact-panel {
+    padding: 25px;
+  }
+}
+</style>
+
+<section class="services" id="services">
+  <div class="container">
+    <div class="section-heading">
+      <p class="eyebrow">What I do</p>
+      <h2>Services & <span>Capabilities</span></h2>
+      <p>Combining technical thinking and creative execution to bring ideas to life.</p>
+    </div>
+
+    <div class="service-grid">
+      <article class="service-card">
+        <span class="service-number">01 / DEVELOPMENT</span>
+        <h3>Web Development</h3>
+        <p>Building responsive web experiences with a focus on usability, structure and functionality.</p>
+      </article>
+
+      <article class="service-card">
+        <span class="service-number">02 / DESIGN</span>
+        <h3>Graphic Design</h3>
+        <p>Creating visual concepts and digital designs that communicate ideas with clarity and purpose.</p>
+      </article>
+
+      <article class="service-card">
+        <span class="service-number">03 / DIGITAL</span>
+        <h3>Digital Solutions</h3>
+        <p>Exploring practical technology solutions that help individuals and businesses establish a stronger digital presence.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="container">
+    <div class="section-heading">
+      <p class="eyebrow">My toolkit</p>
+      <h2>Technical <span>Skills</span></h2>
+      <p>Technologies and creative tools I have worked with and continue to develop.</p>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skill">HTML5</div>
+      <div class="skill">CSS3</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">Bootstrap</div>
+      <div class="skill">React</div>
+      <div class="skill">Node.js</div>
+      <div class="skill">PHP</div>
+      <div class="skill">MySQL</div>
+      <div class="skill">MongoDB</div>
+      <div class="skill">PostgreSQL</div>
+      <div class="skill">Git & GitHub</div>
+      <div class="skill">CorelDRAW</div>
+      <div class="skill">Photoshop</div>
+      <div class="skill">Canva</div>
+      <div class="skill">Microsoft Office</div>
+      <div class="skill">Acode</div>
+    </div>
+
+    <p class="skills-note">
+      My skills are continuously evolving through practice, learning and hands-on development.
+    </p>
+  </div>
+</section>
+
+<section class="portfolio" id="portfolio">
+  <div class="container">
+    <div class="section-heading">
+      <p class="eyebrow">Selected visuals</p>
+      <h2>Creative <span>Showcase</span></h2>
+      <p>A visual space for design exploration, development concepts and future projects.</p>
+    </div>
+
+    <div class="project-grid">
+      <article class="project-card">
+        <img src="images/design-01.jpg" alt="Graphic design visual reference">
+        <div class="project-info">
+          <small>Graphic Design</small>
+          <h3>Visual Design Exploration</h3>
+          <p>A visual reference for creative direction, layout and graphic design inspiration.</p>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <img src="images/design-02.jpg" alt="Creative design visual reference">
+        <div class="project-info">
+          <small>Creative Direction</small>
+          <h3>Creative Concepts</h3>
+          <p>Exploring visual communication, composition and modern design presentation.</p>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <img src="images/website-01.jpg" alt="Website design visual reference">
+        <div class="project-info">
+          <small>Web Development</small>
+          <h3>Web Experience Inspiration</h3>
+          <p>A visual reference for responsive website layouts and digital experiences.</p>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <img src="images/website-02.jpg" alt="Digital interface visual reference">
+        <div class="project-info">
+          <small>Digital Interfaces</small>
+          <h3>Interface Exploration</h3>
+          <p>Exploring the relationship between functionality, usability and visual presentation.</p>
+        </div>
+      </article>
+    </div>
+
+    <p class="project-note">
+      Note: These images are visual references, not representations of completed client projects.
+      Original projects can be added as the portfolio grows.
+    </p>
+  </div>
+</section>
+
+<section id="journey">
+  <div class="container">
+    <div class="section-heading">
+      <p class="eyebrow">My background</p>
+      <h2>Education & <span>Experience</span></h2>
+      <p>The experiences and learning opportunities contributing to my professional journey.</p>
+    </div>
+
+    <div class="journey-grid">
+      <div>
+        <h3 style="margin-bottom:28px;">Education & Training</h3>
+
+        <div class="journey-item">
+          <small>2022 – 2024</small>
+          <h3>OND, Computer Science</h3>
+          <p>Nuhu Bamalli Polytechnic, Kaduna State.</p>
+        </div>
+
+        <div class="journey-item">
+          <small>SEPTEMBER – DECEMBER 2025</small>
+          <h3>Full-Stack Development Training</h3>
+          <p>Techvantage, Abuja — practical learning in web development and graphic design.</p>
+        </div>
+
+        <div class="journey-item">
+          <small>AUGUST 2023</small>
+          <h3>Database Management Systems</h3>
+          <p>Khemsafe Institute.</p>
+        </div>
+      </div>
+
+      <div>
+        <h3 style="margin-bottom:28px;">Professional Experience</h3>
+
+        <div class="journey-item">
+          <small>CURRENT ROLE</small>
+          <h3>Maureb Event Centre</h3>
+          <p>
+            Responsibilities include CCTV monitoring, facility oversight,
+            building operations and management support.
+          </p>
+        </div>
+
+        <div class="journey-item">
+          <small>CONTINUOUS DEVELOPMENT</small>
+          <h3>Independent Learning & Practice</h3>
+          <p>
+            Developing practical skills in web technologies, databases,
+            graphic design and digital solutions through continued learning.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="contact-grid">
+      <div>
+        <div class="section-heading">
+          <p class="eyebrow">Let's connect</p>
+          <h2>Have an idea? Let's make it <span>happen.</span></h2>
+        </div>
+
+        <p class="contact-intro">
+          I'm open to meaningful conversations, opportunities,
+          collaborations and projects that encourage creativity,
+          learning and growth.
+        </p>
+
+        <div class="contact-detail">
+          <small>EMAIL</small>
+          <a href="mailto:josephaimuan@yahoo.com">josephaimuan@yahoo.com</a>
+        </div>
+
+        <div class="contact-detail">
+          <small>LOCATION</small>
+          <span>Nigeria</span>
+        </div>
+      </div>
+
+      <div class="contact-panel">
+        <h3>Let's start a conversation.</h3>
+        <p>
+          Whether you have a project in mind, an opportunity to discuss
+          or simply want to connect, I'd be glad to hear from you.
+        </p>
+        <a class="btn btn-primary"
+           href="mailto:josephaimuan@yahoo.com?subject=Hello%20Luxaim%20Digital">
+          Send Me an Email
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container footer-content">
+    <div class="footer-brand">LUXAIM <span>DIGITAL</span></div>
+    <p>© <span id="year"></span> Luxaim Digital. Built with purpose.</p>
+    <p>Joseph Lucky Timothy</p>
+  </div>
+</footer>
+
+<script>
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", function () {
+  navLinks.classList.toggle("active");
+});
+
+document.querySelectorAll(".nav-links a").forEach(function (link) {
+  link.addEventListener("click", function () {
+    navLinks.classList.remove("active");
+  });
+});
+
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
