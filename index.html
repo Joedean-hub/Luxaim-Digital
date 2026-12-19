@@ -655,87 +655,35 @@ footer {
 
 
 
-/* TIMUVERSE */
-.timuverse-section {
-  background: linear-gradient(180deg, rgba(217,154,80,.045), transparent 42%);
-  border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
-}
-.timuverse-title-row {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 25px;
-}
-.timuverse-title-row .section-intro { margin-bottom: 32px; }
-.timuverse-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  color: var(--orange);
-  border: 1px solid rgba(217,154,80,.28);
-  border-radius: 30px;
-  padding: 9px 13px;
-  font: 10px 'DM Mono', monospace;
-  white-space: nowrap;
-}
-.timuverse-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
-}
-.timu-card {
-  min-height: 215px;
-  padding: 25px;
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: 12px;
-  transition: transform .25s, border-color .25s;
-}
-.timu-card:hover { transform: translateY(-5px); border-color: rgba(217,154,80,.55); }
-.timu-icon {
-  width: 43px;
-  height: 43px;
-  display: grid;
-  place-items: center;
-  margin-bottom: 18px;
-  color: var(--orange);
-  background: rgba(217,154,80,.1);
-  border-radius: 10px;
-}
-.timu-card h3 { font-size: 18px; margin-bottom: 8px; }
-.timu-card p { color: var(--muted); font-size: 13px; line-height: 1.7; }
-.timu-card-join { background: linear-gradient(145deg, #20334a, #17263a); }
-.timu-card-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  margin-top: 15px;
-  color: var(--orange);
-  font-size: 12px;
-  font-weight: 700;
-}
-.timuverse-cta {
+/* TIMUVERSE HOMEPAGE INVITATION — links to its dedicated page */
+.timuverse-invite { padding: 30px 0 10px; }
+.timuverse-invite-card {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 25px;
-  margin-top: 24px;
-  padding: 27px 30px;
-  border: 1px solid rgba(217,154,80,.24);
-  border-radius: 12px;
-  background: rgba(217,154,80,.06);
+  gap: 20px;
+  padding: 24px 27px;
+  border: 1px solid rgba(217,154,80,.25);
+  border-radius: 13px;
+  background: linear-gradient(110deg, rgba(217,154,80,.09), rgba(23,38,58,.92) 48%, rgba(29,48,72,.72));
+  transition: transform .22s ease, border-color .22s ease, background .22s ease;
 }
-.timuverse-cta .mono { color: var(--orange); font-size: 10px; letter-spacing: 1.5px; margin-bottom: 7px; }
-.timuverse-cta h3 { font-size: clamp(18px, 2.5vw, 25px); }
-@media (max-width: 850px) {
-  .timuverse-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .timuverse-title-row { flex-direction: column; gap: 0; }
+.timuverse-invite-card:hover { transform: translateY(-3px); border-color: rgba(217,154,80,.58); }
+.timuverse-invite-mark {
+  width: 48px; height: 48px; flex: 0 0 48px; display: grid; place-items: center;
+  border-radius: 12px; color: var(--orange); background: rgba(217,154,80,.13);
 }
+.timuverse-invite-copy { display: flex; flex: 1; flex-direction: column; min-width: 0; }
+.timuverse-invite-label { color: var(--orange); font: 10px 'DM Mono', monospace; letter-spacing: 1.5px; margin-bottom: 3px; }
+.timuverse-invite-copy strong { font-size: clamp(18px, 2.4vw, 24px); line-height: 1.25; }
+.timuverse-invite-description { color: var(--muted); font-size: 12px; margin-top: 5px; }
+.timuverse-invite-action { display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; color: var(--orange); font-size: 12px; font-weight: 700; }
 @media (max-width: 650px) {
-  .timuverse-grid { grid-template-columns: 1fr; }
-  .timu-card { min-height: auto; }
-  .timuverse-cta { align-items: flex-start; flex-direction: column; padding: 24px 20px; }
+  .timuverse-invite { padding: 20px 0 0; }
+  .timuverse-invite-card { align-items: flex-start; flex-wrap: wrap; gap: 13px; padding: 20px; }
+  .timuverse-invite-mark { width: 42px; height: 42px; flex-basis: 42px; }
+  .timuverse-invite-copy { flex-basis: calc(100% - 58px); }
+  .timuverse-invite-description { font-size: 11px; }
+  .timuverse-invite-action { margin-left: 55px; }
 }
 
 /* ANIMATION */
@@ -845,11 +793,11 @@ footer {
 
     <ul class="nav-links" id="navLinks">
       <li><a href="#home">Home</a></li>
-      <li><a href="#timuverse">Timuverse</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#skills">Skills</a></li>
       <li><a href="#experience">Experience</a></li>
       <li><a href="#projects">Projects</a></li>
+      <li><a href="timuverse.html">Timuverse</a></li>
       <li><a href="Joseph-Lucky-Timothy-CV-Updated.pdf" download><i data-lucide="file-down"></i> Download CV</a></li>
       <li><a href="#contact" class="nav-contact">Let's talk</a></li>
     </ul>
@@ -920,61 +868,18 @@ footer {
 </section>
 
 
-<!-- TIMUVERSE CONNECTION PLATFORM -->
-<section class="section timuverse-section" id="timuverse">
+<!-- TIMUVERSE LINK — standalone discovery platform -->
+<section class="timuverse-invite" aria-label="Explore Timuverse">
   <div class="container">
-    <div class="timuverse-heading reveal">
-      <p class="section-label">A NEW WAY TO CONNECT / BY LUXAIM DIGITAL</p>
-      <div class="timuverse-title-row">
-        <div>
-          <h2 class="section-title">Meet <span class="accent">Timuverse.</span></h2>
-          <p class="section-intro">Whatever you're looking for, there's someone out there who can help. Timuverse is our growing vision for bringing people, products, services and opportunities closer together.</p>
-        </div>
-        <span class="timuverse-badge"><i data-lucide="sparkles"></i> THE CONNECTION STARTS HERE</span>
-      </div>
-    </div>
-
-    <div class="timuverse-grid">
-      <article class="timu-card reveal">
-        <span class="timu-icon"><i data-lucide="shopping-bag"></i></span>
-        <h3>Products</h3>
-        <p>Discover products, find sellers and connect with people offering what you need.</p>
-      </article>
-      <article class="timu-card reveal">
-        <span class="timu-icon"><i data-lucide="wrench"></i></span>
-        <h3>Services</h3>
-        <p>Find service providers for everyday needs, projects and specialist jobs.</p>
-      </article>
-      <article class="timu-card reveal">
-        <span class="timu-icon"><i data-lucide="users"></i></span>
-        <h3>Professionals</h3>
-        <p>Connect with skilled people, creatives, experts and independent professionals.</p>
-      </article>
-      <article class="timu-card reveal">
-        <span class="timu-icon"><i data-lucide="building-2"></i></span>
-        <h3>Businesses</h3>
-        <p>Explore businesses and help the right customers discover what they offer.</p>
-      </article>
-      <article class="timu-card reveal">
-        <span class="timu-icon"><i data-lucide="briefcase-business"></i></span>
-        <h3>Opportunities</h3>
-        <p>Make room for jobs, collaborations, partnerships and new possibilities.</p>
-      </article>
-      <article class="timu-card timu-card-join reveal">
-        <span class="timu-icon"><i data-lucide="plus"></i></span>
-        <h3>List what you offer</h3>
-        <p>Have a product, service or business? Get in touch as we shape the Timuverse community.</p>
-        <a class="timu-card-link" href="https://wa.me/2349038784873?text=Hello%20Luxaim%20Digital%2C%20I%27m%20interested%20in%20being%20part%20of%20Timuverse." target="_blank" rel="noopener">Join the early community <i data-lucide="arrow-up-right"></i></a>
-      </article>
-    </div>
-
-    <div class="timuverse-cta reveal">
-      <div>
-        <p class="mono">DISCOVER · CONNECT · GROW</p>
-        <h3>One connection can open up a world of possibilities.</h3>
-      </div>
-      <a class="btn btn-primary" href="https://wa.me/2349038784873?text=Hello%20Luxaim%20Digital%2C%20I%27d%20like%20to%20know%20more%20about%20Timuverse." target="_blank" rel="noopener">Explore Timuverse <i data-lucide="arrow-up-right"></i></a>
-    </div>
+    <a class="timuverse-invite-card reveal" href="timuverse.html">
+      <span class="timuverse-invite-mark" aria-hidden="true"><i data-lucide="compass"></i></span>
+      <span class="timuverse-invite-copy">
+        <span class="timuverse-invite-label">LOOKING FOR SOMETHING ELSE?</span>
+        <strong>Timuverse has you covered.</strong>
+        <span class="timuverse-invite-description">Discover businesses, products, services, professionals and opportunities — all in one place.</span>
+      </span>
+      <span class="timuverse-invite-action">Explore Timuverse <i data-lucide="arrow-up-right"></i></span>
+    </a>
   </div>
 </section>
 
@@ -1349,6 +1254,8 @@ const observer = new IntersectionObserver(entries => {
 document.querySelectorAll(".reveal").forEach(element => {
   observer.observe(element);
 });
+
+
 
 // Render Lucide icons
 lucide.createIcons();
