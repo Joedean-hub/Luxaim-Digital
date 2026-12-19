@@ -5,12 +5,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#101b2b">
-<meta name="description" content="Luxaim Digital — Joseph Lucky Timothy, Full-Stack Developer and Graphic Designer based in Abuja, Nigeria.">
-<title>Luxaim Digital | Joseph Lucky Timothy</title>
+<meta name="description" content="Luxaim Digital creates modern digital experiences through web development, design and creative technology.">
+<title>Luxaim Digital | Digital Experiences</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/lucide@latest"></script>
 
 <style>
 :root {
@@ -398,9 +399,21 @@ header {
 }
 
 .skill-icon {
-  font-size: 25px;
+  color: var(--orange);
   margin-bottom: 14px;
 }
+
+.skill-icon svg { width: 27px; height: 27px; stroke-width: 1.8; }
+.btn svg, .contact-details svg, .whatsapp-float svg, .menu-btn svg { width: 17px; height: 17px; }
+.whatsapp-float svg { width: 25px; height: 25px; }
+.menu-btn { line-height: 0; }
+.about-grid { grid-template-columns: 1fr; }
+.about-text { max-width: 760px; margin: 0 auto; text-align: center; }
+.about-text .section-label { text-align: center; }
+.about-text .section-title { text-align: center; }
+.about-text p { max-width: 680px; margin-left: auto; margin-right: auto; }
+.about-facts { display: none; }
+.cv-callout { margin-top: 28px; display: flex; justify-content: center; }
 
 .skill-card h3 {
   font-size: 17px;
@@ -610,6 +623,36 @@ footer {
   transform: scale(1.1);
 }
 
+
+/* JOURNEY HIGHLIGHTS */
+.journey-highlights {
+  padding: 25px 0 55px;
+}
+.journey-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+.journey-card {
+  background: var(--card, rgba(255,255,255,.035));
+  border: 1px solid var(--border, rgba(255,255,255,.1));
+  border-radius: 14px;
+  padding: 25px;
+}
+.journey-number {
+  display: block;
+  color: var(--accent);
+  font-size: clamp(25px, 3vw, 36px);
+  font-weight: 700;
+  letter-spacing: -1.5px;
+  margin-bottom: 9px;
+}
+.journey-card h3 { font-size: 16px; margin-bottom: 7px; }
+.journey-card p { color: var(--muted); font-size: 13px; line-height: 1.7; }
+@media (max-width: 650px) {
+  .journey-grid { grid-template-columns: 1fr; }
+}
+
 /* ANIMATION */
 
 .reveal {
@@ -713,7 +756,7 @@ footer {
       <span>LUXAIM<span class="accent">.</span></span>
     </a>
 
-    <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false"><i data-lucide="menu"></i></button>
 
     <ul class="nav-links" id="navLinks">
       <li><a href="#home">Home</a></li>
@@ -721,7 +764,8 @@ footer {
       <li><a href="#skills">Skills</a></li>
       <li><a href="#experience">Experience</a></li>
       <li><a href="#projects">Projects</a></li>
-      <li><a href="#contact" class="nav-contact">Let's talk ↗</a></li>
+      <li><a href="Joseph-Lucky-Timothy-CV-Updated.pdf" download><i data-lucide="file-down"></i> Download CV</a></li>
+      <li><a href="#contact" class="nav-contact">Let's talk</a></li>
     </ul>
   </div>
 </header>
@@ -738,7 +782,7 @@ footer {
         OPEN TO OPPORTUNITIES
       </div>
 
-      <p class="section-label">HELLO, WORLD! I'M JOSEPH.</p>
+      <p class="section-label">WELCOME TO LUXAIM DIGITAL</p>
 
       <h1>
         Building ideas into
@@ -746,18 +790,17 @@ footer {
       </h1>
 
       <p class="hero-description">
-        I'm Joseph Lucky Timothy, a Full-Stack Developer and Graphic Designer.
-        I bring technology and creativity together to create useful,
-        thoughtful and engaging digital experiences.
+        A creative technology brand building modern websites, digital products
+        and visual identities that help ideas connect with people.
       </p>
 
       <div class="hero-buttons">
-        <a href="#projects" class="btn btn-primary">Explore my work ↗</a>
-        <a href="https://wa.me/2349038784873" target="_blank" rel="noopener" class="btn btn-outline">Let's connect</a>
+        <a href="#projects" class="btn btn-primary">Explore our work <i data-lucide="arrow-up-right"></i></a>
+        <a href="Joseph-Lucky-Timothy-CV-Updated.pdf" download class="btn btn-outline"><i data-lucide="download"></i> Download CV</a>
       </div>
 
       <p class="mono" style="color:var(--muted);font-size:11px;margin-top:25px;">
-        <span class="accent">LOCATION:</span> ABUJA, NIGERIA 🇳🇬
+        <span class="accent">FOCUS:</span> DEVELOPMENT · DESIGN · DIGITAL INNOVATION
       </p>
     </div>
 
@@ -766,22 +809,20 @@ footer {
         <span class="terminal-circle"></span>
         <span class="terminal-circle"></span>
         <span class="terminal-circle"></span>
-        <span style="margin-left:8px;">joseph@luxaim: ~/profile</span>
+        <span style="margin-left:8px;">luxaim: ~/digital</span>
       </div>
 
       <div class="terminal-content">
-        <div class="comment">// A little introduction</div>
-        <div><span class="key">const</span> <span class="plain">developer</span> = {</div>
-        <div>&nbsp;&nbsp;<span class="key">name:</span> <span class="value">"Joseph Lucky Timothy"</span>,</div>
-        <div>&nbsp;&nbsp;<span class="key">brand:</span> <span class="value">"Luxaim Digital"</span>,</div>
-        <div>&nbsp;&nbsp;<span class="key">role:</span> <span class="value">"Full-Stack Developer"</span>,</div>
-        <div>&nbsp;&nbsp;<span class="key">creative:</span> <span class="value">"Graphic Designer"</span>,</div>
-        <div>&nbsp;&nbsp;<span class="key">location:</span> <span class="value">"Abuja, Nigeria"</span>,</div>
-        <div>&nbsp;&nbsp;<span class="key">mindset:</span> <span class="value">"Always learning"</span></div>
+        <div class="comment">// What we do</div>
+        <div><span class="key">const</span> <span class="plain">luxaim</span> = {</div>
+        <div>&nbsp;&nbsp;<span class="key">focus:</span> <span class="value">"Digital experiences"</span>,</div>
+        <div>&nbsp;&nbsp;<span class="key">services:</span> <span class="value">["Web", "Design", "Technology"]</span>,</div>
+        <div>&nbsp;&nbsp;<span class="key">approach:</span> <span class="value">"Creative + practical"</span>,</div>
+        <div>&nbsp;&nbsp;<span class="key">mindset:</span> <span class="value">"Always improving"</span></div>
         <div>};</div>
         <br>
-        <div class="comment">// Turning imagination into reality.</div>
-        <div><span class="key">developer</span>.<span class="plain">create</span>(); <span class="value">✓</span></div>
+        <div class="comment">// Ideas into digital experiences.</div>
+        <div><span class="key">luxaim</span>.<span class="plain">build</span>(); <span class="value">✓</span></div>
       </div>
 
       <div class="terminal-footer">
@@ -789,6 +830,30 @@ footer {
       </div>
     </div>
 
+  </div>
+</section>
+
+
+<!-- JOURNEY HIGHLIGHTS -->
+<section class="journey-highlights" aria-label="Learning and experience highlights">
+  <div class="container">
+    <div class="journey-grid">
+      <article class="journey-card reveal">
+        <span class="journey-number">2019–2021</span>
+        <h3>Full-Stack Web Development Training</h3>
+        <p>Udemy online bootcamp — building foundational knowledge in full-stack web development.</p>
+      </article>
+      <article class="journey-card reveal">
+        <span class="journey-number">5+ Years</span>
+        <h3>Techvantage Experience</h3>
+        <p>Full-stack web development and technical support experience from September 2021 to December 2025.</p>
+      </article>
+      <article class="journey-card reveal">
+        <span class="journey-number">2026–Present</span>
+        <h3>Building with Luxaim Digital</h3>
+        <p>Continuing to grow through independent development, creative work and digital projects.</p>
+      </article>
+    </div>
   </div>
 </section>
 
@@ -817,6 +882,14 @@ footer {
       </p>
 
       <p>
+        My web development journey spans over 6 years, beginning with
+        structured online learning in 2019 and continuing with hands-on
+        development and technical support experience at Techvantage from
+        2021 to 2025. That combination of training and practical work has
+        shaped the way I approach building digital solutions.
+      </p>
+
+      <p>
         I'm continuously learning, improving my craft and developing
         my ability to turn ideas into functional digital solutions.
         I believe good work comes from curiosity, discipline and
@@ -824,6 +897,10 @@ footer {
       </p>
 
       <div class="about-facts">
+        <div class="fact">
+          <small>DEVELOPMENT JOURNEY</small>
+          <strong>5+ Years</strong>
+        </div>
         <div class="fact">
           <small>IDENTITY</small>
           <strong>Creative Technologist</strong>
@@ -840,6 +917,12 @@ footer {
           <small>APPROACH</small>
           <strong>Learn. Build. Improve.</strong>
         </div>
+      </div>
+
+      <div class="cv-callout" style="margin-top:24px;">
+        <a href="Joseph-Lucky-Timothy-CV-Updated.pdf" download class="btn btn-outline">
+          <i data-lucide="file-down"></i> View / Download Professional CV
+        </a>
       </div>
     </div>
 
@@ -859,7 +942,7 @@ footer {
     <div class="skill-grid">
 
       <div class="skill-card reveal">
-        <div class="skill-icon">⌨️</div>
+        <div class="skill-icon"><i data-lucide="code-2"></i></div>
         <h3>Frontend Development</h3>
         <p>Building structured, responsive and engaging web interfaces.</p>
         <div class="tags">
@@ -872,7 +955,7 @@ footer {
       </div>
 
       <div class="skill-card reveal">
-        <div class="skill-icon">⚙️</div>
+        <div class="skill-icon"><i data-lucide="database"></i></div>
         <h3>Backend & Databases</h3>
         <p>Learning and developing the logic behind functional applications.</p>
         <div class="tags">
@@ -885,7 +968,7 @@ footer {
       </div>
 
       <div class="skill-card reveal">
-        <div class="skill-icon">🎨</div>
+        <div class="skill-icon"><i data-lucide="palette"></i></div>
         <h3>Creative Design</h3>
         <p>Visual communication, graphic design and digital creativity.</p>
         <div class="tags">
@@ -897,7 +980,7 @@ footer {
       </div>
 
       <div class="skill-card reveal">
-        <div class="skill-icon">🛠️</div>
+        <div class="skill-icon"><i data-lucide="wrench"></i></div>
         <h3>Development Tools</h3>
         <p>Tools for writing, managing and improving software projects.</p>
         <div class="tags">
@@ -910,7 +993,7 @@ footer {
       </div>
 
       <div class="skill-card reveal">
-        <div class="skill-icon">📊</div>
+        <div class="skill-icon"><i data-lucide="chart-no-axes-column-increasing"></i></div>
         <h3>Productivity</h3>
         <p>Organisation, documentation and everyday digital productivity.</p>
         <div class="tags">
@@ -921,7 +1004,7 @@ footer {
       </div>
 
       <div class="skill-card reveal">
-        <div class="skill-icon">💡</div>
+        <div class="skill-icon"><i data-lucide="lightbulb"></i></div>
         <h3>Creative Thinking</h3>
         <p>Problem-solving, continuous learning and turning ideas into plans.</p>
         <div class="tags">
@@ -957,7 +1040,7 @@ footer {
       </div>
 
       <div class="timeline-item reveal">
-        <div class="timeline-date">SEP 2024 — DEC 2025</div>
+        <div class="timeline-date">SEP 2021 — DEC 2025</div>
         <h3>Full-Stack Development Training</h3>
         <h4>Techvantage, Abuja</h4>
         <p>
@@ -967,24 +1050,16 @@ footer {
       </div>
 
       <div class="timeline-item reveal">
-        <div class="timeline-date">AUG 2023</div>
-        <h3>Database Management Systems</h3>
-        <h4>Khemsafe Institute</h4>
+        <div class="timeline-date">JUL 2019 — APR 2021</div>
+        <h3>Full-Stack Web Dev Bootcamp</h3>
+        <h4>Udemy · Online Course</h4>
         <p>
-          Completed a three-month training programme focused
-          on database management systems.
+          Online learning in full-stack web development, building a foundation
+          in the concepts and skills used to create web applications.
         </p>
       </div>
 
-      <div class="timeline-item reveal">
-        <div class="timeline-date">2022 — 2024</div>
-        <h3>Ordinary National Diploma — Computer Science</h3>
-        <h4>Nuhu Bamalli Polytechnic</h4>
-        <p>
-          Studied Computer Science, developing a foundation in
-          computing, programming and information technology.
-        </p>
-      </div>
+      <!-- Education and detailed training history are included in the downloadable CV. -->
 
     </div>
   </div>
@@ -1055,24 +1130,22 @@ footer {
 
       <div class="contact-actions">
         <a class="btn btn-primary"
-           href="https://wa.me/2349038784873?text=Hello%20Joseph%2C%20I%20found%20your%20portfolio%20and%20would%20like%20to%20connect."
+           href="https://wa.me/2349038784873?text=Hello%2C%20I%20found%20your%20portfolio%20and%20would%20like%20to%20connect."
            target="_blank" rel="noopener">
-          WhatsApp me ↗
-        </a>
-
-        <a class="btn btn-outline" href="tel:+2349038784873">
-          Call me ☎
+          WhatsApp <i data-lucide="arrow-up-right"></i>
         </a>
 
         <a class="btn btn-outline" href="mailto:josephaimuan@yahoo.com">
-          Send an email ✉
+          <i data-lucide="mail"></i> Send an email
+        </a>
+        <a class="btn btn-outline" href="Joseph-Lucky-Timothy-CV-Updated.pdf" target="_blank" rel="noopener">
+          <i data-lucide="file-text"></i> View CV
         </a>
       </div>
 
       <div class="contact-details">
-        <span>📍 Abuja, Nigeria</span>
-        <span>☎ +234 903 878 4873</span>
-        <span>✉ josephaimuan@yahoo.com</span>
+        <span><i data-lucide="message-circle"></i> Available through WhatsApp</span>
+        <span><i data-lucide="mail"></i> Email enquiries welcome</span>
       </div>
     </div>
   </div>
@@ -1095,7 +1168,7 @@ footer {
    href="https://wa.me/2349038784873?text=Hello%20Luxaim%20Digital!"
    target="_blank" rel="noopener"
    aria-label="Chat with Luxaim Digital on WhatsApp"
-   title="Chat on WhatsApp">✆</a>
+   title="Chat on WhatsApp"><i data-lucide="message-circle"></i></a>
 
 <script>
 const menuBtn = document.getElementById("menuBtn");
@@ -1104,14 +1177,16 @@ const navLinks = document.getElementById("navLinks");
 menuBtn.addEventListener("click", () => {
   const open = navLinks.classList.toggle("active");
   menuBtn.setAttribute("aria-expanded", open);
-  menuBtn.textContent = open ? "✕" : "☰";
+  menuBtn.innerHTML = open ? '<i data-lucide="x"></i>' : '<i data-lucide="menu"></i>';
+  lucide.createIcons();
 });
 
 document.querySelectorAll(".nav-links a").forEach(link => {
   link.addEventListener("click", () => {
     navLinks.classList.remove("active");
     menuBtn.setAttribute("aria-expanded", "false");
-    menuBtn.textContent = "☰";
+    menuBtn.innerHTML = '<i data-lucide="menu"></i>';
+    lucide.createIcons();
   });
 });
 
@@ -1129,6 +1204,9 @@ const observer = new IntersectionObserver(entries => {
 document.querySelectorAll(".reveal").forEach(element => {
   observer.observe(element);
 });
+
+// Render Lucide icons
+lucide.createIcons();
 </script>
 
 </body>
