@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#101b2b">
-<meta name="description" content="Luxaim Digital creates modern digital experiences through web development, design and creative technology.">
+<meta name="description" content="Luxaim Digital builds digital solutions and is growing Timuverse, a platform designed to connect people with products, services, professionals and opportunities.">
 <title>Luxaim Digital | Digital Experiences</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -653,6 +653,91 @@ footer {
   .journey-grid { grid-template-columns: 1fr; }
 }
 
+
+
+/* TIMUVERSE */
+.timuverse-section {
+  background: linear-gradient(180deg, rgba(217,154,80,.045), transparent 42%);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.timuverse-title-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 25px;
+}
+.timuverse-title-row .section-intro { margin-bottom: 32px; }
+.timuverse-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--orange);
+  border: 1px solid rgba(217,154,80,.28);
+  border-radius: 30px;
+  padding: 9px 13px;
+  font: 10px 'DM Mono', monospace;
+  white-space: nowrap;
+}
+.timuverse-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+.timu-card {
+  min-height: 215px;
+  padding: 25px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  transition: transform .25s, border-color .25s;
+}
+.timu-card:hover { transform: translateY(-5px); border-color: rgba(217,154,80,.55); }
+.timu-icon {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 18px;
+  color: var(--orange);
+  background: rgba(217,154,80,.1);
+  border-radius: 10px;
+}
+.timu-card h3 { font-size: 18px; margin-bottom: 8px; }
+.timu-card p { color: var(--muted); font-size: 13px; line-height: 1.7; }
+.timu-card-join { background: linear-gradient(145deg, #20334a, #17263a); }
+.timu-card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 15px;
+  color: var(--orange);
+  font-size: 12px;
+  font-weight: 700;
+}
+.timuverse-cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  margin-top: 24px;
+  padding: 27px 30px;
+  border: 1px solid rgba(217,154,80,.24);
+  border-radius: 12px;
+  background: rgba(217,154,80,.06);
+}
+.timuverse-cta .mono { color: var(--orange); font-size: 10px; letter-spacing: 1.5px; margin-bottom: 7px; }
+.timuverse-cta h3 { font-size: clamp(18px, 2.5vw, 25px); }
+@media (max-width: 850px) {
+  .timuverse-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .timuverse-title-row { flex-direction: column; gap: 0; }
+}
+@media (max-width: 650px) {
+  .timuverse-grid { grid-template-columns: 1fr; }
+  .timu-card { min-height: auto; }
+  .timuverse-cta { align-items: flex-start; flex-direction: column; padding: 24px 20px; }
+}
+
 /* ANIMATION */
 
 .reveal {
@@ -760,6 +845,7 @@ footer {
 
     <ul class="nav-links" id="navLinks">
       <li><a href="#home">Home</a></li>
+      <li><a href="#timuverse">Timuverse</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#skills">Skills</a></li>
       <li><a href="#experience">Experience</a></li>
@@ -834,6 +920,65 @@ footer {
 </section>
 
 
+<!-- TIMUVERSE CONNECTION PLATFORM -->
+<section class="section timuverse-section" id="timuverse">
+  <div class="container">
+    <div class="timuverse-heading reveal">
+      <p class="section-label">A NEW WAY TO CONNECT / BY LUXAIM DIGITAL</p>
+      <div class="timuverse-title-row">
+        <div>
+          <h2 class="section-title">Meet <span class="accent">Timuverse.</span></h2>
+          <p class="section-intro">Whatever you're looking for, there's someone out there who can help. Timuverse is our growing vision for bringing people, products, services and opportunities closer together.</p>
+        </div>
+        <span class="timuverse-badge"><i data-lucide="sparkles"></i> THE CONNECTION STARTS HERE</span>
+      </div>
+    </div>
+
+    <div class="timuverse-grid">
+      <article class="timu-card reveal">
+        <span class="timu-icon"><i data-lucide="shopping-bag"></i></span>
+        <h3>Products</h3>
+        <p>Discover products, find sellers and connect with people offering what you need.</p>
+      </article>
+      <article class="timu-card reveal">
+        <span class="timu-icon"><i data-lucide="wrench"></i></span>
+        <h3>Services</h3>
+        <p>Find service providers for everyday needs, projects and specialist jobs.</p>
+      </article>
+      <article class="timu-card reveal">
+        <span class="timu-icon"><i data-lucide="users"></i></span>
+        <h3>Professionals</h3>
+        <p>Connect with skilled people, creatives, experts and independent professionals.</p>
+      </article>
+      <article class="timu-card reveal">
+        <span class="timu-icon"><i data-lucide="building-2"></i></span>
+        <h3>Businesses</h3>
+        <p>Explore businesses and help the right customers discover what they offer.</p>
+      </article>
+      <article class="timu-card reveal">
+        <span class="timu-icon"><i data-lucide="briefcase-business"></i></span>
+        <h3>Opportunities</h3>
+        <p>Make room for jobs, collaborations, partnerships and new possibilities.</p>
+      </article>
+      <article class="timu-card timu-card-join reveal">
+        <span class="timu-icon"><i data-lucide="plus"></i></span>
+        <h3>List what you offer</h3>
+        <p>Have a product, service or business? Get in touch as we shape the Timuverse community.</p>
+        <a class="timu-card-link" href="https://wa.me/2349038784873?text=Hello%20Luxaim%20Digital%2C%20I%27m%20interested%20in%20being%20part%20of%20Timuverse." target="_blank" rel="noopener">Join the early community <i data-lucide="arrow-up-right"></i></a>
+      </article>
+    </div>
+
+    <div class="timuverse-cta reveal">
+      <div>
+        <p class="mono">DISCOVER · CONNECT · GROW</p>
+        <h3>One connection can open up a world of possibilities.</h3>
+      </div>
+      <a class="btn btn-primary" href="https://wa.me/2349038784873?text=Hello%20Luxaim%20Digital%2C%20I%27d%20like%20to%20know%20more%20about%20Timuverse." target="_blank" rel="noopener">Explore Timuverse <i data-lucide="arrow-up-right"></i></a>
+    </div>
+  </div>
+</section>
+
+
 <!-- JOURNEY HIGHLIGHTS -->
 <section class="journey-highlights" aria-label="Learning and experience highlights">
   <div class="container">
@@ -899,7 +1044,7 @@ footer {
       <div class="about-facts">
         <div class="fact">
           <small>DEVELOPMENT JOURNEY</small>
-          <strong>5+ Years</strong>
+          <strong>6+ Years</strong>
         </div>
         <div class="fact">
           <small>IDENTITY</small>
