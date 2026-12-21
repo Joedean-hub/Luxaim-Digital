@@ -681,37 +681,45 @@ footer {
 
 
 
-/* TIMUVERSE HOMEPAGE INVITATION — links to its dedicated page */
-.timuverse-invite { padding: 30px 0 10px; }
+/* Timuverse invitation */
+.timuverse-invite { padding: 36px 0 12px; }
 .timuverse-invite-card {
-  display: flex;
+  display: grid;
+  grid-template-columns: 56px minmax(0, 1fr) auto;
   align-items: center;
   gap: 20px;
-  padding: 24px 27px;
-  border: 1px solid rgba(217,154,80,.25);
-  border-radius: 13px;
-  background: linear-gradient(110deg, rgba(217,154,80,.09), rgba(23,38,58,.92) 48%, rgba(29,48,72,.72));
-  transition: transform .22s ease, border-color .22s ease, background .22s ease;
+  padding: 28px 32px;
+  border: 1px solid rgba(217,154,80,.28);
+  border-radius: 14px;
+  background: linear-gradient(110deg, rgba(217,154,80,.08), var(--surface) 43%, var(--surface2));
 }
-.timuverse-invite-card:hover { transform: translateY(-3px); border-color: rgba(217,154,80,.58); }
 .timuverse-invite-mark {
-  width: 48px; height: 48px; flex: 0 0 48px; display: grid; place-items: center;
-  border-radius: 12px; color: var(--orange); background: rgba(217,154,80,.13);
+  width: 56px; height: 56px; display: grid; place-items: center;
+  border-radius: 14px; color: var(--orange); background: rgba(217,154,80,.12);
 }
-.timuverse-invite-copy { display: flex; flex: 1; flex-direction: column; min-width: 0; }
-.timuverse-invite-label { color: var(--orange); font: 10px 'DM Mono', monospace; letter-spacing: 1.5px; margin-bottom: 3px; }
-.timuverse-invite-copy strong { font-size: clamp(18px, 2.4vw, 24px); line-height: 1.25; }
-.timuverse-invite-description { color: var(--muted); font-size: 12px; margin-top: 5px; }
-.timuverse-invite-action { display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; color: var(--orange); font-size: 12px; font-weight: 700; }
-@media (max-width: 650px) {
+.timuverse-invite-copy { min-width: 0; }
+.timuverse-invite-label { display: block; color: var(--orange); font: 10px 'DM Mono', monospace; letter-spacing: 1.5px; margin-bottom: 5px; }
+.timuverse-invite-copy strong { display: block; font-size: clamp(22px, 2.4vw, 30px); line-height: 1.2; }
+.timuverse-invite-description { display: block; color: var(--muted); font-size: 15px; line-height: 1.6; margin-top: 7px; max-width: 620px; }
+.timuverse-invite-action {
+  display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+  padding: 12px 17px; border-radius: 8px; background: var(--orange); color: var(--bg);
+  font-size: 14px; font-weight: 700; white-space: nowrap; transition: filter .2s ease;
+}
+.timuverse-invite-action:hover { filter: brightness(1.1); }
+.timuverse-invite-action:focus-visible, .x-link:focus-visible { outline: 2px solid var(--orange); outline-offset: 4px; }
+.x-link svg { width: 17px; height: 17px; flex: none; }
+@media (max-width: 850px) {
+  .timuverse-invite-card { grid-template-columns: 48px minmax(0, 1fr); gap: 14px; padding: 22px; }
+  .timuverse-invite-mark { width: 48px; height: 48px; }
+  .timuverse-invite-action { grid-column: 2; justify-self: start; }
+}
+@media (max-width: 480px) {
   .timuverse-invite { padding: 20px 0 0; }
-  .timuverse-invite-card { align-items: flex-start; flex-wrap: wrap; gap: 13px; padding: 20px; }
-  .timuverse-invite-mark { width: 42px; height: 42px; flex-basis: 42px; }
-  .timuverse-invite-copy { flex-basis: calc(100% - 58px); }
-  .timuverse-invite-description { font-size: 11px; }
-  .timuverse-invite-action { margin-left: 55px; }
+  .timuverse-invite-card { grid-template-columns: 1fr; gap: 12px; padding: 20px; }
+  .timuverse-invite-action { grid-column: 1; }
+  .timuverse-invite-description { font-size: 14px; }
 }
-
 /* ANIMATION */
 
 .reveal {
@@ -900,15 +908,15 @@ footer {
 <!-- TIMUVERSE LINK — standalone discovery platform -->
 <section class="timuverse-invite" aria-label="Explore Timuverse">
   <div class="container">
-    <a class="timuverse-invite-card reveal" href="timuverse.html">
+    <div class="timuverse-invite-card">
       <span class="timuverse-invite-mark" aria-hidden="true"><i data-lucide="compass"></i></span>
-      <span class="timuverse-invite-copy">
-        <span class="timuverse-invite-label">LOOKING FOR SOMETHING ELSE?</span>
-        <strong>Timuverse has you covered.</strong>
-        <span class="timuverse-invite-description">Discover businesses, products, services, professionals and opportunities — all in one place.</span>
-      </span>
-      <span class="timuverse-invite-action">Explore Timuverse <i data-lucide="arrow-up-right"></i></span>
-    </a>
+      <div class="timuverse-invite-copy">
+        <span class="timuverse-invite-label">A LUXAIM DIGITAL PROJECT</span>
+        <strong>Discover Timuverse</strong>
+        <span class="timuverse-invite-description">Find businesses, products, services and professionals in Kaduna, or submit your own listing.</span>
+      </div>
+      <a class="timuverse-invite-action" href="timuverse.html">Explore Timuverse <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+    </div>
   </div>
 </section>
 
@@ -1225,8 +1233,8 @@ footer {
       </div>
 
       <div class="contact-actions" style="margin-top:14px">
-        <a class="btn btn-outline" href="https://x.com/luxaimdigital" target="_blank" rel="noopener noreferrer" aria-label="Follow Luxaim Digital on X">
-          <i data-lucide="at-sign"></i> Follow @luxaimdigital
+        <a class="btn btn-outline x-link" href="https://x.com/luxaimdigital" target="_blank" rel="noopener noreferrer" aria-label="Follow Luxaim Digital on X">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.4L6.4 22H3.2l7.3-8.5L.8 2h6.5l4.4 5.8L18.9 2Zm-1.1 18h1.7L6.3 3.9H4.5L17.8 20Z"/></svg> @luxaimdigital
         </a>
       </div>
       <div class="contact-details">
@@ -1259,7 +1267,7 @@ footer {
       © <span id="year"></span> <strong>LUXAIM DIGITAL.</strong>
       Built with creativity and purpose.
     </div>
-    <div class="mono">IDEAS → DESIGN → DIGITAL EXPERIENCES · <a href="https://x.com/luxaimdigital" target="_blank" rel="noopener noreferrer">@LUXAIMDIGITAL</a></div>
+    <div class="mono">IDEAS → DESIGN → DIGITAL EXPERIENCES · <a href="https://x.com/luxaimdigital" target="_blank" rel="noopener noreferrer" class="x-link" aria-label="Luxaim Digital on X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.4L6.4 22H3.2l7.3-8.5L.8 2h6.5l4.4 5.8L18.9 2Zm-1.1 18h1.7L6.3 3.9H4.5L17.8 20Z"/></svg> @LUXAIMDIGITAL</a></div>
   </div>
 </footer>
 
