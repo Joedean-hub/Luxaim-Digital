@@ -2,9 +2,10 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#101b2b">
+<meta name="theme-color" content="#5425A8">
 <meta name="description" content="Timuverse is a business and service discovery platform by Luxaim Digital, starting in Kaduna, Nigeria. Discover local businesses, products, services and professionals, or request help finding what you need.">
 <title>Timuverse — Discover. Connect. Get Things Done.</title>
+<meta name="color-scheme" content="light">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <script src="https://unpkg.com/lucide@latest"></script>
@@ -44,9 +45,51 @@ header{position:sticky;top:0;z-index:20;background:rgba(16,27,43,.92);backdrop-f
 .consent-check span { display: block; overflow-wrap: anywhere; }
 @media (max-width: 850px) { .forms { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 650px) { .fields { grid-template-columns: minmax(0, 1fr); } }
+
+/* Timuverse's own visual identity — independent from Luxaim Digital. */
+:root{--bg:#faf9fd;--surface:#ffffff;--surface2:#f1ecfa;--orange:#6336b5;--cream:#241a35;--muted:#716a7d;--line:rgba(65,43,98,.13);--green:#27835a;--purple:#5425a8;--purple-light:#eee7fb;--ink:#241a35}
+body{background:var(--bg);color:var(--cream)}
+header{background:rgba(250,249,253,.94)}
+.brand-mark{width:39px;height:39px;display:grid;place-items:center;border-radius:12px;background:linear-gradient(145deg,#7446c8,#5425a8);color:#fff;font-weight:800;font-size:23px;box-shadow:0 5px 16px rgba(84,37,168,.2)}
+.brand small{color:#81768f}
+.navlinks{color:#655b72}.navlinks a:hover,.navlinks a.active{color:var(--purple)}.navlinks .nav-cta{color:#fff;background:var(--purple)}
+.menu{color:var(--cream)}
+.hero{background:radial-gradient(ellipse at 78% 22%,rgba(116,70,200,.13),transparent 38%),linear-gradient(180deg,#f1ebfb 0%,#faf9fd 100%)}
+.hero:after{color:rgba(84,37,168,.035)}
+.hero p.lead{color:#5e566a}
+.eyebrow,.label,.form-card .tag,.founder-card .listing-type{color:var(--purple)}
+.btn-primary{background:var(--purple);color:#fff}.btn-primary:hover{filter:brightness(1.08)}
+.btn-outline{border-color:rgba(84,37,168,.25);color:var(--purple)}.btn-outline:hover{border-color:var(--purple);color:var(--purple);background:var(--purple-light)}
+.navlinks .nav-cta:hover{color:#fff}
+.category,.form-card,.founder-card{background:#fff;border-color:var(--line);box-shadow:0 8px 28px rgba(45,26,74,.035)}
+.category:hover{border-color:rgba(84,37,168,.35)}
+.icon{background:var(--purple-light);color:var(--purple)}
+.how{background:linear-gradient(135deg,rgba(116,70,200,.07),transparent 65%)}
+.step{background:#fff;border-color:var(--line)}
+.step-no{color:var(--purple)}
+.field{color:#51475f}
+.field input,.field select,.field textarea{background:#fff;color:#241a35;border-color:var(--line)}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--purple)}
+.field input::placeholder,.field textarea::placeholder{color:#9b93a7}
+.field select option{background:#fff}
+.consent-check{color:var(--muted)}.consent-check input{accent-color:var(--purple)}
+.notice{border-color:rgba(39,131,90,.2);background:rgba(39,131,90,.055)}.notice i{color:var(--green)}
+.final-cta{background:linear-gradient(120deg,#eee7fb,#f8f5fd);border-color:rgba(84,37,168,.2)}
+.final-cta p{color:var(--purple)}
+footer{border-color:var(--line)}.foot strong{color:var(--cream)}.back{color:var(--purple)}
+.founder-listings{background:linear-gradient(180deg,rgba(116,70,200,.04),transparent);border-color:var(--line)}
+.location-strip{padding:44px 0;background:#f1ecfa;border-bottom:1px solid var(--line)}
+.location-inner{display:flex;align-items:center;justify-content:space-between;gap:30px}
+.location-inner h2{font-size:clamp(25px,3vw,34px);line-height:1.2;margin:5px 0 8px}
+.location-inner>div:first-child{max-width:640px}
+.location-action{width:min(330px,100%);display:grid;gap:9px}
+.location-action .btn{width:100%}
+.location-action .fine{margin:0!important}
+@media(max-width:650px){.navlinks{background:#fff}.location-inner{align-items:stretch;flex-direction:column}.location-action{width:100%}}
 </style></head><body>
-<header><div class="container nav"><a class="brand" href="index.html"><img src="logo.png" alt="Luxaim Digital logo"><span>TIMUVERSE<small>BY LUXAIM DIGITAL</small></span></a><button class="menu" id="menu" aria-label="Toggle menu"><i data-lucide="menu"></i></button><ul class="navlinks" id="navlinks"><li><a class="active" href="#home">Home</a></li><li><a href="#discover">Explore categories</a></li><li><a href="#how">How it works</a></li><li><a href="#join">Get connected</a></li><li><a class="nav-cta" href="#join">Be part of Timuverse</a></li></ul></div></header>
+<header><div class="container nav"><a class="brand" href="#home" aria-label="Timuverse home"><span class="brand-mark" aria-hidden="true">T</span><span>TIMUVERSE<small>DISCOVER · CONNECT · GROW</small></span></a><button class="menu" id="menu" aria-label="Toggle menu"><i data-lucide="menu"></i></button><ul class="navlinks" id="navlinks"><li><a class="active" href="#home">Home</a></li><li><a href="#discover">Explore categories</a></li><li><a href="#how">How it works</a></li><li><a href="#join">Get connected</a></li><li><a class="nav-cta" href="#join">Be part of Timuverse</a></li></ul></div></header>
 <main><section class="hero" id="home"><div class="container"><div class="hero-inner"><p class="eyebrow">A WORLD OF PEOPLE, POSSIBILITIES & CONNECTIONS</p><p class="eyebrow">A BUSINESS & SERVICE DISCOVERY PLATFORM BY LUXAIM DIGITAL</p><h1>Whatever you're looking for. <span class="accent">Find your connection.</span></h1><p class="lead">Timuverse helps people discover businesses, products, services and professionals, starting in Kaduna, Nigeria. Whether a business has a website, social page or simply a phone number, our goal is to make it easier to find and connect with the people behind it.</p><div class="hero-actions"><a class="btn btn-primary" href="#discover">Explore categories <i data-lucide="arrow-down-right"></i></a><a class="btn btn-outline" href="#join">List your business or make a request <i data-lucide="arrow-up-right"></i></a></div><p class="hero-note"><span>●</span> Kaduna pilot · Building our first network of approved listings and useful connections.</p></div></div></section>
+<section class="location-strip" id="nearby"><div class="container location-inner"><div><p class="label">DISCOVER AROUND YOU</p><h2>Find what is <span class="accent">closer to you.</span></h2><p class="muted">You are in control. Share your location only when you choose, to open nearby places on Google Maps. Timuverse does not save your coordinates.</p></div><div class="location-action"><button class="btn btn-primary" id="locationButton" type="button"><i data-lucide="map-pin"></i> Use my location</button><p class="fine muted" id="locationStatus" role="status" aria-live="polite">Location access is optional and only starts when you tap the button.</p><a class="btn btn-outline" id="mapsLink" href="https://www.google.com/maps" target="_blank" rel="noopener noreferrer" hidden>Open Google Maps <i data-lucide="arrow-up-right"></i></a></div></div></section>
 <section class="section" id="discover"><div class="container"><div class="section-head"><p class="label">A LITTLE BIT OF EVERYTHING</p><h2>One place. <span class="accent">Many ways to connect.</span></h2><p>Our first focus is Kaduna. Explore the categories we're onboarding, then use the forms below to submit a business or tell us what you need. Listings are reviewed before publication.</p></div><div class="category-grid">
 <div class="category"><span class="icon"><i data-lucide="shopping-bag"></i></span><h3>Fashion & Shopping</h3><p>Clothing, shoes, boutiques, jewellery, watches and everyday products.</p></div>
 <div class="category"><span class="icon"><i data-lucide="sparkles"></i></span><h3>Beauty & Personal Care</h3><p>Nail techs, barbers, hairstylists, makeup artists, skincare and wellness.</p></div>
@@ -73,14 +116,14 @@ header{position:sticky;top:0;z-index:20;background:rgba(16,27,43,.92);backdrop-f
 <label class="field">Contact person *<input name="Contact person" required placeholder="Your name"></label>
 <label class="field">Category *<select name="Category" required><option value="">Choose category</option><option>Fashion & Clothing</option><option>Beauty & Personal Care</option><option>Food & Hospitality</option><option>Retail & Shopping</option><option>Transport & Automotive</option><option>Real Estate & Home Services</option><option>Technology</option><option>Education & Careers</option><option>Health & Wellness</option><option>Events & Entertainment</option><option>Agriculture & Supply</option><option>Professional Services</option><option>Other</option></select></label>
 <label class="field">State *<select name="State" class="state" required><option value="">Select state</option></select></label>
-<label class="field">City / area *<input name="City or area" required placeholder="e.g. Barnawa, Kaduna"></label><label class="field">Phone / WhatsApp *<input name="Phone or WhatsApp" type="tel" required placeholder="+234..."></label>
+<label class="field">City / area *<input name="City or area" required placeholder="e.g. Barnawa, Kaduna"></label><label class="field">Kaduna LGA (if applicable)<select name="Kaduna LGA"><option value="">Select LGA (optional)</option><option>Birnin Gwari</option><option>Chikun</option><option>Giwa</option><option>Igabi</option><option>Ikara</option><option>Jaba</option><option>Jema’a</option><option>Kachia</option><option>Kaduna North</option><option>Kaduna South</option><option>Kagarko</option><option>Kajuru</option><option>Kaura</option><option>Kauru</option><option>Kubau</option><option>Kudan</option><option>Lere</option><option>Makarfi</option><option>Sabon Gari</option><option>Sanga</option><option>Soba</option><option>Zangon Kataf</option><option>Zaria</option></select></label><label class="field">Phone / WhatsApp *<input name="Phone or WhatsApp" type="tel" required placeholder="+234..."></label>
 <label class="field">Email (optional)<input name="Email" type="email" placeholder="you@example.com"></label>
 <label class="field">Preferred public contact *<select name="Preferred public contact" required><option value="">Choose one</option><option>Phone</option><option>WhatsApp</option><option>Website</option><option>Instagram</option><option>Facebook</option><option>Other</option></select></label><label class="field full">Website or social media link (optional)<input name="Website or social media link" type="url" placeholder="https://..."></label>
 <label class="field full">What do you offer? *<textarea name="Description" required placeholder="Describe your products, services or expertise"></textarea></label></div><label class="consent-check"><input type="checkbox" name="Permission to review and publish submitted business details" value="Yes — I give permission" required><span>I confirm that I am authorised to submit these details and give Timuverse permission to review them. I understand that publication is subject to review, and only the information agreed for public display will be published.</span></label><button class="btn btn-primary" type="submit">Submit listing <i data-lucide="arrow-up-right"></i></button><p class="form-status fine" id="businessStatus" role="status" aria-live="polite"></p><a class="btn btn-outline followup" id="businessWhatsApp" href="#" target="_blank" rel="noopener" hidden>Continue on WhatsApp <i data-lucide="message-circle"></i></a><p class="fine muted">Your information will be sent securely for review. Submitting does not automatically publish or verify a listing. Please provide accurate information and only details you are comfortable sharing.</p></form>
 <form class="form-card" id="requestForm"><span class="tag">FOR PEOPLE SEARCHING</span><h3>Tell us what you need</h3><p>Can't find what you're looking for? Tell us what it is and where you need it.</p><div class="fields">
 <label class="field full">What are you looking for? *<input name="What are you looking for" required placeholder="e.g. a tailor, hotel, laptop or job opportunity"></label>
 <label class="field">Category *<select name="Category" required><option value="">Choose category</option><option>Business</option><option>Product</option><option>Service</option><option>Professional</option><option>Job / Opportunity</option><option>Other</option></select></label><label class="field">State *<select name="State" class="state" required><option value="">Select state</option></select></label>
-<label class="field">City / preferred area<input name="City or preferred area" placeholder="e.g. Barnawa, Kaduna"></label><label class="field">Your name *<input name="Your name" required placeholder="Your name"></label><label class="field full">Phone / WhatsApp *<input name="Phone or WhatsApp" required type="tel" placeholder="+234..."></label><label class="field full">More details (optional)<textarea name="More details" placeholder="Optional: budget, preferred details, urgency or anything that can help"></textarea></label></div><button class="btn btn-primary" type="submit">Submit my request <i data-lucide="arrow-up-right"></i></button><p class="form-status fine" id="requestStatus" role="status" aria-live="polite"></p><a class="btn btn-outline followup" id="requestWhatsApp" href="#" target="_blank" rel="noopener" hidden>Continue on WhatsApp <i data-lucide="message-circle"></i></a><p class="fine muted">Your request will be sent to Timuverse for review. We'll use it to understand what people need and look for relevant connections. We cannot guarantee a match.</p></form></div>
+<label class="field">City / preferred area<input name="City or preferred area" placeholder="e.g. Barnawa, Kaduna"></label><label class="field">Kaduna LGA (if applicable)<select name="Preferred Kaduna LGA"><option value="">Select LGA (optional)</option><option>Birnin Gwari</option><option>Chikun</option><option>Giwa</option><option>Igabi</option><option>Ikara</option><option>Jaba</option><option>Jema’a</option><option>Kachia</option><option>Kaduna North</option><option>Kaduna South</option><option>Kagarko</option><option>Kajuru</option><option>Kaura</option><option>Kauru</option><option>Kubau</option><option>Kudan</option><option>Lere</option><option>Makarfi</option><option>Sabon Gari</option><option>Sanga</option><option>Soba</option><option>Zangon Kataf</option><option>Zaria</option></select></label><label class="field">Your name *<input name="Your name" required placeholder="Your name"></label><label class="field full">Phone / WhatsApp *<input name="Phone or WhatsApp" required type="tel" placeholder="+234..."></label><label class="field full">More details (optional)<textarea name="More details" placeholder="Optional: budget, preferred details, urgency or anything that can help"></textarea></label></div><button class="btn btn-primary" type="submit">Submit my request <i data-lucide="arrow-up-right"></i></button><p class="form-status fine" id="requestStatus" role="status" aria-live="polite"></p><a class="btn btn-outline followup" id="requestWhatsApp" href="#" target="_blank" rel="noopener" hidden>Continue on WhatsApp <i data-lucide="message-circle"></i></a><p class="fine muted">Your request will be sent to Timuverse for review. We'll use it to understand what people need and look for relevant connections. We cannot guarantee a match.</p></form></div>
 <div class="notice"><i data-lucide="handshake"></i><p><strong style="color:var(--cream)">Human-assisted discovery during our Kaduna pilot.</strong> If you cannot find what you need in the directory, submit a request and we will review it and look for relevant businesses or providers where possible. We do not guarantee availability, suitability or a successful match.</p></div>
 <div class="notice"><i data-lucide="shield-check"></i><p><strong style="color:var(--cream)">Your information matters.</strong> We use submitted details to review listings, understand requests and respond to enquiries. We won't publish private contact details without your permission. Please don't submit passwords, payment details or sensitive personal information.</p></div></div></section>
 <section class="section" style="padding-top:0"><div class="container"><div class="final-cta"><div><p>DISCOVER · CONNECT · GROW</p><h2>There's a connection waiting to happen.</h2></div><a class="btn btn-primary" href="https://wa.me/2349038784873?text=Hello%20Luxaim%20Digital%2C%20I%27d%20like%20to%20know%20more%20about%20Timuverse." target="_blank" rel="noopener">Talk to us <i data-lucide="arrow-up-right"></i></a></div></div></section></main>
@@ -88,6 +131,32 @@ header{position:sticky;top:0;z-index:20;background:rgba(16,27,43,.92);backdrop-f
 <script>
 const menu=document.getElementById('menu'),links=document.getElementById('navlinks');menu.addEventListener('click',()=>{links.classList.toggle('open');menu.innerHTML=links.classList.contains('open')?'<i data-lucide="x"></i>':'<i data-lucide="menu"></i>';lucide.createIcons()});links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
 document.getElementById('year').textContent=new Date().getFullYear();
+
+const locationButton=document.getElementById('locationButton');
+const locationStatus=document.getElementById('locationStatus');
+const mapsLink=document.getElementById('mapsLink');
+locationButton.addEventListener('click',()=>{
+  if(!('geolocation' in navigator)){
+    locationStatus.textContent='Location services are not available in this browser. You can still open Google Maps and search manually.';
+    return;
+  }
+  locationStatus.textContent='Waiting for your permission…';
+  locationButton.disabled=true;
+  navigator.geolocation.getCurrentPosition(position=>{
+    const lat=position.coords.latitude;
+    const lon=position.coords.longitude;
+    mapsLink.href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(lat+','+lon);
+    mapsLink.hidden=false;
+    locationStatus.textContent='Location found. Your coordinates stay in this browser until you choose to open Google Maps.';
+    locationButton.disabled=false;
+    lucide.createIcons();
+  },error=>{
+    const messages={1:'You chose not to share your location. That is completely fine — you can browse by area instead.',2:'Your location could not be determined. Please try again or browse by area.',3:'The location request timed out. Please try again.'};
+    locationStatus.textContent=messages[error.code]||'We could not access your location. You can browse by area instead.';
+    locationButton.disabled=false;
+  },{enableHighAccuracy:false,timeout:12000,maximumAge:300000});
+});
+
 const states=['Abia','Adamawa','Akwa Ibom','Anambra','Bauchi','Bayelsa','Benue','Borno','Cross River','Delta','Ebonyi','Edo','Ekiti','Enugu','Gombe','Imo','Jigawa','Kaduna','Kano','Katsina','Kebbi','Kogi','Kwara','Lagos','Nasarawa','Niger','Ogun','Ondo','Osun','Oyo','Plateau','Rivers','Sokoto','Taraba','Yobe','Zamfara','Abuja (FCT)'];document.querySelectorAll('.state').forEach(s=>states.forEach(v=>{const o=document.createElement('option');o.value=v;o.textContent=v;s.appendChild(o)}));
 const TIMUVERSE_WHATSAPP='2349038784873';
 async function connectForm({formId, endpoint, subject, statusId, whatsappId, whatsappIntro}) {
