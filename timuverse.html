@@ -67,6 +67,38 @@ footer{background:#f1edf7;border-color:var(--line);color:#766c82}.foot strong{co
 .location-strip{background:#eee8f7;border-color:var(--line)}.location-inner h2{color:#2a2038}.location-inner .muted{color:#70677d}
 @media(max-width:850px){.hero:before{right:-130px;opacity:.65}.hero:after{right:0;opacity:.5}}
 @media(max-width:650px){.navlinks{background:#fbfaff;border-color:var(--line)}.hero{padding:72px 0 62px}.hero:before{width:250px;height:250px;right:-150px;top:22%;transform:none}.hero:after{width:100px;height:100px;right:-10px;top:24%;transform:rotate(45deg)}}
+
+/* Refined lavender canvas — softer contrast, less white */
+:root{
+  --bg:#eeeaf5;
+  --surface:#f8f6fc;
+  --surface2:#e5def1;
+  --cream:#292039;
+  --muted:#746a83;
+  --line:rgba(58,39,83,.13);
+}
+body{background:#eeeaf5}
+header{background:rgba(239,235,247,.96)}
+.hero{
+  background:
+    radial-gradient(ellipse at 82% 18%,rgba(171,139,225,.28),transparent 36%),
+    radial-gradient(ellipse at 8% 100%,rgba(191,174,224,.32),transparent 38%),
+    linear-gradient(120deg,#f0ebf8 0%,#e8e0f2 100%);
+}
+.hero:before{border-color:rgba(105,68,165,.16);box-shadow:0 0 0 35px rgba(105,68,165,.035),0 0 0 75px rgba(105,68,165,.025)}
+.category,.form-card,.founder-card,.step{
+  background:#f8f6fc;
+  border-color:rgba(67,46,96,.13);
+  box-shadow:0 9px 28px rgba(54,35,81,.055);
+}
+.category:hover{background:#fcfaff}
+.how{background:linear-gradient(135deg,#e5def1 0%,#eeeaf5 75%)}
+.founder-listings{background:#e9e3f2}
+.location-strip{background:#e4ddef}
+.field input,.field select,.field textarea{background:#f1edf7}
+footer{background:#e6e0ef}
+@media(max-width:650px){.navlinks{background:#f1edf7}}
+
 </style></head><body>
 <header><div class="container nav"><a class="brand" href="#home" aria-label="Timuverse home"><span class="brand-mark" aria-hidden="true">T</span><span>TIMUVERSE<small>YOUR WORLD · WITHIN REACH</small></span></a><button class="menu" id="menu" aria-label="Toggle menu"><i data-lucide="menu"></i></button><ul class="navlinks" id="navlinks"><li><a class="active" href="#home">Home</a></li><li><a href="#discover">Explore categories</a></li><li><a href="#how">How it works</a></li><li><a href="#join">Get connected</a></li><li><a class="nav-cta" href="#join">Be part of Timuverse</a></li></ul></div></header>
 <main><section class="hero" id="home"><div class="container"><div class="hero-inner"><p class="eyebrow">LOCAL DISCOVERY, MADE MORE HUMAN</p><p class="eyebrow">BUSINESSES · SERVICES · PEOPLE · OPPORTUNITIES</p><h1>Find what you need. <span class="accent">Meet who can help.</span></h1><p class="lead">Timuverse brings businesses, services, skilled people and opportunities into one easier place to discover. Find local options, connect directly with the people behind them, or tell us what you need and let us help you look. We are starting in Kaduna, with a vision to make useful connections easier to find everywhere.</p><div class="hero-actions"><a class="btn btn-primary" href="#discover">Explore categories <i data-lucide="arrow-down-right"></i></a><a class="btn btn-outline" href="#join">List your business or make a request <i data-lucide="arrow-up-right"></i></a></div><p class="hero-note"><span>●</span> Kaduna pilot · Building our first network of approved listings and useful connections.</p></div></div></section>
