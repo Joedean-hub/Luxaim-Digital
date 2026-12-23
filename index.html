@@ -547,6 +547,26 @@ header {
   font-size: 13px;
 }
 
+
+/* Portfolio project presentation */
+.portfolio-subtitle{font-family:'DM Mono',monospace;font-size:12px;letter-spacing:1.4px;color:var(--orange);margin:28px 0 16px}
+.portfolio-divider{height:1px;background:var(--line);margin:42px 0 28px}
+.portfolio-intro{margin-bottom:22px}
+.project-card-link{display:block;color:inherit;text-decoration:none}
+.project-card-link:focus-visible{outline:3px solid var(--orange);outline-offset:4px}
+.timuverse-cover{height:245px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px;background:radial-gradient(circle at 50% 45%,#7657d6 0,#39265e 34%,#24163d 72%);color:#fff}
+.timuverse-orb{position:absolute;width:112px;height:112px;border-radius:50%;background:radial-gradient(circle at 32% 28%,#c9baff,#7657d6 48%,#269d8c 100%);box-shadow:0 0 55px rgba(174,151,255,.4);opacity:.9}
+.timuverse-orbit{position:absolute;width:260px;height:110px;border:1px solid rgba(222,213,255,.55);border-radius:50%;transform:rotate(-24deg)}
+.orbit-two{width:300px;height:145px;transform:rotate(34deg);border-color:rgba(104,220,194,.5)}
+.timuverse-wordmark,.timuverse-tagline,.timuverse-cover-label{position:relative;z-index:1;text-shadow:0 2px 15px rgba(20,10,40,.35)}
+.timuverse-wordmark{font-size:35px;font-weight:800;letter-spacing:-2px;margin-top:66px}
+.timuverse-wordmark span{color:#a9eadb}
+.timuverse-tagline{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:1.5px}
+.timuverse-cover-label{position:absolute;bottom:13px;font-family:'DM Mono',monospace;font-size:8px;letter-spacing:1.2px;color:#d8d0eb}
+.project-visit{display:inline-flex;align-items:center;gap:6px;color:var(--orange);font-size:12px;font-weight:700;margin-top:14px}
+.project-visit svg{width:15px;height:15px}
+@media(max-width:640px){.timuverse-cover{height:210px}.timuverse-orbit{width:220px}.timuverse-wordmark{font-size:31px}}
+
 /* CONTACT */
 
 .contact-box {
@@ -1158,11 +1178,28 @@ footer {
     <p class="section-label">04 / PROJECTS.DIR</p>
     <h2 class="section-title">Selected creative <span class="accent">work.</span></h2>
     <p class="section-intro">
-      A visual showcase of design explorations and web development work.
-      More projects will be added as my portfolio grows.
+      A selection of digital products, web experiences and visual design work.
+      Each project highlights a different part of my creative and development practice.
     </p>
 
+    <h3 class="portfolio-subtitle">WEB & DIGITAL PROJECTS</h3>
     <div class="project-grid">
+      <a class="project-card project-card-link reveal" href="timuverse.html" aria-label="Explore Timuverse digital discovery platform">
+        <div class="timuverse-cover" role="img" aria-label="Timuverse brand artwork with plum, violet and seafoam orbital design">
+          <span class="timuverse-orbit orbit-one"></span>
+          <span class="timuverse-orbit orbit-two"></span>
+          <span class="timuverse-orb"></span>
+          <span class="timuverse-wordmark">timu<span>verse</span></span>
+          <span class="timuverse-tagline">DISCOVER · CONNECT · GET THINGS DONE</span>
+          <span class="timuverse-cover-label">A LUXAIM DIGITAL PROJECT</span>
+        </div>
+        <div class="project-info">
+          <div class="project-type">PRODUCT DESIGN / WEB DEVELOPMENT</div>
+          <h3>Timuverse — Local Discovery Platform</h3>
+          <p>A growing discovery platform connecting people with businesses, services, professionals and opportunities, beginning in Kaduna State.</p>
+          <span class="project-visit">Explore the project <i data-lucide="arrow-up-right"></i></span>
+        </div>
+      </a>
 
       <article class="project-card reveal">
         <img src="images/website-01.jpg" alt="Website design preview" loading="lazy">
@@ -1172,16 +1209,12 @@ footer {
           <p>A visual reference from my web design and development portfolio.</p>
         </div>
       </article>
+    </div>
 
-      <article class="project-card reveal">
-        <img src="images/website-02.jpg" alt="Website project preview" loading="lazy">
-        <div class="project-info">
-          <div class="project-type">WEB DESIGN / DEVELOPMENT</div>
-          <h3>Digital Experience Concept</h3>
-          <p>A showcase of website layout, visual structure and digital presentation.</p>
-        </div>
-      </article>
-
+    <div class="portfolio-divider"></div>
+    <h3 class="portfolio-subtitle">GRAPHIC DESIGN PORTFOLIO</h3>
+    <p class="section-intro portfolio-intro">Selected branding, promotional and visual communication projects. More client work will be added as the portfolio is curated.</p>
+    <div class="project-grid">
       <article class="project-card reveal">
         <img src="images/design-01.jpg" alt="Graphic design showcase" loading="lazy">
         <div class="project-info">
@@ -1190,16 +1223,14 @@ footer {
           <p>A selection of visual design and creative communication work.</p>
         </div>
       </article>
-
       <article class="project-card reveal">
         <img src="images/design-02.jpg" alt="Graphic design project preview" loading="lazy">
         <div class="project-info">
           <div class="project-type">GRAPHIC DESIGN</div>
           <h3>Visual Design Exploration</h3>
-          <p>Another example of my interest in visual storytelling and design.</p>
+          <p>Another example of visual storytelling and design.</p>
         </div>
       </article>
-
     </div>
   </div>
 </section>
