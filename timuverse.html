@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#5425A8">
+<meta name="theme-color" content="#24163D">
 <meta name="description" content="Timuverse is a business and service discovery platform by Luxaim Digital, starting in Kaduna, Nigeria. Discover local businesses, products, services and professionals, or request help finding what you need.">
 <title>Timuverse — Your World, Within Reach</title>
 <meta name="color-scheme" content="light">
@@ -98,6 +98,89 @@ header{background:rgba(239,235,247,.96)}
 .field input,.field select,.field textarea{background:#f1edf7}
 footer{background:#e6e0ef}
 @media(max-width:650px){.navlinks{background:#f1edf7}}
+
+
+/* Timuverse signature identity — plum, violet, seafoam and coral.
+   Deliberately distinct from Luxaim Digital's charcoal-and-gold identity. */
+:root{
+  --bg:#F1EFF7;
+  --surface:#FAF9FC;
+  --surface2:#E8E3F2;
+  --orange:#7657D6;
+  --cream:#24163D;
+  --muted:#716982;
+  --line:rgba(48,31,72,.13);
+  --green:#269D8C;
+}
+body{background:var(--bg);color:var(--cream)}
+header{background:rgba(246,244,250,.94);border-color:var(--line);box-shadow:0 5px 24px rgba(39,25,65,.055)}
+.brand{color:#24163D}
+.brand small{color:#827990}
+.brand-mark{background:linear-gradient(145deg,#8C72E8,#6245BE);box-shadow:0 8px 20px rgba(104,77,194,.25);border-radius:14px}
+.brand-mark:after{border-color:#BFEDE5}
+.navlinks{color:#716982}
+.navlinks a:hover,.navlinks a.active{color:#7657D6}
+.navlinks .nav-cta{background:#7657D6;color:#fff;box-shadow:0 6px 16px rgba(118,87,214,.22)}
+.menu{color:#24163D}
+.hero{
+ background:
+ radial-gradient(ellipse at 82% 20%,rgba(118,87,214,.19),transparent 34%),
+ radial-gradient(ellipse at 8% 100%,rgba(54,185,165,.13),transparent 37%),
+ linear-gradient(118deg,#F7F5FB 0%,#EAE5F4 100%);
+ border-color:var(--line)
+}
+.hero:before{border-color:rgba(118,87,214,.17);box-shadow:0 0 0 35px rgba(118,87,214,.035),0 0 0 75px rgba(54,185,165,.035)}
+.hero:after{background:linear-gradient(145deg,#8B70E5,#6043BC);box-shadow:0 24px 55px rgba(82,59,157,.24)}
+.eyebrow,.label,.form-card .tag,.founder-card .listing-type{color:#684BC5}
+.hero h1,.section h2{color:#24163D}
+.accent{color:#7657D6}
+.hero p.lead{color:#625A70}
+.hero-note{color:#716982}
+.hero-note span{color:#269D8C}
+.btn-primary{background:#7657D6;color:#fff;box-shadow:0 7px 18px rgba(118,87,214,.23)}
+.btn-primary:hover{filter:brightness(1.06);box-shadow:0 10px 24px rgba(118,87,214,.28)}
+.btn-outline{border-color:rgba(55,38,82,.2);color:#392B50;background:rgba(255,255,255,.55)}
+.btn-outline:hover{border-color:#7657D6;color:#684BC5;background:#fff}
+.section{background:#F1EFF7}
+.section-head>p:last-child{color:#716982}
+.category,.form-card,.founder-card,.step{
+ background:#FAF9FC;border:1px solid rgba(57,39,86,.12);
+ box-shadow:0 9px 28px rgba(48,31,72,.055)
+}
+.category:hover{background:#fff;border-color:rgba(118,87,214,.38);box-shadow:0 15px 32px rgba(65,45,105,.09)}
+.icon{background:#EAE5F7;color:#684BC5}
+.how{background:linear-gradient(135deg,#E7E1F2 0%,#F1EFF7 76%);border-color:var(--line)}
+.step-no{color:#684BC5}
+.step h3,.category h3,.founder-card h3,.form-card h3{color:#2B2040}
+.step p,.category p,.founder-card .description{color:#716982}
+.founder-listings{background:#E9E4F2;border-color:var(--line)}
+.founder-card .provider,.founder-card .listing-meta,.founder-note{color:#716982}
+.founder-card .listing-meta{border-color:var(--line)}
+.field{color:#51465F}
+.field input,.field select,.field textarea{background:#F2EFF8;color:#2B2040;border-color:rgba(57,39,86,.16)}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:#8B70E5;box-shadow:0 0 0 3px rgba(118,87,214,.11)}
+.field input::placeholder,.field textarea::placeholder{color:#9A91A8}
+.field select option{background:#FAF9FC;color:#2B2040}
+.consent-check,.form-card>p{color:#716982}
+.consent-check input{accent-color:#7657D6}
+.notice{border-color:rgba(38,157,140,.2);background:#E8F4F1;color:#526B67}
+.notice strong{color:#244A45!important}
+.notice i{color:#269D8C}
+.fine{color:#817790}
+.location-strip{background:#E6E0F1;border-color:var(--line)}
+.location-inner h2{color:#24163D}
+.location-inner .muted{color:#716982}
+.final-cta{background:linear-gradient(112deg,#30204F 0%,#6547B9 70%,#8066D8 100%);border:1px solid rgba(118,87,214,.18);box-shadow:0 18px 40px rgba(54,36,93,.19)}
+.final-cta h2{color:#fff}
+.final-cta p{color:#C9BDF2}
+.final-cta .btn-primary{background:#BDECE3;color:#203C3B;box-shadow:none}
+footer{background:#E7E2EF;border-color:var(--line);color:#716982}
+.foot strong{color:#302342}
+.back{color:#684BC5}
+@media(max-width:650px){
+ .navlinks{background:#F7F5FB;border-color:var(--line)}
+ .hero{padding:72px 0 62px}
+}
 
 </style></head><body>
 <header><div class="container nav"><a class="brand" href="#home" aria-label="Timuverse home"><span class="brand-mark" aria-hidden="true">T</span><span>TIMUVERSE<small>YOUR WORLD · WITHIN REACH</small></span></a><button class="menu" id="menu" aria-label="Toggle menu"><i data-lucide="menu"></i></button><ul class="navlinks" id="navlinks"><li><a class="active" href="#home">Home</a></li><li><a href="#discover">Explore categories</a></li><li><a href="#how">How it works</a></li><li><a href="#join">Get connected</a></li><li><a class="nav-cta" href="#join">Be part of Timuverse</a></li></ul></div></header>
