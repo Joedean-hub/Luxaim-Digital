@@ -526,6 +526,55 @@ header {
   background: var(--surface2);
 }
 
+/* Go Pharma autoplay presentation — preserve each original mockup without cropping */
+.go-pharma-slideshow {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  min-height: 210px;
+  max-height: 360px;
+  overflow: hidden;
+  background: #111a29;
+}
+.go-pharma-slide {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+  object-position: center;
+  opacity: 0;
+  transition: opacity 850ms ease;
+}
+.go-pharma-slide.is-active { opacity: 1; }
+.go-pharma-indicators {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 12px;
+  display: flex;
+  justify-content: center;
+  gap: 7px;
+  pointer-events: none;
+}
+.go-pharma-indicators span {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: rgba(255,255,255,.45);
+  box-shadow: 0 1px 5px rgba(0,0,0,.35);
+  transition: width .3s ease, background .3s ease;
+}
+.go-pharma-indicators span.is-active {
+  width: 19px;
+  border-radius: 8px;
+  background: #fff;
+}
+@media (prefers-reduced-motion: reduce) {
+  .go-pharma-slide, .go-pharma-indicators span { transition: none; }
+}
+
 .project-info {
   padding: 22px;
 }
@@ -1224,7 +1273,14 @@ footer {
         </div>
       </article>
       <article class="project-card reveal">
-        <img src="images/go-pharma.webp" alt="Go Pharma logo identity shown across three presentation mockups" loading="lazy">
+        <div class="go-pharma-slideshow" role="group" aria-label="Go Pharma logo presentation slideshow">
+          <img class="go-pharma-slide is-active" src="images/go-pharma-1.jpg" alt="Go Pharma 3D logo mockup on a dark textured background" loading="eager" decoding="async">
+          <img class="go-pharma-slide" src="images/go-pharma-2.jpg" alt="Go Pharma embossed logo mockup on a light textured background" loading="eager" decoding="async">
+          <img class="go-pharma-slide" src="images/go-pharma-3.jpg" alt="Go Pharma logo displayed inside a pharmacy interior" loading="eager" decoding="async">
+          <div class="go-pharma-indicators" aria-hidden="true">
+            <span class="is-active"></span><span></span><span></span>
+          </div>
+        </div>
         <div class="project-info">
           <div class="project-type">LOGO DESIGN · 2021</div>
           <h3>Go Pharma</h3>
@@ -1347,6 +1403,21 @@ document.querySelectorAll(".reveal").forEach(element => {
 
 
 
+
+// Go Pharma mockup slideshow: autoplay, loop, and respect reduced-motion settings.
+document.querySelectorAll(".go-pharma-slideshow").forEach(slideshow => {
+  const slides = Array.from(slideshow.querySelectorAll(".go-pharma-slide"));
+  const indicators = Array.from(slideshow.querySelectorAll(".go-pharma-indicators span"));
+  if (slides.length < 2 || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  let active = 0;
+  window.setInterval(() => {
+    slides[active].classList.remove("is-active");
+    indicators[active]?.classList.remove("is-active");
+    active = (active + 1) % slides.length;
+    slides[active].classList.add("is-active");
+    indicators[active]?.classList.add("is-active");
+  }, 4500);
+});
 
 // Render Lucide icons
 lucide.createIcons();
