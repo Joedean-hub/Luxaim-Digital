@@ -5,8 +5,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#101b2b">
-<meta name="description" content="Luxaim Digital is a creative technology studio delivering web and mobile applications, software solutions, digital design, branding, digital marketing and project coordination.">
-<title>Luxaim Digital | Creative Technology Studio</title>
+<meta name="description" content="Luxaim Digital is a creative technology brand focused on web development, digital experiences, design and brand identity. Building Timuverse, a business and service discovery platform starting in Kaduna, Nigeria.">
+<title>Luxaim Digital | Digital Experiences</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -316,55 +316,104 @@ header {
 
 .about-grid {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: .8fr 1.2fr;
   align-items: center;
-  gap: 30px;
-  max-width: 900px;
+  gap: 65px;
+}
+
+.about-photo {
+  position: relative;
+}
+
+.about-photo::before {
+  content: "";
+  position: absolute;
+  inset: 18px -18px -18px 18px;
+  border: 1px solid var(--orange);
+  border-radius: 7px;
+}
+
+.about-photo img {
+  display: block;
+  position: relative;
+  width: 100%;
+  max-height: 470px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 7px;
 }
 
 .about-text p {
   color: var(--muted);
-  font-size: 15px;
-  line-height: 1.9;
   margin-bottom: 17px;
+}
+
+.about-facts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.fact {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  padding: 14px;
+  border-radius: 6px;
+}
+
+.fact small {
+  color: var(--orange);
+  display: block;
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+}
+
+.fact strong {
+  font-size: 13px;
+}
+
+/* SKILLS */
+
+.skills {
+  background: #0d1725;
 }
 
 .skill-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(3, 1fr);
   gap: 18px;
 }
 
 .skill-card {
-  min-width: 0;
-  padding: 25px 22px;
   background: var(--surface);
   border: 1px solid var(--line);
+  padding: 25px;
   border-radius: 8px;
-  transition: transform .3s ease, border-color .3s ease;
+  transition: .3s;
 }
 
 .skill-card:hover {
-  transform: translateY(-4px);
-  border-color: rgba(217,154,80,.5);
+  border-color: rgba(217,154,80,.55);
+  transform: translateY(-5px);
 }
 
 .skill-icon {
-  width: 42px;
-  height: 42px;
-  display: grid;
-  place-items: center;
-  margin-bottom: 18px;
   color: var(--orange);
-  background: rgba(217,154,80,.10);
-  border: 1px solid rgba(217,154,80,.18);
-  border-radius: 8px;
+  margin-bottom: 14px;
 }
 
-.skill-icon svg {
-  width: 20px;
-  height: 20px;
-}
+.skill-icon svg { width: 27px; height: 27px; stroke-width: 1.8; }
+.btn svg, .contact-details svg, .whatsapp-float svg, .menu-btn svg { width: 17px; height: 17px; }
+.whatsapp-float svg { width: 25px; height: 25px; }
+.menu-btn { line-height: 0; }
+.about-grid { grid-template-columns: 1fr; }
+.about-text { max-width: 760px; margin: 0 auto; text-align: center; }
+.about-text .section-label { text-align: center; }
+.about-text .section-title { text-align: center; }
+.about-text p { max-width: 680px; margin-left: auto; margin-right: auto; }
+.about-facts { display: none; }
+.cv-callout { margin-top: 28px; display: flex; justify-content: center; }
 
 .skill-card h3 {
   font-size: 17px;
@@ -390,6 +439,58 @@ header {
   background: var(--surface2);
   color: #d8e0e9;
   border-radius: 4px;
+}
+
+/* EXPERIENCE */
+
+.timeline {
+  border-left: 1px solid rgba(217,154,80,.4);
+  margin-left: 8px;
+  padding-left: 30px;
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 35px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 24px;
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--orange);
+  left: -37px;
+  top: 27px;
+  box-shadow: 0 0 12px rgba(217,154,80,.5);
+}
+
+.timeline-date {
+  color: var(--orange);
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  margin-bottom: 7px;
+}
+
+.timeline-item h3 {
+  font-size: 18px;
+}
+
+.timeline-item h4 {
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.timeline-item p {
+  color: var(--muted);
+  font-size: 13px;
 }
 
 /* PROJECTS */
@@ -618,6 +719,37 @@ footer {
 }
 
 
+/* JOURNEY HIGHLIGHTS */
+.journey-highlights {
+  padding: 25px 0 55px;
+}
+.journey-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+.journey-card {
+  background: var(--card, rgba(255,255,255,.035));
+  border: 1px solid var(--border, rgba(255,255,255,.1));
+  border-radius: 14px;
+  padding: 25px;
+}
+.journey-number {
+  display: block;
+  color: var(--accent);
+  font-size: clamp(25px, 3vw, 36px);
+  font-weight: 700;
+  letter-spacing: -1.5px;
+  margin-bottom: 9px;
+}
+.journey-card h3 { font-size: 16px; margin-bottom: 7px; }
+.journey-card p { color: var(--muted); font-size: 13px; line-height: 1.7; }
+@media (max-width: 650px) {
+  .journey-grid { grid-template-columns: 1fr; }
+}
+
+
+
 /* Timuverse invitation */
 .timuverse-invite { padding: 36px 0 12px; }
 .timuverse-invite-card {
@@ -671,13 +803,14 @@ footer {
 }
 
 @media (max-width: 850px) {
-  .hero-grid {
+  .hero-grid, .about-grid {
     grid-template-columns: 1fr;
   }
 
   .hero-grid { gap: 45px; }
-  .about-grid { gap: 30px; }
-  .skill-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .about-grid { gap: 40px; }
+  .about-photo { max-width: 420px; }
+  .skill-grid { grid-template-columns: repeat(2, 1fr); }
   .nav-links { gap: 15px; }
 }
 
@@ -714,10 +847,6 @@ footer {
 
   .skill-grid, .project-grid {
     grid-template-columns: 1fr;
-  }
-
-  .skill-card {
-    padding: 22px 19px;
   }
 
   .about-facts {
@@ -771,10 +900,12 @@ footer {
     <ul class="nav-links" id="navLinks">
       <li><a href="#home">Home</a></li>
       <li><a href="#about">About</a></li>
-      <li><a href="#services">Services</a></li>
-      <li><a href="#projects">Work</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
       <li><a href="timuverse.html">Timuverse</a></li>
-      <li><a href="#contact" class="nav-contact">Start a project</a></li>
+      <li><a href="Joseph-Lucky-Timothy-CV-Updated.pdf" download><i data-lucide="file-down"></i> Download CV</a></li>
+      <li><a href="#contact" class="nav-contact">Let's talk</a></li>
     </ul>
   </div>
 </header>
@@ -788,10 +919,10 @@ footer {
     <div class="reveal">
       <div class="status">
         <span class="status-dot"></span>
-        AVAILABLE FOR PROJECTS
+        OPEN TO OPPORTUNITIES
       </div>
 
-      <p class="section-label">CREATIVE TECHNOLOGY · DIGITAL SOLUTIONS</p>
+      <p class="section-label">WELCOME TO LUXAIM DIGITAL</p>
 
       <h1>
         Building ideas into
@@ -799,16 +930,17 @@ footer {
       </h1>
 
       <p class="hero-description">
-        A creative technology studio helping businesses turn ideas into useful digital products, stronger brands and better online experiences.
+        A creative technology brand building modern websites, digital products
+        and visual identities that help ideas connect with people.
       </p>
 
       <div class="hero-buttons">
         <a href="#projects" class="btn btn-primary">Explore our work <i data-lucide="arrow-up-right"></i></a>
-        <a href="#contact" class="btn btn-outline">Discuss a project <i data-lucide="arrow-up-right"></i></a>
+        <a href="Joseph-Lucky-Timothy-CV-Updated.pdf" download class="btn btn-outline"><i data-lucide="download"></i> Download CV</a>
       </div>
 
       <p class="mono" style="color:var(--muted);font-size:11px;margin-top:25px;">
-        <span class="accent">FOCUS:</span> WEB · MOBILE · SOFTWARE · DESIGN · GROWTH
+        <span class="accent">FOCUS:</span> DEVELOPMENT · DESIGN · DIGITAL INNOVATION
       </p>
     </div>
 
@@ -858,102 +990,273 @@ footer {
 </section>
 
 
-<!-- ABOUT -->
-<section class="section" id="about">
-  <div class="container about-grid">
-    <div class="about-text reveal">
-      <p class="section-label">01 / ABOUT LUXAIM</p>
-      <h2 class="section-title">Technology with <span class="accent">purpose.</span></h2>
-      <p>
-        Luxaim Digital is an independent creative technology studio focused on
-        building practical digital solutions and thoughtful visual experiences
-        for businesses, organisations and emerging ideas.
-      </p>
-      <p>
-        Our work brings together software development, digital design and
-        strategic thinking — from websites and mobile experiences to brand
-        identity, online visibility and digital product development.
-      </p>
-      <p>
-        We value clear communication, purposeful design and solutions that are
-        useful beyond the launch day. Every project starts with understanding
-        the problem, agreeing on the scope and working towards a result that
-        serves its audience.
-      </p>
-      <p>
-        Luxaim Digital was founded by Joseph Lucky Timothy, a software developer
-        and digital designer with an interest in building practical digital
-        solutions and creative experiences.
-      </p>
+<!-- JOURNEY HIGHLIGHTS -->
+<section class="journey-highlights" aria-label="Learning and experience highlights">
+  <div class="container">
+    <div class="journey-grid">
+      <article class="journey-card reveal">
+        <span class="journey-number">2019–2021</span>
+        <h3>Full-Stack Web Development Training</h3>
+        <p>Udemy online bootcamp — building foundational knowledge in full-stack web development.</p>
+      </article>
+      <article class="journey-card reveal">
+        <span class="journey-number">5+ Years</span>
+        <h3>Techvantage Experience</h3>
+        <p>Full-stack web development and technical support experience from September 2021 to December 2025.</p>
+      </article>
+      <article class="journey-card reveal">
+        <span class="journey-number">2026–Present</span>
+        <h3>Building with Luxaim Digital</h3>
+        <p>Continuing to grow through independent development, creative work and digital projects.</p>
+      </article>
     </div>
   </div>
 </section>
 
-<!-- SERVICES -->
-<section class="section skills" id="services">
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="container about-grid">
+
+    <div class="about-photo reveal">
+      <img src="joseph.jpg" alt="Joseph Lucky Timothy">
+    </div>
+
+    <div class="about-text reveal">
+      <p class="section-label">01 / ABOUT.TXT</p>
+      <h2 class="section-title">A little about <span class="accent">me.</span></h2>
+
+      <p>
+        I'm Joseph Lucky Timothy, the founder of Luxaim Digital,
+        a creative technology brand built around the intersection
+        of web development, digital design and practical innovation.
+      </p>
+
+      <p>
+        With a background in Computer Science, I enjoy exploring
+        how technology can solve problems, communicate ideas and
+        create meaningful experiences.
+      </p>
+
+      <p>
+        My web development journey spans over 6 years, beginning with
+        structured online learning in 2019 and continuing with hands-on
+        development and technical support experience at Techvantage from
+        2021 to 2025. That combination of training and practical work has
+        shaped the way I approach building digital solutions.
+      </p>
+
+      <p>
+        I'm continuously learning, improving my craft and developing
+        my ability to turn ideas into functional digital solutions.
+        I believe good work comes from curiosity, discipline and
+        attention to detail.
+      </p>
+
+      <div class="about-facts">
+        <div class="fact">
+          <small>DEVELOPMENT JOURNEY</small>
+          <strong>6+ Years</strong>
+        </div>
+        <div class="fact">
+          <small>IDENTITY</small>
+          <strong>Creative Technologist</strong>
+        </div>
+        <div class="fact">
+          <small>EDUCATION</small>
+          <strong>OND Computer Science</strong>
+        </div>
+        <div class="fact">
+          <small>LOCATION</small>
+          <strong>Abuja, Nigeria</strong>
+        </div>
+        <div class="fact">
+          <small>APPROACH</small>
+          <strong>Learn. Build. Improve.</strong>
+        </div>
+      </div>
+
+      <div class="cv-callout" style="margin-top:24px;">
+        <a href="Joseph-Lucky-Timothy-CV-Updated.pdf" download class="btn btn-outline">
+          <i data-lucide="file-down"></i> View / Download Professional CV
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="section skills" id="skills">
   <div class="container">
-    <p class="section-label">02 / WHAT WE DO</p>
-    <h2 class="section-title">Services built around <span class="accent">your next step.</span></h2>
+    <p class="section-label">02 / TECHSTACK.JSON</p>
+    <h2 class="section-title">Tools of my <span class="accent">craft.</span></h2>
     <p class="section-intro">
-      Practical digital and creative support — from shaping an idea to building,
-      launching and improving its online presence.
+      Technologies and creative tools I've worked with and continue
+      to develop my skills in.
     </p>
 
     <div class="skill-grid">
+
       <div class="skill-card reveal">
-        <div class="skill-icon"><i data-lucide="globe"></i></div>
-        <h3>Web Design & Development</h3>
-        <p>Responsive websites and web experiences designed around your business, audience and goals.</p>
-        <div class="tags"><span class="tag">Business Websites</span><span class="tag">Web Applications</span><span class="tag">Responsive Design</span><span class="tag">WordPress</span></div>
+        <div class="skill-icon"><i data-lucide="code-2"></i></div>
+        <h3>Frontend Development</h3>
+        <p>Building structured, responsive and engaging web interfaces.</p>
+        <div class="tags">
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">Bootstrap</span>
+          <span class="tag">React</span>
+        </div>
       </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-icon"><i data-lucide="database"></i></div>
+        <h3>Backend & Databases</h3>
+        <p>Learning and developing the logic behind functional applications.</p>
+        <div class="tags">
+          <span class="tag">PHP</span>
+          <span class="tag">Node.js</span>
+          <span class="tag">MySQL</span>
+          <span class="tag">MongoDB</span>
+          <span class="tag">PostgreSQL</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-icon"><i data-lucide="palette"></i></div>
+        <h3>Creative Design</h3>
+        <p>Visual communication, graphic design and digital creativity.</p>
+        <div class="tags">
+          <span class="tag">CorelDRAW</span>
+          <span class="tag">Photoshop</span>
+          <span class="tag">Canva</span>
+          <span class="tag">Figma</span>
+          <span class="tag">Blender</span>
+          <span class="tag">Branding</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-icon"><i data-lucide="wrench"></i></div>
+        <h3>Development Tools</h3>
+        <p>Tools for writing, managing and improving software projects.</p>
+        <div class="tags">
+          <span class="tag">Git</span>
+          <span class="tag">GitHub</span>
+          <span class="tag">VS Code</span>
+          <span class="tag">Acode</span>
+          <span class="tag">WordPress</span>
+          <span class="tag">Postman</span>
+          <span class="tag">XAMPP</span>
+          <span class="tag">JSON</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-icon"><i data-lucide="chart-no-axes-column-increasing"></i></div>
+        <h3>Productivity</h3>
+        <p>Organisation, documentation and everyday digital productivity.</p>
+        <div class="tags">
+          <span class="tag">Microsoft Office</span>
+          <span class="tag">Research</span>
+          <span class="tag">Documentation</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-icon"><i data-lucide="lightbulb"></i></div>
+        <h3>Creative Thinking</h3>
+        <p>Problem-solving, continuous learning and turning ideas into plans.</p>
+        <div class="tags">
+          <span class="tag">Problem Solving</span>
+          <span class="tag">Adaptability</span>
+          <span class="tag">Learning</span>
+        </div>
+      </div>
+
       <div class="skill-card reveal">
         <div class="skill-icon"><i data-lucide="smartphone"></i></div>
         <h3>Mobile Application Development</h3>
-        <p>Planning and development of mobile app experiences that make useful services accessible on the go.</p>
-        <div class="tags"><span class="tag">Mobile Apps</span><span class="tag">App UI</span><span class="tag">Product Experiences</span></div>
+        <p>Planning and building mobile experiences that help people access useful digital services on the go.</p>
+        <div class="tags">
+          <span class="tag">Mobile UX</span>
+          <span class="tag">App Interfaces</span>
+          <span class="tag">Product Development</span>
+        </div>
       </div>
-      <div class="skill-card reveal">
-        <div class="skill-icon"><i data-lucide="code-2"></i></div>
-        <h3>Software & Digital Products</h3>
-        <p>Purpose-led software solutions and digital products shaped around real workflows and user needs.</p>
-        <div class="tags"><span class="tag">Custom Solutions</span><span class="tag">Web Platforms</span><span class="tag">Product Development</span></div>
-      </div>
-      <div class="skill-card reveal">
-        <div class="skill-icon"><i data-lucide="palette"></i></div>
-        <h3>UI/UX & Graphic Design</h3>
-        <p>Clear interfaces and visual communication that help brands present ideas consistently and confidently.</p>
-        <div class="tags"><span class="tag">UI/UX</span><span class="tag">Graphic Design</span><span class="tag">Digital Creatives</span></div>
-      </div>
-      <div class="skill-card reveal">
-        <div class="skill-icon"><i data-lucide="fingerprint"></i></div>
-        <h3>Branding & Identity</h3>
-        <p>Visual identity systems that give businesses a recognisable and consistent way to show up.</p>
-        <div class="tags"><span class="tag">Logo Design</span><span class="tag">Brand Identity</span><span class="tag">Brand Assets</span></div>
-      </div>
+
       <div class="skill-card reveal">
         <div class="skill-icon"><i data-lucide="megaphone"></i></div>
         <h3>Digital Marketing</h3>
-        <p>Digital visibility support to help brands communicate clearly and reach relevant audiences.</p>
-        <div class="tags"><span class="tag">Digital Strategy</span><span class="tag">Social Media</span><span class="tag">Content Planning</span><span class="tag">SEO</span></div>
+        <p>Helping brands improve their online visibility and communicate with the right audience.</p>
+        <div class="tags">
+          <span class="tag">Digital Strategy</span>
+          <span class="tag">Social Media</span>
+          <span class="tag">Content Planning</span>
+          <span class="tag">SEO</span>
+        </div>
       </div>
-      <div class="skill-card reveal">
-        <div class="skill-icon"><i data-lucide="wrench"></i></div>
-        <h3>WordPress & Website Care</h3>
-        <p>Website setup, updates and ongoing maintenance to keep digital platforms useful and up to date.</p>
-        <div class="tags"><span class="tag">WordPress</span><span class="tag">Maintenance</span><span class="tag">Content Updates</span></div>
-      </div>
+
       <div class="skill-card reveal">
         <div class="skill-icon"><i data-lucide="clipboard-list"></i></div>
         <h3>Project Management</h3>
-        <p>Structured planning and coordination to keep project scope, communication and delivery organised.</p>
-        <div class="tags"><span class="tag">Planning</span><span class="tag">Coordination</span><span class="tag">Documentation</span><span class="tag">Delivery Tracking</span></div>
+        <p>Organising project goals, tasks, timelines and communication to keep work moving.</p>
+        <div class="tags">
+          <span class="tag">Planning</span>
+          <span class="tag">Coordination</span>
+          <span class="tag">Documentation</span>
+          <span class="tag">Delivery Tracking</span>
+        </div>
       </div>
-      <div class="skill-card reveal">
-        <div class="skill-icon"><i data-lucide="search"></i></div>
-        <h3>SEO & Online Presence</h3>
-        <p>Foundational search and online presence improvements that make it easier for people to discover a business.</p>
-        <div class="tags"><span class="tag">SEO</span><span class="tag">Website Visibility</span><span class="tag">Online Presence</span></div>
+
+
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="section" id="experience">
+  <div class="container">
+    <p class="section-label">03 / EXPERIENCE.LOG</p>
+    <h2 class="section-title">My learning & <span class="accent">journey.</span></h2>
+    <p class="section-intro">
+      A selection of my education, training and professional experience.
+    </p>
+
+    <div class="timeline">
+
+      <div class="timeline-item reveal">
+        <div class="timeline-date">Jan 2026 — PRESENT</div>
+        <h3>Facility & Operations Responsibilities</h3>
+        <h4>Maureb Event Centre</h4>
+        <p>
+          Involved in CCTV monitoring, facility oversight,
+          building operations and management responsibilities.
+        </p>
       </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-date">SEP 2021 — DEC 2025</div>
+        <h3>Full-Stack Development Training</h3>
+        <h4>Techvantage, Abuja</h4>
+        <p>
+          Further developed my understanding of full-stack web
+          development and graphic design through training and practical learning.
+        </p>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-date">JUL 2019 — APR 2021</div>
+        <h3>Full-Stack Web Dev Bootcamp</h3>
+        <h4>Udemy · Online Course</h4>
+        <p>
+          Online learning in full-stack web development, building a foundation
+          in the concepts and skills used to create web applications.
+        </p>
+      </div>
+
+      <!-- Education and detailed training history are included in the downloadable CV. -->
+
     </div>
   </div>
 </section>
@@ -961,9 +1264,12 @@ footer {
 <!-- PROJECTS -->
 <section class="section projects" id="projects">
   <div class="container">
-    <p class="section-label">03 / PROJECTS.DIR</p>
+    <p class="section-label">04 / PROJECTS.DIR</p>
     <h2 class="section-title">Selected creative <span class="accent">work.</span></h2>
-    <p class="section-intro">Selected projects and creative work from Luxaim Digital, including digital products, web experiences and visual identity design.</p>
+    <p class="section-intro">
+      A selection of digital products, web experiences and visual design work.
+      Each project highlights a different part of my creative and development practice.
+    </p>
 
     <h3 class="portfolio-subtitle">WEB & DIGITAL PROJECTS</h3>
     <div class="project-grid">
@@ -1031,13 +1337,16 @@ footer {
 <section class="section" id="contact">
   <div class="container">
     <div class="contact-box reveal">
-      <p class="section-label">04 / CONTACT.EXE</p>
+      <p class="section-label">05 / CONTACT.EXE</p>
       <h2>Have an idea? <span class="accent">Let's build it.</span></h2>
-      <p>Tell us what you are working on, what you need help with and what a successful outcome would look like. We would be glad to discuss your project.</p>
+      <p>
+        Whether you have a project in mind, want to collaborate,
+        or simply want to connect, I'd be glad to hear from you.
+      </p>
 
       <div class="contact-actions">
         <a class="btn btn-primary"
-           href="https://wa.me/2349038784873?text=Hello%20Luxaim%20Digital%2C%20I%27d%20like%20to%20discuss%20a%20project."
+           href="https://wa.me/2349038784873?text=Hello%2C%20I%20found%20your%20portfolio%20and%20would%20like%20to%20connect."
            target="_blank" rel="noopener">
           WhatsApp <i data-lucide="arrow-up-right"></i>
         </a>
@@ -1045,7 +1354,9 @@ footer {
         <a class="btn btn-outline" href="mailto:josephaimuan@yahoo.com">
           <i data-lucide="mail"></i> Send an email
         </a>
-        
+        <a class="btn btn-outline" href="Joseph-Lucky-Timothy-CV-Updated.pdf" target="_blank" rel="noopener">
+          <i data-lucide="file-text"></i> View CV
+        </a>
       </div>
 
       <div class="contact-actions" style="margin-top:14px">
@@ -1054,8 +1365,8 @@ footer {
         </a>
       </div>
       <div class="contact-details">
-        <span><i data-lucide="message-circle"></i> Project enquiries via WhatsApp</span>
-        <span><i data-lucide="mail"></i> Business email enquiries</span>
+        <span><i data-lucide="message-circle"></i> Available through WhatsApp</span>
+        <span><i data-lucide="mail"></i> Email enquiries welcome</span>
         <span><i data-lucide="at-sign"></i> X: @luxaimdigital</span>
       </div>
     </div>
