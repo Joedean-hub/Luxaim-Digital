@@ -316,11 +316,55 @@ header {
 
 .about-grid {
   display: grid;
-  grid-template-columns: .8fr 1.2fr;
+  grid-template-columns: 1fr;
   align-items: center;
-  gap: 65px;
+  gap: 30px;
+  max-width: 900px;
 }
 
+.about-text p {
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 17px;
+}
+
+.skill-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.skill-card {
+  min-width: 0;
+  padding: 25px 22px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  transition: transform .3s ease, border-color .3s ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(217,154,80,.5);
+}
+
+.skill-icon {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 18px;
+  color: var(--orange);
+  background: rgba(217,154,80,.10);
+  border: 1px solid rgba(217,154,80,.18);
+  border-radius: 8px;
+}
+
+.skill-icon svg {
+  width: 20px;
+  height: 20px;
+}
 
 .skill-card h3 {
   font-size: 17px;
@@ -627,14 +671,13 @@ footer {
 }
 
 @media (max-width: 850px) {
-  .hero-grid, .about-grid {
+  .hero-grid {
     grid-template-columns: 1fr;
   }
 
   .hero-grid { gap: 45px; }
-  .about-grid { gap: 40px; }
-  .about-photo { max-width: 420px; }
-  .skill-grid { grid-template-columns: repeat(2, 1fr); }
+  .about-grid { gap: 30px; }
+  .skill-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .nav-links { gap: 15px; }
 }
 
@@ -671,6 +714,10 @@ footer {
 
   .skill-grid, .project-grid {
     grid-template-columns: 1fr;
+  }
+
+  .skill-card {
+    padding: 22px 19px;
   }
 
   .about-facts {
@@ -914,7 +961,7 @@ footer {
 <!-- PROJECTS -->
 <section class="section projects" id="projects">
   <div class="container">
-    <p class="section-label">04 / PROJECTS.DIR</p>
+    <p class="section-label">03 / PROJECTS.DIR</p>
     <h2 class="section-title">Selected creative <span class="accent">work.</span></h2>
     <p class="section-intro">Selected projects and creative work from Luxaim Digital, including digital products, web experiences and visual identity design.</p>
 
@@ -984,7 +1031,7 @@ footer {
 <section class="section" id="contact">
   <div class="container">
     <div class="contact-box reveal">
-      <p class="section-label">05 / CONTACT.EXE</p>
+      <p class="section-label">04 / CONTACT.EXE</p>
       <h2>Have an idea? <span class="accent">Let's build it.</span></h2>
       <p>Tell us what you are working on, what you need help with and what a successful outcome would look like. We would be glad to discuss your project.</p>
 
