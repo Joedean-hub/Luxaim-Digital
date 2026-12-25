@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://joedean-hub.github.io/Luxaim-Digital/sitemap.xml
