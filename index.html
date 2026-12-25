@@ -5,8 +5,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#101b2b">
-<meta name="description" content="Luxaim Digital is a creative technology brand focused on web development, digital experiences, design and brand identity. Building Timuverse, a business and service discovery platform starting in Kaduna, Nigeria.">
-<title>Luxaim Digital | Digital Experiences</title>
+<meta name="description" content="Luxaim Digital is the personal portfolio and professional brand of Joseph Lucky Timothy — Full-Stack Developer & Digital Creative. Explore web and app development, graphic design, digital marketing, project work and Timuverse.">
+<title>Luxaim Digital | Joseph Lucky Timothy — Full-Stack Developer & Digital Creative</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -883,6 +883,20 @@ footer {
 
 
 
+
+/* Portfolio refinements: preserve the original terminal-led identity. */
+.hero-role{color:var(--cream);font-size:clamp(20px,2.5vw,27px);font-weight:700;letter-spacing:-.6px;margin:-5px 0 14px}
+.hero-specialisations{color:var(--muted);font:11px/1.9 'DM Mono',monospace;letter-spacing:.1px;margin:-10px 0 27px}
+.hero-specialisations span:not(.accent){color:var(--orange);padding:0 2px}
+.terminal{transform:rotate(.4deg);transition:transform .35s ease,border-color .35s ease}
+.terminal:hover{transform:translateY(-4px) rotate(0);border-color:rgba(217,154,80,.45)}
+.project-card{box-shadow:0 12px 35px rgba(0,0,0,.10)}
+.project-card:focus-within{outline:2px solid var(--orange);outline-offset:4px}
+.project-info{padding:25px}
+.project-info p{line-height:1.75}
+.skill-card{height:100%}
+@media(max-width:650px){.hero-role{line-height:1.3}.hero-specialisations{max-width:520px;font-size:10px}.terminal{transform:none}}
+
 </style>
 </head>
 
@@ -902,7 +916,7 @@ footer {
       <li><a href="#about">About</a></li>
       <li><a href="#skills">Skills</a></li>
       <li><a href="#experience">Experience</a></li>
-      <li><a href="#projects">Projects</a></li>
+      <li><a href="#projects">Portfolio</a></li>
       <li><a href="timuverse.html">Timuverse</a></li>
       <li><a href="Joseph-Lucky-Timothy-CV-Updated.pdf" download><i data-lucide="file-down"></i> Download CV</a></li>
       <li><a href="#contact" class="nav-contact">Let's talk</a></li>
@@ -922,26 +936,23 @@ footer {
         OPEN TO OPPORTUNITIES
       </div>
 
-      <p class="section-label">WELCOME TO LUXAIM DIGITAL</p>
+      <p class="section-label">LUXAIM DIGITAL / PERSONAL PORTFOLIO</p>
 
-      <h1>
-        Building ideas into
-        <span>digital experiences.</span>
-      </h1>
-
+      <h1>Hi, I'm <span>Joseph.</span></h1>
+      <p class="hero-role">Full-Stack Developer &amp; Digital Creative</p>
       <p class="hero-description">
-        A creative technology brand building modern websites, digital products
-        and visual identities that help ideas connect with people.
+        I build web and app experiences, create visual identities, support digital growth
+        and help move projects from ideas to delivery.
       </p>
-
+      <p class="hero-specialisations">
+        <span class="accent">SPECIALISATIONS:</span>
+        Web/App Development <span>•</span> Graphic Design <span>•</span>
+        Digital Marketing <span>•</span> Project Management
+      </p>
       <div class="hero-buttons">
-        <a href="#projects" class="btn btn-primary">Explore our work <i data-lucide="arrow-up-right"></i></a>
+        <a href="#projects" class="btn btn-primary">Explore my portfolio <i data-lucide="arrow-up-right"></i></a>
         <a href="Joseph-Lucky-Timothy-CV-Updated.pdf" download class="btn btn-outline"><i data-lucide="download"></i> Download CV</a>
       </div>
-
-      <p class="mono" style="color:var(--muted);font-size:11px;margin-top:25px;">
-        <span class="accent">FOCUS:</span> DEVELOPMENT · DESIGN · DIGITAL INNOVATION
-      </p>
     </div>
 
     <div class="terminal reveal">
@@ -953,16 +964,19 @@ footer {
       </div>
 
       <div class="terminal-content">
-        <div class="comment">// What we do</div>
-        <div><span class="key">const</span> <span class="plain">luxaim</span> = {</div>
-        <div>&nbsp;&nbsp;<span class="key">focus:</span> <span class="value">"Digital experiences"</span>,</div>
-        <div>&nbsp;&nbsp;<span class="key">services:</span> <span class="value">["Web", "Mobile Apps", "Design", "Digital Marketing", "Project Management"]</span>,</div>
-        <div>&nbsp;&nbsp;<span class="key">approach:</span> <span class="value">"Creative + practical"</span>,</div>
-        <div>&nbsp;&nbsp;<span class="key">mindset:</span> <span class="value">"Always improving"</span></div>
+        <div class="comment">// The person behind Luxaim Digital</div>
+        <div><span class="key">const</span> <span class="plain">joseph</span> = {</div>
+        <div>&nbsp;&nbsp;<span class="key">name:</span> <span class="value">"Joseph Lucky Timothy"</span>,</div>
+        <div>&nbsp;&nbsp;<span class="key">role:</span> <span class="value">"Full-Stack Developer &amp; Digital Creative"</span>,</div>
+        <div>&nbsp;&nbsp;<span class="key">specialisations:</span> [</div>
+        <div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="value">"Web/App Development", "Graphic Design",</span></div>
+        <div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="value">"Digital Marketing", "Project Management"</span></div>
+        <div>&nbsp;&nbsp;],</div>
+        <div>&nbsp;&nbsp;<span class="key">approach:</span> <span class="value">"Learn. Build. Improve."</span></div>
         <div>};</div>
         <br>
-        <div class="comment">// Ideas into digital experiences.</div>
-        <div><span class="key">luxaim</span>.<span class="plain">build</span>(); <span class="value">✓</span></div>
+        <div class="comment">// Turning ideas into useful digital experiences.</div>
+        <div><span class="key">joseph</span>.<span class="plain">create</span>(); <span class="value">✓</span></div>
       </div>
 
       <div class="terminal-footer">
@@ -1000,9 +1014,9 @@ footer {
         <p>Udemy online bootcamp — building foundational knowledge in full-stack web development.</p>
       </article>
       <article class="journey-card reveal">
-        <span class="journey-number">5+ Years</span>
-        <h3>Techvantage Experience</h3>
-        <p>Full-stack web development and technical support experience from September 2021 to December 2025.</p>
+        <span class="journey-number">2025</span>
+        <h3>Techvantage Training &amp; Practice</h3>
+        <p>Further developed my full-stack web development and graphic design skills through training and practical work in Abuja.</p>
       </article>
       <article class="journey-card reveal">
         <span class="journey-number">2026–Present</span>
@@ -1026,9 +1040,9 @@ footer {
       <h2 class="section-title">A little about <span class="accent">me.</span></h2>
 
       <p>
-        I'm Joseph Lucky Timothy, the founder of Luxaim Digital,
-        a creative technology brand built around the intersection
-        of web development, digital design and practical innovation.
+        I'm Joseph Lucky Timothy, a Full-Stack Developer &amp; Digital Creative.
+        Luxaim Digital is my personal professional brand and portfolio — a place
+        to share my work across development, design and digital projects.
       </p>
 
       <p>
@@ -1038,11 +1052,10 @@ footer {
       </p>
 
       <p>
-        My web development journey spans over 6 years, beginning with
-        structured online learning in 2019 and continuing with hands-on
-        development and technical support experience at Techvantage from
-        2021 to 2025. That combination of training and practical work has
-        shaped the way I approach building digital solutions.
+        My journey began with structured full-stack web development learning
+        in 2019. I continued building on that foundation through further training
+        and practical work at Techvantage in Abuja in 2025. Each experience has
+        helped shape how I approach technology, design and problem-solving.
       </p>
 
       <p>
@@ -1236,12 +1249,11 @@ footer {
       </div>
 
       <div class="timeline-item reveal">
-        <div class="timeline-date">SEP 2021 — DEC 2025</div>
+        <div class="timeline-date">SEP 2025 — DEC 2025</div>
         <h3>Full-Stack Development Training</h3>
         <h4>Techvantage, Abuja</h4>
         <p>
-          Further developed my understanding of full-stack web
-          development and graphic design through training and practical learning.
+          Further developed my full-stack web development and graphic design skills through training and practical work.
         </p>
       </div>
 
@@ -1265,10 +1277,10 @@ footer {
 <section class="section projects" id="projects">
   <div class="container">
     <p class="section-label">04 / PROJECTS.DIR</p>
-    <h2 class="section-title">Selected creative <span class="accent">work.</span></h2>
+    <h2 class="section-title">Selected projects &amp; <span class="accent">creative work.</span></h2>
     <p class="section-intro">
-      A selection of digital products, web experiences and visual design work.
-      Each project highlights a different part of my creative and development practice.
+      A growing collection of web projects, digital products and visual design work.
+      I'll continue adding new projects as they are completed.
     </p>
 
     <h3 class="portfolio-subtitle">WEB & DIGITAL PROJECTS</h3>
@@ -1307,7 +1319,7 @@ footer {
       <article class="project-card reveal">
         <img src="images/logistix-inixien.jpg" alt="Logistix by Inixien logo and brand presentation in navy and orange" loading="lazy">
         <div class="project-info">
-          <div class="project-type">BRAND IDENTITY</div>
+          <div class="project-type">BRAND IDENTITY · 2021</div>
           <h3>Logistix by Inixien</h3>
           <p>Logo and brand presentation for a logistics business, using a bold navy-and-orange identity and a dimensional packaging mockup.</p>
         </div>
@@ -1322,7 +1334,7 @@ footer {
           </div>
         </div>
         <div class="project-info">
-          <div class="project-type">LOGO DESIGN</div>
+          <div class="project-type">LOGO DESIGN · 2021</div>
           <h3>Go Pharma</h3>
           <p>A pharmacy identity concept built around a capsule-inspired GP symbol, medical details and a distinctive green-and-red palette.</p>
         </div>
