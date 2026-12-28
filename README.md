@@ -1,60 +1,64 @@
 # Luxaim Digital
 
-**An independent digital studio led by Joseph Lucky Timothy.**
+This is the website and project portfolio for **Luxaim Digital**, my independent digital studio.
 
-Luxaim Digital brings together full-stack web development, digital design and practical digital solutions. This repository contains the source code for the Luxaim Digital portfolio and studio website.
+I built this site to bring my development and creative work together in one place, share projects I've worked on, and make it easier for people to learn about what I do or get in touch.
 
-## Live website
+**Live site:** https://joedean-hub.github.io/Luxaim-Digital/
 
-[Visit Luxaim Digital](https://joedean-hub.github.io/Luxaim-Digital/)
+## What this site is about
 
-## About the project
+Luxaim Digital is where I work on and present digital projects across:
 
-The website introduces the Luxaim Digital studio, presents selected projects and services, and provides ways to get in touch. It is designed as a lightweight, responsive web experience with a dark visual identity and warm accent colours.
+- Website and web application development
+- UI and visual design
+- Graphic design and branding
+- Digital marketing and online visibility
+- Practical digital solutions for people and businesses
 
-## What you'll find
+The Projects section includes selected work and collaborations. Where a project involved working with other people, I aim to describe my contribution honestly.
 
-- Studio introduction and professional profile
-- Selected development and design projects
-- Services and areas of work
-- Contact and enquiry links
-- Responsive navigation and page layout
+## How I built it
 
-## Built with
+The site is built with:
 
-- HTML5
-- CSS3
+- HTML
+- CSS
 - JavaScript
-- [Lucide](https://lucide.dev/) icons
-- [Google Fonts](https://fonts.google.com/) — DM Sans and DM Mono
+- Lucide icons
+- Google Fonts (DM Sans and DM Mono)
 
-## Run locally
+I wanted to keep it lightweight, responsive and straightforward to maintain, without relying on a heavy framework for a portfolio site.
 
-This is a static website. You can preview it locally by cloning the repository and opening `index.html` in a browser.
+## Run it on your computer
+
+Clone the repository:
 
 ```bash
 git clone https://github.com/Joedean-hub/Luxaim-Digital.git
 cd Luxaim-Digital
 ```
 
-For a local development server, use any simple static HTTP server, or the Live Server extension in Visual Studio Code.
+Then open `index.html` in your browser. You can also use a local development server such as the Live Server extension in Visual Studio Code.
 
 ## Deployment
 
-The live site is published with GitHub Pages from this repository:
+The website is hosted with GitHub Pages:
 
-[https://joedean-hub.github.io/Luxaim-Digital/](https://joedean-hub.github.io/Luxaim-Digital/)
+https://joedean-hub.github.io/Luxaim-Digital/
 
-Updates committed to the configured publishing branch are deployed by GitHub Pages.
+Changes pushed to the publishing branch are deployed through GitHub Pages.
 
-## Project credits
+## A little about me
 
-Created and maintained by **Joseph Lucky Timothy** — Full-Stack Developer & Digital Creative.
+I'm **Joseph Lucky Timothy**, a Full-Stack Developer & Digital Creative. I use this space to keep building, experiment with ideas, and share work as it develops.
 
-- GitHub: [@Joedean-hub](https://github.com/Joedean-hub)
-- X: [@luxaimdigital](https://x.com/luxaimdigital)
-- Website: [Luxaim Digital](https://joedean-hub.github.io/Luxaim-Digital/)
+- **GitHub:** https://github.com/Joedean-hub
+- **X:** https://x.com/luxaimdigital
+- **Website:** https://joedean-hub.github.io/Luxaim-Digital/
+
+Thanks for taking the time to check out my work.
 
 ---
 
-© Luxaim Digital. All rights reserved.
+© Luxaim Digital
