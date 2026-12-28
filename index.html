@@ -1130,6 +1130,22 @@ a:focus-visible, button:focus-visible {
   .about-facts { grid-template-columns: 1fr; }
 }
 
+
+/* Project process and client expectations */
+.project-process{background:#0d1725;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.process-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.process-card{padding:23px;background:var(--surface);border:1px solid var(--line);border-radius:8px}
+.process-number{display:block;color:var(--orange);font:12px 'DM Mono',monospace;margin-bottom:16px}
+.process-card h3{font-size:17px;margin-bottom:8px}
+.process-card p{font-size:13px;color:var(--muted);line-height:1.75}
+.process-note{display:flex;gap:13px;align-items:flex-start;padding:18px 20px;margin-top:20px;border:1px solid rgba(217,154,80,.22);border-radius:8px;background:rgba(217,154,80,.055)}
+.process-note svg{width:20px;height:20px;flex:none;color:var(--orange);margin-top:2px}
+.process-note p{font-size:13px;color:var(--muted);line-height:1.7}
+.process-note strong{color:var(--cream)}
+.process-action{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+@media(max-width:850px){.process-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.process-grid{grid-template-columns:1fr}.process-action .btn{width:100%}}
+
 </style>
 </head>
 
@@ -1149,6 +1165,7 @@ a:focus-visible, button:focus-visible {
       <li><a href="#home">Home</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#services">Services</a></li>
+      <li><a href="#process">How I Work</a></li>
       <li><a href="#skills">Skills</a></li>
       <li><a href="#experience">Experience</a></li>
       <li><a href="#projects">Portfolio</a></li>
@@ -1488,6 +1505,54 @@ a:focus-visible, button:focus-visible {
   </div>
 </section>
 
+<!-- HOW I WORK -->
+<section class="section project-process" id="process">
+  <div class="container">
+    <p class="section-label">03 / PROJECT APPROACH</p>
+    <h2 class="section-title">A clear process. <span class="accent">Good work.</span></h2>
+    <p class="section-intro">
+      Every project is different, so I start by understanding what you need before recommending an approach. We agree on the scope, timeline and next steps before work begins.
+    </p>
+
+    <div class="process-grid">
+      <article class="process-card reveal">
+        <span class="process-number">01</span>
+        <h3>Let's talk</h3>
+        <p>We discuss your idea, business needs, intended users and what you want the project to achieve.</p>
+      </article>
+      <article class="process-card reveal">
+        <span class="process-number">02</span>
+        <h3>Plan the work</h3>
+        <p>I review the requirements and provide a suitable approach, proposal, quotation and estimated timeline.</p>
+      </article>
+      <article class="process-card reveal">
+        <span class="process-number">03</span>
+        <h3>Agree and begin</h3>
+        <p>We confirm the deliverables, responsibilities, timeline and payment terms. An initial deposit is usually agreed before work starts.</p>
+      </article>
+      <article class="process-card reveal">
+        <span class="process-number">04</span>
+        <h3>Build and review</h3>
+        <p>I work through the agreed tasks, share progress updates and make room for feedback at the appropriate stages.</p>
+      </article>
+      <article class="process-card reveal">
+        <span class="process-number">05</span>
+        <h3>Deliver and hand over</h3>
+        <p>We review the finished work against the agreed scope and arrange the final handover.</p>
+      </article>
+    </div>
+
+    <div class="process-note">
+      <i data-lucide="handshake"></i>
+      <p><strong>Working together:</strong> I take on projects directly and can also collaborate with other professionals when a project requires a wider team. For larger or specialised work, the arrangement is discussed before we begin.</p>
+    </div>
+    <div class="process-action">
+      <a class="btn btn-primary" href="https://wa.me/2349038784873?text=Hello%20Luxaim%20Digital%2C%20I%20would%20like%20to%20discuss%20a%20project.">Discuss a project <i data-lucide="arrow-up-right"></i></a>
+      <a class="btn btn-outline" href="mailto:josephaimuan@yahoo.com">Email instead <i data-lucide="mail"></i></a>
+    </div>
+  </div>
+</section>
+
 <!-- EXPERIENCE -->
 <section class="section" id="experience">
   <div class="container">
@@ -1557,9 +1622,9 @@ a:focus-visible, button:focus-visible {
           <span class="timuverse-cover-label">A LUXAIM DIGITAL PROJECT</span>
         </div>
         <div class="project-info">
-          <div class="project-type">PRODUCT DESIGN / WEB DEVELOPMENT</div>
+          <div class="project-type">PRODUCT DEVELOPMENT / IN PROGRESS</div>
           <h3>Timuverse — Local Discovery Platform</h3>
-          <p>A growing discovery platform connecting people with businesses, services, professionals and opportunities, beginning in Kaduna State.</p>
+          <p>A product initiative under development, focused on helping people discover local businesses, services and professionals. The platform is being developed in stages, with more details to be shared as the work progresses.</p>
           <span class="project-visit">Explore the project <i data-lucide="arrow-up-right"></i></span>
         </div>
       </a>
@@ -1569,7 +1634,7 @@ a:focus-visible, button:focus-visible {
         <div class="project-info">
           <div class="project-type">WEB DEVELOPMENT / DIGITAL DESIGN</div>
           <h3>Techvantage Innovations</h3>
-          <p>Contributed to website development and digital design as part of the Techvantage team, gaining practical experience working on a professional technology company’s digital presence.</p>
+          <p>I contributed to the frontend development of the Techvantage Innovations website, working collaboratively on its design and code as part of the development team.</p>
           <span class="project-visit">Visit website <i data-lucide="arrow-up-right"></i></span>
         </div>
       </a>
