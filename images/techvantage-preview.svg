@@ -1,40 +1,40 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
 <title id="title">Techvantage Innovations website preview</title>
-<desc id="desc">A designed preview inspired by the Techvantage Innovations website, showing its name, software and web development message, and technology services.</desc>
+<desc id="desc">A portfolio preview inspired by the purple, yellow and white visual identity shown on the Techvantage Innovations website.</desc>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101b2b"/><stop offset="1" stop-color="#1d3551"/></linearGradient>
-  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f0b15f"/><stop offset="1" stop-color="#d47b35"/></linearGradient>
-  <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#234b70"/><stop offset="1" stop-color="#142b43"/></linearGradient>
-  <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#050b12" flood-opacity=".38"/></filter>
+  <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#4d0a9f"/><stop offset=".58" stop-color="#6818bd"/><stop offset="1" stop-color="#8428d2"/></linearGradient>
+  <linearGradient id="yellow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffe64d"/><stop offset="1" stop-color="#ffd400"/></linearGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#281044" flood-opacity=".16"/></filter>
 </defs>
-<rect width="1200" height="675" fill="#0b1420"/>
-<rect x="34" y="30" width="1132" height="615" rx="22" fill="url(#bg)" stroke="#ffffff" stroke-opacity=".15"/>
-<rect x="34" y="30" width="1132" height="54" rx="22" fill="#0c1725"/>
-<circle cx="67" cy="57" r="6" fill="#e47d68"/><circle cx="88" cy="57" r="6" fill="#e5bd64"/><circle cx="109" cy="57" r="6" fill="#75c997"/>
-<text x="145" y="63" fill="#aebdca" font-family="Arial,sans-serif" font-size="15">www.techvantage.org</text>
-<rect x="65" y="111" width="1070" height="66" rx="8" fill="#13263b" stroke="#ffffff" stroke-opacity=".08"/>
-<text x="91" y="153" fill="#f4f6f8" font-family="Arial,sans-serif" font-size="26" font-weight="700">TECHVANTAGE</text>
-<text x="92" y="169" fill="#e8a455" font-family="Arial,sans-serif" font-size="8" letter-spacing="3">INNOVATIONS</text>
-<g fill="#c1ccd7" font-family="Arial,sans-serif" font-size="13"><text x="635" y="151">HOME</text><text x="720" y="151">ABOUT</text><text x="810" y="151">SERVICES</text><text x="920" y="151">BLOG</text></g>
-<rect x="1010" y="128" width="100" height="34" rx="5" fill="url(#accent)"/><text x="1030" y="150" fill="#142337" font-family="Arial,sans-serif" font-size="11" font-weight="700">CONTACT</text>
-<text x="92" y="245" fill="#e8a455" font-family="Arial,sans-serif" font-size="12" letter-spacing="3">SOFTWARE · WEB · DIGITAL SOLUTIONS</text>
-<text x="92" y="308" fill="#f7f4ed" font-family="Arial,sans-serif" font-size="47" font-weight="700">The Most Amazing</text>
-<text x="92" y="365" fill="#f7f4ed" font-family="Arial,sans-serif" font-size="47" font-weight="700">ICT firm in <tspan fill="#e8a455">Nigeria.</tspan></text>
-<text x="94" y="411" fill="#b7c4d1" font-family="Arial,sans-serif" font-size="17">Innovative technology solutions for</text>
-<text x="94" y="438" fill="#b7c4d1" font-family="Arial,sans-serif" font-size="17">businesses ready to move forward.</text>
-<rect x="92" y="478" width="150" height="45" rx="5" fill="url(#accent)"/><text x="116" y="506" fill="#142337" font-family="Arial,sans-serif" font-size="13" font-weight="700">START A PROJECT</text>
-<g filter="url(#shadow)">
-<rect x="700" y="220" width="370" height="310" rx="18" fill="url(#panel)" stroke="#8ab2d3" stroke-opacity=".25"/>
-<circle cx="886" cy="365" r="110" fill="#e8a455" fill-opacity=".08"/>
-<circle cx="886" cy="365" r="78" fill="none" stroke="#e8a455" stroke-width="2" stroke-opacity=".8"/>
-<circle cx="886" cy="365" r="51" fill="none" stroke="#80b6d7" stroke-width="2" stroke-opacity=".9"/>
-<path d="M810 365h152M886 289v152M832 311l108 108M940 311 832 419" stroke="#e8a455" stroke-opacity=".55" stroke-width="2"/>
-<rect x="844" y="323" width="84" height="84" rx="16" fill="#e8a455"/>
-<path d="M865 385v-40h11l10 17 10-17h11v40h-11v-21l-10 15-10-15v21z" fill="#172b40"/>
-<rect x="730" y="555" width="112" height="43" rx="7" fill="#1b3854" stroke="#ffffff" stroke-opacity=".12"/>
-<rect x="858" y="555" width="112" height="43" rx="7" fill="#1b3854" stroke="#ffffff" stroke-opacity=".12"/>
-<rect x="986" y="555" width="112" height="43" rx="7" fill="#1b3854" stroke="#ffffff" stroke-opacity=".12"/>
-<g fill="#d9e4ed" font-family="Arial,sans-serif" font-size="10" text-anchor="middle"><text x="786" y="581">WEB DEVELOPMENT</text><text x="914" y="581">UI / UX DESIGN</text><text x="1042" y="581">SOFTWARE</text></g>
+<rect width="1200" height="675" fill="#f5f3f8"/>
+<rect x="30" y="25" width="1140" height="625" rx="18" fill="#fff" filter="url(#shadow)"/>
+<path d="M48 25h1104a18 18 0 0 1 18 18v30H30V43a18 18 0 0 1 18-18z" fill="#f0edf4"/>
+<circle cx="60" cy="49" r="6" fill="#d9cfe5"/><circle cx="82" cy="49" r="6" fill="#d9cfe5"/><circle cx="104" cy="49" r="6" fill="#d9cfe5"/>
+<rect x="145" y="38" width="390" height="22" rx="11" fill="#fff"/><text x="164" y="54" fill="#80768b" font-family="Arial,sans-serif" font-size="12">www.techvantage.org</text>
+<rect x="30" y="73" width="1140" height="75" fill="#fff"/>
+<g transform="translate(70 91)">
+  <path d="M0 26 25 2l25 24-25 24z" fill="none" stroke="#6514b5" stroke-width="3"/>
+  <path d="M14 26h22M25 15v22" stroke="#6514b5" stroke-width="3"/>
+  <text x="64" y="24" fill="#4e168b" font-family="Arial,sans-serif" font-size="22" font-weight="700">TECHVANTAGE</text>
+  <text x="65" y="41" fill="#81748e" font-family="Arial,sans-serif" font-size="8" letter-spacing="2">INNOVATIONS</text>
 </g>
-<text x="92" y="590" fill="#8397aa" font-family="Arial,sans-serif" font-size="11" letter-spacing="2">WEBSITE PROJECT PREVIEW</text>
+<g fill="#51485a" font-family="Arial,sans-serif" font-size="13"><text x="650" y="116">HOME</text><text x="730" y="116">ABOUT</text><text x="815" y="116">SERVICES</text><text x="915" y="116">BLOG</text></g>
+<rect x="1000" y="94" width="118" height="38" rx="4" fill="url(#yellow)"/><text x="1025" y="118" fill="#27133e" font-family="Arial,sans-serif" font-size="12" font-weight="700">CONTACT US</text>
+<rect x="30" y="148" width="1140" height="330" fill="url(#purple)"/>
+<path d="M850 148h320v330H980c-65-88-107-195-130-330z" fill="#fff" fill-opacity=".045"/>
+<path d="M930 148h240v330h-95c-45-104-83-218-145-330z" fill="#fff" fill-opacity=".035"/>
+<text x="88" y="218" fill="#fff" fill-opacity=".85" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">TECHNOLOGY THAT MOVES BUSINESS FORWARD</text>
+<text x="88" y="281" fill="#fff" font-family="Arial,sans-serif" font-size="43" font-weight="700">Would You Like to Get</text>
+<text x="88" y="334" fill="#fff" font-family="Arial,sans-serif" font-size="43" font-weight="700">Consultation of <tspan fill="#ffe04a">Google</tspan></text>
+<text x="90" y="377" fill="#f1e8ff" font-family="Arial,sans-serif" font-size="17">Google based ICT consultancy firm with a diverse,</text>
+<text x="90" y="403" fill="#f1e8ff" font-family="Arial,sans-serif" font-size="17">experienced team working together.</text>
+<rect x="90" y="426" width="132" height="39" rx="3" fill="url(#yellow)"/><text x="118" y="451" fill="#27133e" font-family="Arial,sans-serif" font-size="12" font-weight="700">LEARN MORE</text>
+<rect x="30" y="478" width="1140" height="172" fill="#fff"/>
+<text x="80" y="522" fill="#5d17a9" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2">WHAT WE DO</text>
+<text x="80" y="555" fill="#30273a" font-family="Arial,sans-serif" font-size="25" font-weight="700">Technology services built around your needs</text>
+<g transform="translate(82 580)">
+  <g><rect width="48" height="42" rx="8" fill="#f5edff"/><path d="M12 28V14h24v14M17 19h14M17 24h9" fill="none" stroke="#6a19b8" stroke-width="2"/><text x="61" y="17" fill="#4a3b58" font-family="Arial,sans-serif" font-size="12" font-weight="700">WEB DEVELOPMENT</text></g>
+  <g transform="translate(340 0)"><rect width="48" height="42" rx="8" fill="#f5edff"/><rect x="12" y="8" width="24" height="26" rx="3" fill="none" stroke="#6a19b8" stroke-width="2"/><path d="M17 14h14M17 20h14M17 26h8" stroke="#6a19b8" stroke-width="2"/><text x="61" y="17" fill="#4a3b58" font-family="Arial,sans-serif" font-size="12" font-weight="700">MOBILE APP DEVELOPMENT</text></g>
+  <g transform="translate(700 0)"><rect width="48" height="42" rx="8" fill="#f5edff"/><path d="M10 30 20 19l7 6 11-15" fill="none" stroke="#6a19b8" stroke-width="2.5"/><circle cx="38" cy="10" r="3" fill="#ffd400"/><text x="61" y="17" fill="#4a3b58" font-family="Arial,sans-serif" font-size="12" font-weight="700">DIGITAL SOLUTIONS</text></g>
+</g>
 </svg>
