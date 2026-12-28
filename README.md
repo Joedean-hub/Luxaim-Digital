@@ -20,6 +20,8 @@ Graphic design and branding
 
 Digital marketing
 
+Project management and coordination
+
 Other digital solutions for businesses and individuals
 
 You will also find projects I have worked on with other people. I try to be clear about my part in each project.
