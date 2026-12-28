@@ -26,6 +26,27 @@ Other digital solutions for businesses and individuals
 
 You will also find projects I have worked on with other people. I try to be clear about my part in each project.
 
+## Selected work
+
+**Timuverse**  
+A local discovery platform initiative under development. The project is being developed in stages and is not presented as a completed production platform.
+
+**Techvantage Innovations**  
+A collaborative website project. My contribution included frontend development, working on the design and code as part of the development team.  
+Website: https://www.techvantage.org/
+
+**Logistix by Inixien**  
+A visual identity project where I created the logo and supporting graphics, then prepared a mockup presentation. Tools included CorelDRAW, Adobe Photoshop and Canva.
+
+**Go Pharma**  
+A logo design project. I developed three options and presented them to the client for selection, using CorelDRAW and Adobe Photoshop.
+
+The project descriptions are intended to make individual contributions clear, especially where work was collaborative.
+
+## Project approach
+
+The website now outlines how I approach enquiries and delivery: understand the requirements, agree on scope and timeline, confirm payment terms, share progress, review and hand over the agreed work. The exact process can vary depending on the project.
+
 ## Tools and technologies
 
 I used HTML, CSS and JavaScript to build the website. It also uses Lucide icons and Google Fonts.
