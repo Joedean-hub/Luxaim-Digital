@@ -339,6 +339,38 @@ footer{background:#21172F;border-color:rgba(255,255,255,.10);color:#BEB5C9}
 }
 @media(prefers-reduced-motion:reduce){.category,.btn,.founder-card{transition:none!important}}
 
+
+/* Compact directory cards with details revealed on demand. */
+.founder-grid{grid-template-columns:repeat(auto-fit,minmax(255px,1fr));align-items:start;gap:18px}
+.founder-card{display:block;min-height:0;padding:0;overflow:hidden;border-radius:16px;background:#faf8fd;border:1px solid rgba(57,39,78,.12);box-shadow:0 9px 26px rgba(42,29,61,.045);transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+.founder-card:hover{transform:translateY(-3px);border-color:rgba(118,84,200,.28);box-shadow:0 15px 34px rgba(42,29,61,.09)}
+.listing-details{width:100%}
+.listing-summary{display:flex;flex-direction:column;gap:12px;min-height:205px;padding:20px;list-style:none;cursor:pointer}
+.listing-summary::-webkit-details-marker{display:none}
+.listing-summary::marker{content:""}
+.listing-summary-main{display:flex;align-items:center;gap:14px;min-width:0}
+.listing-summary-main .founder-identity-image{width:66px;height:66px;flex:0 0 66px;margin:0;border-radius:13px;object-fit:cover}
+.listing-summary-main .founder-identity-image.portrait{border-radius:50%}
+.listing-summary-main .founder-identity-image.logo{object-fit:contain;background:#fff;padding:6px}
+.listing-summary-main img:not(.founder-identity-image){width:66px;height:66px;flex:0 0 66px;object-fit:cover;border-radius:13px;margin:0}
+.listing-summary-copy{min-width:0}
+.listing-summary-copy .listing-type{font:9px 'DM Mono',monospace;letter-spacing:1px;text-transform:uppercase;color:#7042bd;margin-bottom:5px}
+.listing-summary-copy h3{font-size:17px;line-height:1.25;color:#2a2038;margin:0 0 4px}
+.listing-summary-copy .provider{font-size:11px;line-height:1.45;color:#766d81;margin:0}
+.listing-summary-location{display:block;padding-top:10px;border-top:1px solid rgba(57,39,78,.1);font-size:10px;line-height:1.5;color:#766d81}
+.listing-summary-action{display:flex;align-items:center;justify-content:space-between;margin-top:auto;color:#6848b8;font-size:11px;font-weight:700}
+.listing-summary-action span{display:grid;place-items:center;width:25px;height:25px;border-radius:50%;background:#eee9f8;font-size:17px;transition:transform .2s ease}
+.listing-details[open] .listing-summary{background:#f3eff9}
+.listing-details[open] .listing-summary-action span{transform:rotate(45deg)}
+.listing-expanded{padding:0 20px 21px;border-top:1px solid rgba(57,39,78,.1)}
+.listing-expanded .description{margin:15px 0;color:#70677d;font-size:12px;line-height:1.75}
+.listing-expanded .listing-meta{display:grid;gap:6px;padding:12px 0;border-top:1px solid rgba(57,39,78,.1);border-bottom:1px solid rgba(57,39,78,.1);font-size:10px;line-height:1.55;color:#766d81}
+.listing-expanded .listing-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:15px}
+.listing-expanded .listing-actions .btn{padding:9px 12px;font-size:10px}
+.listing-expanded video{display:block;max-height:420px;object-fit:contain}
+.listing-expanded img{max-width:100%}
+@media(max-width:650px){.founder-grid{grid-template-columns:1fr}.listing-summary{min-height:0;padding:17px}.listing-expanded{padding:0 17px 18px}}
+
 </style></head><body>
 <header><div class="container nav"><a class="brand" href="#home" aria-label="Timuverse home"><span class="brand-mark" aria-hidden="true">T</span><span>TIMUVERSE<small>YOUR WORLD · WITHIN REACH</small></span></a><button class="menu" id="menu" aria-label="Toggle menu"><i data-lucide="menu"></i></button><ul class="navlinks" id="navlinks"><li><a class="active" href="#home">Home</a></li><li><a href="#discover">Explore categories</a></li><li><a href="#how">How it works</a></li><li><a href="#join">Get connected</a></li><li><a class="nav-cta" href="#join">Be part of Timuverse</a></li></ul></div></header>
 <main><section class="hero" id="home"><div class="container"><div class="hero-inner"><p class="eyebrow">LOCAL DISCOVERY, MADE MORE HUMAN</p><p class="eyebrow">BUSINESSES · SERVICES · PEOPLE · OPPORTUNITIES</p><h1>Find what you need. <span class="accent">Meet who can help.</span></h1><p class="lead">Timuverse brings businesses, services, skilled people and opportunities into one easier place to discover. Find local options, connect directly with the people behind them, or tell us what you need and let us help you look. We are starting in Kaduna, with a vision to make useful connections easier to find everywhere.</p><div class="hero-actions"><a class="btn btn-primary" href="#discover">Explore categories <i data-lucide="arrow-down-right"></i></a><a class="btn btn-outline" href="#join">List your business or make a request <i data-lucide="arrow-up-right"></i></a></div><p class="hero-note"><span>●</span> Kaduna pilot · Building our first network of approved listings and useful connections.</p></div><div class="hero-scene" aria-hidden="true"><div class="hero-scene-core"><div class="hero-ring"></div><div class="hero-ring ring-two"></div><div class="hero-ring ring-three"></div><div class="hero-orb"></div></div><div class="hero-chip chip-one"><i data-lucide="compass"></i> Discover locally</div><div class="hero-chip chip-two"><i data-lucide="handshake"></i> Make connections</div><div class="hero-chip chip-three"><i data-lucide="sparkles"></i> Find new possibilities</div></div></div></section>
@@ -367,28 +399,28 @@ footer{background:#21172F;border-color:rgba(255,255,255,.10);color:#BEB5C9}
 <a class="category category-link" href="#requestForm" data-category="Other" data-search="something else in Kaduna" data-listing-category="" aria-label="Request something else"><span class="icon"><i data-lucide="compass"></i></span><h3>More to discover</h3><p>Have something unique? There is room for businesses and services of all kinds.</p><span class="category-action">Explore this category <i data-lucide="arrow-up-right"></i></span></a>
 </div></div></section>
 <section class="section founder-listings" id="founding-listings"><div class="container"><div class="section-head"><p class="label">OUR FIRST PROFESSIONAL LISTINGS</p><h2>Starting with the people <span class="accent">building the connection.</span></h2><p>Meet the first independent professionals and digital businesses joining Timuverse. Each listing is organised around the services people may be searching for.</p></div><div class="listing-search"><label class="field full" for="founderSearch">Search current directory listings<input id="founderSearch" type="search" placeholder="Try web developer, website design, mechanic, nail technician..." autocomplete="off"></label><div class="directory-filters"><label class="field">State<select id="listingStateFilter"><option value="">All states</option><option value="Kaduna">Kaduna</option></select></label><label class="field">LGA<select id="listingLgaFilter"><option value="">All LGAs</option><option>Birnin Gwari</option><option>Chikun</option><option>Giwa</option><option>Igabi</option><option>Ikara</option><option>Jaba</option><option>Jema’a</option><option>Kachia</option><option>Kaduna North</option><option>Kaduna South</option><option>Kagarko</option><option>Kajuru</option><option>Kaura</option><option>Kauru</option><option>Kubau</option><option>Kudan</option><option>Lere</option><option>Makarfi</option><option>Sabon Gari</option><option>Sanga</option><option>Soba</option><option>Zangon Kataf</option><option>Zaria</option></select></label><label class="field">Sort results<select id="listingSort"><option value="location-name">Location, then A–Z</option><option value="name">Name A–Z</option></select></label></div><p id="founderSearchStatus" class="founder-note" aria-live="polite">Browse the current founding listings. Results are grouped by available location details and then sorted alphabetically.</p><p id="directoryEmpty" class="founder-note" hidden>No matching listings yet. Try another keyword or category, or tell us what you need.</p></div><div class="founder-grid" id="founderResults">
-<article class="founder-card" data-category="Technology|Events & Creativity|Professional Services" data-state="Kaduna" data-keywords="Joseph Lucky Timothy full-stack developer web developer website developer website development web design software developer software engineer frontend front-end backend back-end programmer coding web application mobile app app development React Node.js PHP JavaScript HTML CSS database developer IT support API developer responsive website e-commerce website website maintenance UI UX developer digital solutions graphic designer graphic design logo design branding brand identity visual identity user interface user experience social media design flyer poster banner business card creative designer illustrator digital design digital marketing social media marketing SEO search engine optimisation online visibility content marketing digital strategy social media manager business promotion online advertising marketing consultant project management WordPress digital creative">
-<p class="listing-type">Professional · Technology, Creative & Digital Services</p>
-<img class="founder-identity-image portrait" src="assets/images/joseph-lucky-timothy.jpg" alt="Joseph Lucky Timothy" loading="lazy">
-<h3>Joseph Lucky Timothy</h3>
-<p class="provider">Full-Stack Developer & Digital Creative</p>
+<article class="founder-card" data-category="Technology|Events & Creativity|Professional Services" data-state="Kaduna" data-keywords="Joseph Lucky Timothy full-stack developer web developer website developer website development web design software developer software engineer frontend front-end backend back-end programmer coding web application mobile app app development React Node.js PHP JavaScript HTML CSS database developer IT support API developer responsive website e-commerce website website maintenance UI UX developer digital solutions graphic designer graphic design logo design branding brand identity visual identity user interface user experience social media design flyer poster banner business card creative designer illustrator digital design digital marketing social media marketing SEO search engine optimisation online visibility content marketing digital strategy social media manager business promotion online advertising marketing consultant project management WordPress digital creative"><details class="listing-details"><summary class="listing-summary"><div class="listing-summary-main"><img class="founder-identity-image portrait" src="assets/images/joseph-lucky-timothy.jpg" alt="Joseph Lucky Timothy" loading="lazy"><div class="listing-summary-copy"><p class="listing-type">Professional · Technology, Creative & Digital Services</p><h3>Joseph Lucky Timothy</h3><p class="provider">Full-Stack Developer & Digital Creative</p></div></div><span class="listing-summary-location">📍 Kaduna, Nigeria · Remote projects considered</span><span class="listing-summary-action">View profile <span aria-hidden="true">＋</span></span></summary><div class="listing-expanded">
+
+
+
+
 <p class="description">One professional profile bringing together web and app development, responsive websites, web applications, UI/UX design, graphic design, logo and brand identity, digital marketing, SEO, online visibility, website maintenance and digital project support.</p>
 <div class="listing-meta"><span>📍 Kaduna, Nigeria · Remote projects considered</span><span>Portfolio: joedean-hub.github.io/Luxaim-Digital</span><span>Self-submitted founding listing · Details subject to review</span></div>
 <div class="listing-actions"><a class="btn btn-primary" href="https://wa.me/2349038784873?text=Hello%2C%20I%20found%20your%20professional%20profile%20on%20Timuverse.%20I%27d%20like%20to%20discuss%20your%20services." target="_blank" rel="noopener noreferrer">Contact on WhatsApp</a><a class="btn btn-outline" href="https://joedean-hub.github.io/Luxaim-Digital/" target="_blank" rel="noopener noreferrer">View portfolio</a></div>
-</article>
-<article class="founder-card" data-category="Technology" data-state="Kaduna" data-keywords="digital studio digital agency web development website design web apps mobile apps UI UX graphic design branding logo design WordPress SEO search engine optimisation website maintenance digital marketing project management Nigeria Kaduna Abuja">
-<p class="listing-type">Digital Studio · Technology & Creative Services</p>
-<img class="founder-identity-image logo" src="assets/images/luxaimdigital-logo.jpeg" alt="Luxaim Digital logo" loading="lazy">
-<h3>Luxaim Digital</h3>
-<p class="provider">Independent Digital Studio</p>
+</div></details></article>
+<article class="founder-card" data-category="Technology" data-state="Kaduna" data-keywords="digital studio digital agency web development website design web apps mobile apps UI UX graphic design branding logo design WordPress SEO search engine optimisation website maintenance digital marketing project management Nigeria Kaduna Abuja"><details class="listing-details"><summary class="listing-summary"><div class="listing-summary-main"><img class="founder-identity-image logo" src="assets/images/luxaimdigital-logo.jpeg" alt="Luxaim Digital logo" loading="lazy"><div class="listing-summary-copy"><p class="listing-type">Digital Studio · Technology & Creative Services</p><h3>Luxaim Digital</h3><p class="provider">Independent Digital Studio</p></div></div><span class="listing-summary-location">📍 Nigeria · Kaduna-focused discovery · Remote projects considered</span><span class="listing-summary-action">View profile <span aria-hidden="true">＋</span></span></summary><div class="listing-expanded">
+
+
+
+
 <p class="description">An independent digital studio led by Joseph Lucky Timothy, bringing together web and mobile development, web applications, UI/UX design, graphic design, branding, WordPress, SEO, website maintenance and practical digital support for businesses and individuals.</p>
 <div class="listing-meta"><span>📍 Nigeria · Kaduna-focused discovery · Remote projects considered</span><span>Website: joedean-hub.github.io/Luxaim-Digital</span><span>Studio listing · Independently operated</span></div>
 <div class="listing-actions"><a class="btn btn-primary" href="https://joedean-hub.github.io/Luxaim-Digital/#contact" target="_blank" rel="noopener noreferrer">Contact Luxaim Digital</a><a class="btn btn-outline" href="https://joedean-hub.github.io/Luxaim-Digital/" target="_blank" rel="noopener noreferrer">Visit studio website</a></div>
-</article>
-<article class="founder-card" data-category="Events & Creativity|Professional Services" data-state="Kaduna" data-lga="Chikun" data-area="Tsaunin Kura Unguwan Boro Sabon Tasha" data-keywords="TyrantArtistry Tyrant Studios artist artists visual artist painter painting muralist mural murals wall art portrait artist illustrator illustration graphic designer graphic design logo design brand designer branding brand identity creative designer digital artist 2D animator 3D animator animation artwork custom artwork commissioned art creative services Abuja Kaduna Chikun Tsaunin Kura Unguwan Boro Sabon Tasha">
-<p class="listing-type">Creative Professional · Art & Design</p>
-<h3>TyrantArtistry</h3>
-<p class="provider">Artist · Painter · Visual Artist · Muralist · Graphic Designer</p>
+</div></details></article>
+<article class="founder-card" data-category="Events & Creativity|Professional Services" data-state="Kaduna" data-lga="Chikun" data-area="Tsaunin Kura Unguwan Boro Sabon Tasha" data-keywords="TyrantArtistry Tyrant Studios artist artists visual artist painter painting muralist mural murals wall art portrait artist illustrator illustration graphic designer graphic design logo design brand designer branding brand identity creative designer digital artist 2D animator 3D animator animation artwork custom artwork commissioned art creative services Abuja Kaduna Chikun Tsaunin Kura Unguwan Boro Sabon Tasha"><details class="listing-details"><summary class="listing-summary"><div class="listing-summary-main"><img src="assets/images/tyrantartistry-main.jpeg" alt="TyrantArtistry featured artwork" loading="lazy" style="width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:8px;margin:0 0 14px"><div class="listing-summary-copy"><p class="listing-type">Creative Professional · Art & Design</p><h3>TyrantArtistry</h3><p class="provider">Artist · Painter · Visual Artist · Muralist · Graphic Designer</p></div></div><span class="listing-summary-location">📍 Tsaunin Kura, Unguwan Boro, Sabon Tasha · Chikun LGA, Kaduna State</span><span class="listing-summary-action">View profile <span aria-hidden="true">＋</span></span></summary><div class="listing-expanded">
+
+
+
 <img src="assets/images/tyrantartistry-main.jpeg" alt="TyrantArtistry featured artwork" loading="lazy" style="width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:8px;margin:0 0 14px">
 <p class="description">A multidisciplinary artist and creative professional specialising in painting, visual art, murals, graphic design, illustration and brand design, with 2D and 3D animation in development. From original artwork to visual identities and creative concepts, TyrantArtistry brings ideas to life. <strong>TyrantStudios — Coming soon.</strong></p>
 <div class="listing-meta"><span>📍 Tsaunin Kura, Unguwan Boro, Sabon Tasha · Chikun LGA, Kaduna State</span><span>Also serves Abuja</span><span>Artist-provided details · Public contact authorised</span></div>
@@ -400,7 +432,7 @@ footer{background:#21172F;border-color:rgba(255,255,255,.10);color:#BEB5C9}
 </div>
 <video controls preload="metadata" playsinline style="width:100%;margin-top:12px;border-radius:8px;background:#211833" aria-label="TyrantArtistry showreel"><source src="assets/videos/tyrantartistry-showreel.mp4" type="video/mp4">Your browser does not support the video tag.</video>
 <div class="listing-actions"><a class="btn btn-primary" href="https://wa.me/2348029859684?text=Hello%2C%20I%20found%20TyrantArtistry%20on%20Timuverse.%20I%27d%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener noreferrer">WhatsApp: +234 802 985 9684</a><a class="btn btn-outline" href="https://www.instagram.com/lamaarr_/" target="_blank" rel="noopener noreferrer">@lamaarr_</a><a class="btn btn-outline" href="https://www.instagram.com/tyrantartistry/" target="_blank" rel="noopener noreferrer">Instagram</a><a class="btn btn-outline" href="https://www.tiktok.com/@tyrantartistry" target="_blank" rel="noopener noreferrer">TikTok</a></div>
-</article>
+</div></details></article>
 
 </div><p class="founder-note">The first three listings are separate professional service listings belonging to Joseph Lucky Timothy. Luxaim Digital is shown separately as an independent digital studio. These are self-submitted founding listings and do not represent third-party verification or endorsement. Please discuss project scope, timelines and fees directly before engaging. Timuverse identifies them as founding listings; this does not represent third-party verification or an endorsement. Please discuss project scope, timelines and fees directly before engaging.</p></div></section>
 <section class="section how" id="how"><div class="container"><div class="section-head"><p class="label">SIMPLE BY DESIGN</p><h2>How the connection <span class="accent">happens.</span></h2><p>Our goal is to make discovery straightforward, whether you are offering something or looking for it.</p></div><div class="steps"><article class="step"><p class="step-no">01 / SHARE</p><h3>Tell us what you offer or need</h3><p>Businesses and professionals can submit their details. Visitors can tell us what they're searching for and where.</p></article><article class="step"><p class="step-no">02 / REVIEW</p><h3>We review and organise</h3><p>We check submitted details, confirm permission and organise approved information by category and location before publication.</p></article><article class="step"><p class="step-no">03 / CONNECT</p><h3>Make the connection</h3><p>Contact businesses directly, or submit a request. During our Kaduna pilot, we can manually help identify relevant options when available. A match is not guaranteed.</p></article></div></div></section>
@@ -452,6 +484,17 @@ locationButton.addEventListener('click',()=>{
 });
 
 const states=['Abia','Adamawa','Akwa Ibom','Anambra','Bauchi','Bayelsa','Benue','Borno','Cross River','Delta','Ebonyi','Edo','Ekiti','Enugu','Gombe','Imo','Jigawa','Kaduna','Kano','Katsina','Kebbi','Kogi','Kwara','Lagos','Nasarawa','Niger','Ogun','Ondo','Osun','Oyo','Plateau','Rivers','Sokoto','Taraba','Yobe','Zamfara','Abuja (FCT)'];document.querySelectorAll('.state').forEach(s=>states.forEach(v=>{const o=document.createElement('option');o.value=v;o.textContent=v;s.appendChild(o)}));
+
+
+/* Keep only one profile expanded at a time for a calmer directory experience. */
+document.querySelectorAll('#founderResults .listing-details').forEach(details=>{
+  details.addEventListener('toggle',()=>{
+    if(!details.open) return;
+    document.querySelectorAll('#founderResults .listing-details[open]').forEach(other=>{
+      if(other!==details) other.open=false;
+    });
+  });
+});
 
 /* Unified founding-listing discovery: keyword, category and location filters. */
 const founderSearch=document.getElementById('founderSearch');
