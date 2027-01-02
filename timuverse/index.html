@@ -663,7 +663,7 @@ try{
     const saved=JSON.parse(previous);
     if(saved.state)discoveryState.value=saved.state;
     if(saved.lga)discoveryLga.value=saved.lga;
-    if(saved.area){discoveryArea.value=saved.area;selectedDiscoveryArea=saved.area;}
+    if(saved.area)discoveryArea.value=saved.area;
     if(saved.interest){const radio=discoveryForm.querySelector('input[name="discoveryInterest"][value="'+saved.interest+'"]');if(radio)radio.checked=true;}
   }
   openDiscovery();
