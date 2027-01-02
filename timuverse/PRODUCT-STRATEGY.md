@@ -209,3 +209,17 @@ A useful Timuverse post or listing is published → the author shares its permal
 
 ### Current sharing/support implementation status
 The current static page now has working outbound share links for the Timuverse landing page (native share where supported, X, Facebook, WhatsApp, Telegram and copy link), and a community contribution form can include an external public-post URL for manual review. This is not automated social cross-posting, OAuth integration, external-content embedding, or a live community feed. The Assist panel describes the planned grounded AI workflow; the current human contact is a direct WhatsApp link. No production AI assistant or staffed support inbox is live yet.
+
+
+## Multi-page information architecture
+
+The public Timuverse website is organised as a multi-page experience rather than one long scrolling landing page. Primary navigation links to dedicated pages:
+- `index.html`: Home and current location/discovery entry point.
+- `discover.html`: category taxonomy and discovery entry points.
+- `ecosystem.html`: connected product pillars and how they reinforce one another.
+- `property.html`: property vertical, participant types and safety guidance.
+- `community.html`: community purpose, contribution routes, sharing and moderation expectations.
+- `how-it-works.html`: user journey and current operating principles.
+- `get-connected.html`: entry points for providers, seekers, property participants and community contributors.
+
+Keep the shared navigation, visual system, footer and page metadata consistent. Each page should be independently maintainable as Timuverse grows. Forms and live data should be connected to the appropriate backend workflows; do not create placeholder controls that imply functionality that is not available. The existing intake forms remain on the homepage and are linked from relevant page actions. The dedicated pages are structured information architecture, not a claim that the full marketplace/community backend is live.
