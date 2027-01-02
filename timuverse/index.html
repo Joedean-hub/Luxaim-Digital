@@ -424,7 +424,7 @@ footer{background:#21172F;border-color:rgba(255,255,255,.10);color:#BEB5C9}
     <h2 id="discoveryTitle">Let’s find what you need.</h2>
     <p id="discoveryDescription" class="discovery-intro">Timuverse is built for Nigeria. Confirm your location so we can recommend relevant businesses, services, professionals and opportunities nearby.</p>
     <div class="discovery-location">
-      <div><strong>Your area</strong><p>Use your location for guidance, or enter an area yourself.</p></div>
+      <div><strong>Your area</strong><p>Use your device location for an approximate area lookup, or enter an area yourself. Location lookup uses OpenStreetMap; your precise coordinates are never displayed publicly.</p></div>
       <button class="btn btn-outline" id="useDiscoveryLocation" type="button"><i data-lucide="map-pin"></i> Use my location</button>
     </div>
     <p class="discovery-status" id="discoveryLocationStatus" role="status" aria-live="polite">We do not store or send your GPS coordinates. For now, recommendations use the State and LGA you select below.</p>
@@ -444,7 +444,7 @@ footer{background:#21172F;border-color:rgba(255,255,255,.10);color:#BEB5C9}
     </form>
   </section>
 </div>
-<section class="section" id="discover"><div class="container"><div class="section-head"><p class="label">A LITTLE BIT OF EVERYTHING</p><h2>A clearer way to discover <span class="accent">what your world has to offer.</span></h2><p>Our first focus is Kaduna. Explore the categories we're onboarding, then use the forms below to submit a business or tell us what you need. Listings are reviewed before publication.</p></div><div class="timu-search" role="search" aria-label="Search Timuverse categories">
+<section class="section" id="discover"><div class="container"><div class="section-head"><p class="label">A LITTLE BIT OF EVERYTHING</p><h2>A clearer way to discover <span class="accent">what your world has to offer.</span></h2><p>Timuverse is NG-only: built for Nigerian customers and Nigerian businesses. We welcome registered companies, informal traders, home businesses, market sellers, online vendors, artisans, freelancers and independent professionals. Our launch focus is Kaduna, with coverage expanding as local listings are reviewed.</p></div><div class="timu-search" role="search" aria-label="Search Timuverse categories">
   <label class="timu-search-label" for="categorySearch">SEARCH TIMUVERSE</label>
   <div class="timu-search-field">
     <i data-lucide="search" aria-hidden="true"></i>
@@ -533,7 +533,7 @@ footer{background:#21172F;border-color:rgba(255,255,255,.10);color:#BEB5C9}
 <form class="form-card" id="businessForm"><input type="hidden" name="Country" value="Nigeria"><span class="tag">FOR BUSINESSES & PROFESSIONALS</span><h3>Get your business listed</h3><p>Tell us about your business, products or services so we can review your details for inclusion.</p><div class="fields">
 <label class="field full">Business / professional name *<input name="Business or professional name" required placeholder="Name people know you by"></label>
 <label class="field">Contact person *<input name="Contact person" required placeholder="Your name"></label>
-<label class="field">Category *<select name="Category" required><option value="">Choose category</option><option>Fashion & Clothing</option><option>Beauty & Personal Care</option><option>Food & Hospitality</option><option>Retail & Shopping</option><option>Transport & Automotive</option><option>Real Estate & Home Services</option><option>Technology</option><option>Education & Careers</option><option>Health & Wellness</option><option>Events & Entertainment</option><option>Agriculture & Supply</option><option>Professional Services</option><option>Other</option></select></label>
+<label class="field">Category *<select name="Category" required><option value="">Choose category</option><option>Fashion & Clothing</option><option>Beauty & Personal Care</option><option>Food & Hospitality</option><option>Retail & Shopping</option><option>Transport & Automotive</option><option>Real Estate & Home Services</option><option>Technology</option><option>Education & Careers</option><option>Health & Wellness</option><option>Events & Entertainment</option><option>Agriculture & Supply</option><option>Professional Services</option><option>Finance & Insurance</option><option>Legal Services</option><option>Construction & Building</option><option>Manufacturing</option><option>Wholesale & Distribution</option><option>Logistics & Delivery</option><option>Household & Repairs</option><option>Personal & Family Services</option><option>Travel & Tourism</option><option>Sports & Fitness</option><option>Pets & Animal Services</option><option>NGOs & Community Organisations</option><option>Public & Community Services</option><option>Other</option></select></label>
 <label class="field">Nigerian State *<select name="State" class="state" required><option value="">Select Nigerian state</option></select></label>
 <label class="field">City / area *<input name="City or area" required placeholder="e.g. Barnawa, Kaduna"></label><label class="field">Kaduna LGA (if applicable)<select name="Kaduna LGA"><option value="">Select LGA (optional)</option><option>Birnin Gwari</option><option>Chikun</option><option>Giwa</option><option>Igabi</option><option>Ikara</option><option>Jaba</option><option>Jema’a</option><option>Kachia</option><option>Kaduna North</option><option>Kaduna South</option><option>Kagarko</option><option>Kajuru</option><option>Kaura</option><option>Kauru</option><option>Kubau</option><option>Kudan</option><option>Lere</option><option>Makarfi</option><option>Sabon Gari</option><option>Sanga</option><option>Soba</option><option>Zangon Kataf</option><option>Zaria</option></select></label><label class="field">Phone / WhatsApp *<input name="Phone or WhatsApp" type="tel" required placeholder="+234..."></label>
 <label class="field">Email (optional)<input name="Email" type="email" placeholder="you@example.com"></label>
@@ -605,7 +605,7 @@ document.getElementById('useDiscoveryLocation').addEventListener('click',()=>{
         discoveryLocationStatus.textContent='We found an approximate Nigerian area. Please check and confirm the State, LGA and neighbourhood before continuing.';
       }
     }catch(lookupError){discoveryLocationStatus.textContent='Location permission granted. Please confirm your Nigerian State, LGA and area manually.';}
-    discoveryLocationStatus.textContent='Location permission granted. We will use an approximate area to suggest nearby listings. Your precise coordinates are not shown publicly or saved in your profile. Please confirm the area below.';
+    discoveryLocationStatus.textContent='Location permission granted. We use your coordinates for an approximate area lookup through OpenStreetMap. They are not shown publicly or saved in your Timuverse profile. Please confirm the area below.';
     locationStatus.textContent='Location permission granted. Confirm your area to see matching listings.';
     button.disabled=false;
   },error=>{
