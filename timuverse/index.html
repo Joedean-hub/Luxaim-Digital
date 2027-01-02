@@ -603,9 +603,8 @@ document.getElementById('useDiscoveryLocation').addEventListener('click',()=>{
         if(lga)discoveryLga.value=lga;
         discoveryArea.value=a.suburb||a.neighbourhood||a.city||a.town||a.village||'';
         discoveryLocationStatus.textContent='We found an approximate Nigerian area. Please check and confirm the State, LGA and neighbourhood before continuing.';
-      }
+      }else{discoveryLocationStatus.textContent='Location permission granted. Please confirm your Nigerian State, LGA and area manually.';}
     }catch(lookupError){discoveryLocationStatus.textContent='Location permission granted. Please confirm your Nigerian State, LGA and area manually.';}
-    discoveryLocationStatus.textContent='Location permission granted. We use your coordinates for an approximate area lookup through OpenStreetMap. They are not shown publicly or saved in your Timuverse profile. Please confirm the area below.';
     locationStatus.textContent='Location permission granted. Confirm your area to see matching listings.';
     button.disabled=false;
   },error=>{
