@@ -1,0 +1,1 @@
+Store only optimised short public clips here during the static pilot. Prefer managed video/object storage as the directory grows.
