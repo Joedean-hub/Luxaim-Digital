@@ -1,0 +1,1 @@
+Store public taxonomy and non-sensitive seed data here. Do not place private submission details in public files.
