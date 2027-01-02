@@ -69,3 +69,109 @@ Track useful search success, zero-result searches, request response rate, time t
 
 ## Current implementation truth
 The current static GitHub Pages frontend is an early discovery/onboarding experience. Formspree handles listing, request and community-review submissions. It is not yet a live authenticated marketplace, public community feed, provider quotation system or production notification platform. Those capabilities require backend implementation, database migrations, authentication, moderation workflows and testing before being advertised as live.
+
+
+## Property & housing network — core ecosystem vertical
+
+Timuverse must support property discovery and property operations across all Nigerian states and the FCT, while building initial supply density in Kaduna. Property is a first-class vertical, not a small subcategory.
+
+### Property inventory
+- Residential: houses, duplexes, flats, apartments, mini-flats, studios, rooms, self-contained units, shared accommodation and student housing.
+- Land: plots, residential land, commercial land and agricultural land.
+- Commercial/industrial: shops, offices, warehouses, factories, event/venue spaces and other commercial premises.
+- Flexible stays: shortlets, serviced apartments, furnished stays, guest houses and hotels where appropriate.
+- Listing purposes: rent, sale, lease, shortlet, shared accommodation and managed property.
+
+### Property participants
+- Tenants, buyers, sellers and people seeking short stays.
+- Individual landlords and property owners.
+- Independent agents, estate surveyors/valuers where relevant, agencies and broker networks.
+- Property managers, facility managers and estate managers.
+- Developers and property companies.
+- Student accommodation providers and co-living operators.
+
+### Property workflows
+- Detailed property pages: type, purpose, state/LGA/neighbourhood, rent or sale price, payment period, deposit/fees where disclosed, bedrooms, bathrooms, amenities, availability status, media, inspection arrangements and last-confirmed date.
+- Agent/agency/manager profiles with declared service areas, contact channels, portfolio, response record, claims and verification status.
+- One property may have multiple authorised representatives, but each representative's authority must be recorded and reviewed. Prevent duplicate listings and clearly identify the responsible advertiser.
+- Property seeker requests: users specify area, budget, type, timing and requirements; matching agents can respond with suitable options.
+- Viewing/inspection request workflow, enquiry tracking, saved properties and alerts.
+- Owner/manager update prompts to confirm availability and price. Expire or de-rank stale inventory rather than leaving unavailable properties appearing current.
+- Neighbourhood pages with transport, amenities, local services, community reports and area context. Do not publish exact private residential coordinates.
+- Property education: inspection checklists, rental fee explanations, title-document awareness and scam reporting. Educational material must not be represented as legal/title verification.
+
+### Property trust and anti-fraud
+- Separate phone/contact confirmation, identity review, agency/business-document review, ownership/mandate review and customer reputation. Never imply one check proves all the others.
+- Require the submitter to declare whether they are owner, landlord-authorised agent, agency, developer or manager.
+- Request evidence of authority for high-risk property claims before applying a stronger badge. Restrict access to submitted identity/title documents; never expose them publicly.
+- User reports for duplicate, unavailable, misleading price, false ownership, impersonation and suspected fraud.
+- No guarantee of ownership/title, no handling of rent/deposits/escrow in the early product, and no promise that a listing is fraud-proof.
+- Prominent safety guidance: inspect in person, independently verify ownership and the advertiser's authority, obtain written terms, and do not pay unverified personal accounts.
+
+## Community and real-time local intelligence
+
+Community should be a recurring reason to open Timuverse, not an unmoderated gossip wall.
+
+- Local feeds and groups by neighbourhood, LGA, city and state.
+- Everyday gist, questions, recommendations, polls, events, public notices and community initiatives.
+- Time-sensitive updates: traffic/road closures, power and water outages, weather impacts, public transport changes, safety advisories, local incidents and service disruptions.
+- Every update carries location scope, observation time, submission time, source/author type and status: unverified, corroborated, official/source-confirmed, resolved or expired.
+- Crowd confirmation should not be confused with official confirmation. Show the number/type of confirmations and preserve correction history.
+- Expire time-sensitive reports automatically; prompt users to update or mark resolved.
+- Official announcements should show their source. Avoid algorithmically amplifying unverified emergency claims.
+- Moderation queue, report/block, rate limits, anti-spam, impersonation controls, appeal process and human escalation for urgent or harmful content.
+- Never publish a person's exact home location, private contact details, identity documents or sensitive allegations.
+
+## The defensible advantage: a local trust-and-resolution network
+
+Features alone are copyable. The moat must be accumulated execution and trusted local data:
+1. **Verified supply graph:** businesses, professionals, property agents/managers and properties linked by actual service areas and declared authority.
+2. **Freshness graph:** last-confirmed availability, pricing, opening status, response activity and listing quality.
+3. **Outcome and reputation graph:** genuine enquiries, completed interactions, customer feedback and dispute outcomes, with safeguards against review manipulation.
+4. **Neighbourhood knowledge graph:** locally tagged amenities, transport, service access, community updates and area guides with source and time context.
+5. **Demand graph:** anonymised and aggregated search gaps, budgets, requested services and unmet needs to help businesses understand demand. Never sell personal request histories or precise location trails.
+6. **Cross-vertical network effects:** a property seeker can discover movers, cleaners, electricians, internet providers and neighbourhood updates; a local discussion can lead to a verified service or property connection.
+7. **Distribution loop:** every business, agent, property page, useful community update and completed request has a shareable link that brings new visitors back to the local network.
+
+Competitors can copy interface features. It is harder to reproduce years of accurate local inventory, verified provider relationships, responsive community contributors, reliable update histories and demonstrated successful outcomes. Do not claim the platform is impossible to copy.
+
+## Competitive property positioning
+
+PropertyPro and Nigeria Property Centre already offer property listings, agent/agency discovery, filters, agent profiles and enquiry tools. Timuverse must not compete merely by adding houses to a directory. Its differentiation should be:
+- Connect property search with local businesses, services, neighbourhood knowledge and community updates.
+- Let seekers post structured requirements and receive relevant responses from authorised agents/managers.
+- Show listing freshness and response reliability, not just promotional placement.
+- Build a reusable profile and reputation across property and other local services, while keeping role-specific verification clear.
+- Make the product useful before a move (area research), during a move (property and agent search) and after a move (utilities, repairs, transport, local community).
+- Start with quality coverage and response standards, not inflated property counts.
+
+## Security, privacy and resilience baseline
+
+Security is a release requirement, not a later enhancement. Before public accounts, private messages, property documents or live community publishing:
+- Use Supabase Auth with secure session handling, email/phone confirmation where appropriate, MFA for administrators and privileged staff, and least-privilege roles.
+- Enable and test Row Level Security on every exposed table. Default deny; grant only the minimum operations. Owners must never be able to self-approve listings, change verification, read another user's private requests or alter moderation/audit records.
+- Keep Supabase service-role keys, API secrets and moderation credentials server-side only. Never put them in GitHub Pages JavaScript or public repository files. Public anon keys may be used only with correct RLS and restricted permissions.
+- Put privileged actions behind server-side Edge Functions or trusted backend endpoints; validate input server-side, enforce authorisation and rate limits, and use abuse controls/CAPTCHA where appropriate.
+- Protect uploads: private buckets for identity/title documents; public bucket only for approved listing media; MIME/signature validation, extension allowlists, size limits, generated object names, malware scanning where available, signed short-lived access URLs for private files and ownership checks.
+- Use HTTPS, secure headers/CSP, dependency updates, secret scanning, audit logging for admin actions, backups and tested restore procedures.
+- Rate-limit login, enquiries, listing submissions, reviews, reports and community posting. Add idempotency/duplicate controls where needed.
+- Minimise personal data. Collect location only with clear consent, use approximate area for recommendations, never display exact device coordinates, restrict retention and provide data access/correction/deletion workflows.
+- Create incident response procedures for account takeover, data exposure, fraudulent property listings, harmful community posts and service outages.
+- Run security tests before launch: RLS tests with anonymous, normal-user, owner, agent/manager, moderator and admin roles; upload tests; abuse/rate-limit tests; backup restore test; and vulnerability/dependency review.
+- Maintain a privacy notice, terms, community rules, property safety guidance and data-processing/vendor agreements. Assess obligations under the Nigeria Data Protection Act and NDPC guidance; seek qualified legal/privacy advice for operational compliance.
+
+## National coverage strategy
+
+The product taxonomy and location model should support all 36 states and the FCT from the start. Nigeria-only means listings and service coverage are in Nigeria; it does not mean pretending to have active inventory in every state. Launch by building dense, accurate clusters in Kaduna, prove the operating model, then onboard state-by-state with local agents, managers, business associations and community contributors. Show coverage truthfully at state/LGA/neighbourhood level.
+
+## Updated implementation sequence
+
+1. **Now — visible intake and validation:** property listing/request forms, agent and manager recruitment, community submission review, clear NG-only positioning, Kaduna supply-building and manual verification.
+2. **Backend foundation:** production Supabase project, migrations, Auth, role model, RLS tests, private/public storage separation, admin review tools, logs and backups. Do not connect live personal data until tested.
+3. **Property MVP:** property-specific data model, agent/agency/manager profiles, authorised representative links, listings, availability updates, seeker requests, saved searches and contact/inspection enquiries.
+4. **Community MVP:** authenticated posts, local groups, comments/reactions, location and timestamp metadata, moderation queue, reports, block/mute, expiry and official-source labels.
+5. **Resolution and retention:** provider/agent matching, quote workflows, alerts, enquiry inbox, genuine reviews and outcome tracking.
+6. **Scale:** add state-by-state operations, mobile PWA improvements, business tools and monetisation after the quality and response metrics justify them.
+
+## Current implementation status update
+The GitHub Pages frontend now includes a property information section and property listing/property-seeker request intake forms, plus expanded community update messaging. These forms route submissions to existing Formspree inboxes for manual review. They do not yet create searchable live property inventory, agent accounts, automated matching, real-time community posts or a secure property-management backend. The existing Supabase SQL foundation is a starting point only; it must be deployed, reviewed, extended and security-tested before production use.
