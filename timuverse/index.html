@@ -371,10 +371,66 @@ footer{background:#21172F;border-color:rgba(255,255,255,.10);color:#BEB5C9}
 .listing-expanded img{max-width:100%}
 @media(max-width:650px){.founder-grid{grid-template-columns:1fr}.listing-summary{min-height:0;padding:17px}.listing-expanded{padding:0 17px 18px}}
 
+
+/* Consent-first visitor discovery */
+.discovery-overlay{position:fixed;inset:0;z-index:1200;display:grid;place-items:center;padding:22px;background:rgba(25,16,39,.62);backdrop-filter:blur(9px)}
+.discovery-overlay[hidden]{display:none}
+.discovery-dialog{position:relative;width:min(100%,650px);max-height:min(92vh,900px);overflow:auto;padding:clamp(24px,5vw,42px);border:1px solid rgba(105,79,145,.18);border-radius:24px;background:#fbf9ff;color:#24163d;box-shadow:0 28px 90px rgba(18,10,32,.28)}
+.discovery-dialog h2{margin:5px 0 10px;font-size:clamp(1.7rem,4vw,2.35rem);letter-spacing:-.04em}
+.discovery-intro{max-width:520px;color:#716982;line-height:1.65}
+.discovery-close{position:absolute;right:18px;top:18px;width:38px;height:38px;border:1px solid #e5deef;border-radius:50%;background:#f3eff9;color:#49365f;cursor:pointer}
+.discovery-location{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:22px 0 8px;padding:16px;border:1px solid #e7e0f0;border-radius:16px;background:#f5f1fa}
+.discovery-location p,.discovery-status{margin:4px 0 0;color:#786f87;font-size:.86rem;line-height:1.5}
+.discovery-status{min-height:24px;margin:8px 0 16px}
+.discovery-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.discovery-fields .full{grid-column:1/-1}
+.discovery-dialog .field{display:grid;gap:7px;color:#493d5b;font-size:.88rem;font-weight:650}
+.discovery-dialog .field input,.discovery-dialog .field select{width:100%;min-height:46px;padding:11px 13px;border:1px solid #ddd5e9;border-radius:11px;background:#fff;color:#24163d;font:inherit}
+.discovery-interests{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0 18px;padding:0;border:0}
+.discovery-interests legend{margin-bottom:11px;color:#493d5b;font-weight:700}
+.discovery-interests label{position:relative;cursor:pointer}
+.discovery-interests input{position:absolute;opacity:0;pointer-events:none}
+.discovery-interests label span{display:grid;grid-template-columns:28px 1fr;column-gap:9px;align-items:center;min-height:70px;padding:12px;border:1px solid #e4ddec;border-radius:13px;background:#fff}
+.discovery-interests label i{grid-row:span 2;color:#7657d6}
+.discovery-interests label strong{font-size:.92rem}
+.discovery-interests label small{color:#796f87;font-size:.76rem}
+.discovery-interests input:checked+span{border-color:#7657d6;background:#f2edfc;box-shadow:inset 0 0 0 1px #7657d6}
+.discovery-interests input:focus-visible+span{outline:3px solid rgba(118,87,214,.25);outline-offset:2px}
+.discovery-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px}
+.discovery-skip{border:0;background:transparent;color:#716982;text-decoration:underline;cursor:pointer;font:inherit;font-size:.88rem}
+@media(max-width:560px){.discovery-dialog{padding:25px 18px;border-radius:18px}.discovery-location{align-items:flex-start;flex-direction:column}.discovery-fields,.discovery-interests{grid-template-columns:1fr}.discovery-fields .full{grid-column:auto}.discovery-actions{align-items:stretch;flex-direction:column}.discovery-actions .btn{justify-content:center}}
+
 </style></head><body>
 <header><div class="container nav"><a class="brand" href="#home" aria-label="Timuverse home"><span class="brand-mark" aria-hidden="true">T</span><span>TIMUVERSE<small>YOUR WORLD · WITHIN REACH</small></span></a><button class="menu" id="menu" aria-label="Toggle menu"><i data-lucide="menu"></i></button><ul class="navlinks" id="navlinks"><li><a class="active" href="#home">Home</a></li><li><a href="#discover">Explore categories</a></li><li><a href="#how">How it works</a></li><li><a href="#join">Get connected</a></li><li><a class="nav-cta" href="#join">Be part of Timuverse</a></li></ul></div></header>
 <main><section class="hero" id="home"><div class="container"><div class="hero-inner"><p class="eyebrow">LOCAL DISCOVERY, MADE MORE HUMAN</p><p class="eyebrow">BUSINESSES · SERVICES · PEOPLE · OPPORTUNITIES</p><h1>Find what you need. <span class="accent">Meet who can help.</span></h1><p class="lead">Timuverse brings businesses, services, skilled people and opportunities into one easier place to discover. Find local options, connect directly with the people behind them, or tell us what you need and let us help you look. We are starting in Kaduna, with a vision to make useful connections easier to find everywhere.</p><div class="hero-actions"><a class="btn btn-primary" href="#discover">Explore categories <i data-lucide="arrow-down-right"></i></a><a class="btn btn-outline" href="#join">List your business or make a request <i data-lucide="arrow-up-right"></i></a></div><p class="hero-note"><span>●</span> Kaduna pilot · Building our first network of approved listings and useful connections.</p></div><div class="hero-scene" aria-hidden="true"><div class="hero-scene-core"><div class="hero-ring"></div><div class="hero-ring ring-two"></div><div class="hero-ring ring-three"></div><div class="hero-orb"></div></div><div class="hero-chip chip-one"><i data-lucide="compass"></i> Discover locally</div><div class="hero-chip chip-two"><i data-lucide="handshake"></i> Make connections</div><div class="hero-chip chip-three"><i data-lucide="sparkles"></i> Find new possibilities</div></div></div></section>
-<section class="location-strip" id="nearby"><div class="container location-inner"><div><p class="label">DISCOVER AROUND YOU</p><h2>Find what is <span class="accent">closer to you.</span></h2><p class="muted">You are in control. Share your location only when you choose, to open nearby places on Google Maps. Timuverse does not save your coordinates.</p></div><div class="location-action"><button class="btn btn-primary" id="locationButton" type="button"><i data-lucide="map-pin"></i> Use my location</button><p class="fine muted" id="locationStatus" role="status" aria-live="polite">Location access is optional and only starts when you tap the button.</p><a class="btn btn-outline" id="mapsLink" href="https://www.google.com/maps" target="_blank" rel="noopener noreferrer" hidden>Open Google Maps <i data-lucide="arrow-up-right"></i></a></div></div></section>
+<section class="location-strip" id="nearby"><div class="container location-inner"><div><p class="label">DISCOVER AROUND YOU</p><h2>Find what is <span class="accent">closer to you.</span></h2><p class="muted">Choose your area and what you need. We will show matching listings currently available on Timuverse.</p></div><div class="location-action"><button class="btn btn-primary" id="locationButton" type="button"><i data-lucide="sliders-horizontal"></i> Set my area & interests</button><p class="fine muted" id="locationStatus" role="status" aria-live="polite">Your location is optional. You can browse or search without sharing it.</p></div></div></section>
+<div class="discovery-overlay" id="discoveryModal" hidden>
+  <section class="discovery-dialog" role="dialog" aria-modal="true" aria-labelledby="discoveryTitle" aria-describedby="discoveryDescription">
+    <button class="discovery-close" id="closeDiscovery" type="button" aria-label="Close location preferences"><i data-lucide="x"></i></button>
+    <p class="label">WELCOME TO TIMUVERSE</p>
+    <h2 id="discoveryTitle">Let’s find what you need.</h2>
+    <p id="discoveryDescription" class="discovery-intro">Choose the area you want to explore and what you are looking for. We’ll match your choices with available listings.</p>
+    <div class="discovery-location">
+      <div><strong>Your area</strong><p>Use your location for guidance, or enter an area yourself.</p></div>
+      <button class="btn btn-outline" id="useDiscoveryLocation" type="button"><i data-lucide="map-pin"></i> Use my location</button>
+    </div>
+    <p class="discovery-status" id="discoveryLocationStatus" role="status" aria-live="polite">We do not store or send your GPS coordinates. For now, recommendations use the State and LGA you select below.</p>
+    <form id="discoveryForm">
+      <div class="discovery-fields">
+        <label class="field">State<select id="discoveryState" class="state" required><option value="">Choose state</option></select></label>
+        <label class="field">LGA<input id="discoveryLga" type="text" placeholder="e.g. Chikun" autocomplete="address-level2"></label>
+        <label class="field full">Area or neighbourhood <input id="discoveryArea" type="text" placeholder="e.g. Sabon Tasha (optional)" autocomplete="address-level3"></label>
+      </div>
+      <fieldset class="discovery-interests"><legend>What are you looking for?</legend>
+        <label><input type="radio" name="discoveryInterest" value="all" checked><span><i data-lucide="compass"></i><strong>Everything</strong><small>Explore all available listings</small></span></label>
+        <label><input type="radio" name="discoveryInterest" value="businesses"><span><i data-lucide="store"></i><strong>Businesses</strong><small>Shops, brands and organisations</small></span></label>
+        <label><input type="radio" name="discoveryInterest" value="services"><span><i data-lucide="wrench"></i><strong>Services</strong><small>Find a service or solution</small></span></label>
+        <label><input type="radio" name="discoveryInterest" value="professionals"><span><i data-lucide="user-round"></i><strong>Professionals</strong><small>Find skilled people and experts</small></span></label>
+      </fieldset>
+      <div class="discovery-actions"><button class="btn btn-primary" type="submit">Show recommendations <i data-lucide="arrow-right"></i></button><button class="discovery-skip" id="skipDiscovery" type="button">Browse without setting my area</button></div>
+    </form>
+  </section>
+</div>
 <section class="section" id="discover"><div class="container"><div class="section-head"><p class="label">A LITTLE BIT OF EVERYTHING</p><h2>A clearer way to discover <span class="accent">what your world has to offer.</span></h2><p>Our first focus is Kaduna. Explore the categories we're onboarding, then use the forms below to submit a business or tell us what you need. Listings are reviewed before publication.</p></div><div class="timu-search" role="search" aria-label="Search Timuverse categories">
   <label class="timu-search-label" for="categorySearch">SEARCH TIMUVERSE</label>
   <div class="timu-search-field">
@@ -460,28 +516,97 @@ document.getElementById('year').textContent=new Date().getFullYear();
 
 const locationButton=document.getElementById('locationButton');
 const locationStatus=document.getElementById('locationStatus');
-const mapsLink=document.getElementById('mapsLink');
-locationButton.addEventListener('click',()=>{
-  if(!('geolocation' in navigator)){
-    locationStatus.textContent='Location services are not available in this browser. You can still open Google Maps and search manually.';
+const discoveryModal=document.getElementById('discoveryModal');
+const discoveryForm=document.getElementById('discoveryForm');
+const discoveryState=document.getElementById('discoveryState');
+const discoveryLga=document.getElementById('discoveryLga');
+const discoveryArea=document.getElementById('discoveryArea');
+const discoveryLocationStatus=document.getElementById('discoveryLocationStatus');
+const discoveryStorageKey='timuverseDiscoverySetupV1';
+function openDiscovery(){
+  discoveryModal.hidden=false;
+  document.body.classList.add('discovery-open');
+  document.getElementById('closeDiscovery').focus();
+}
+function closeDiscovery(){
+  discoveryModal.hidden=true;
+  document.body.classList.remove('discovery-open');
+}
+locationButton.addEventListener('click',openDiscovery);
+document.getElementById('closeDiscovery').addEventListener('click',closeDiscovery);
+document.getElementById('skipDiscovery').addEventListener('click',()=>{
+  try{localStorage.setItem(discoveryStorageKey,'skipped');}catch(error){}
+  closeDiscovery();
+});
+document.addEventListener('keydown',event=>{
+  if(event.key==='Escape'&&!discoveryModal.hidden) closeDiscovery();
+});
+document.getElementById('useDiscoveryLocation').addEventListener('click',()=>{
+  if(!navigator.geolocation){
+    discoveryLocationStatus.textContent='Location services are not available in this browser. Please choose your State and LGA manually.';
     return;
   }
-  locationStatus.textContent='Waiting for your permission…';
-  locationButton.disabled=true;
-  navigator.geolocation.getCurrentPosition(position=>{
-    const lat=position.coords.latitude;
-    const lon=position.coords.longitude;
-    mapsLink.href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(lat+','+lon);
-    mapsLink.hidden=false;
-    locationStatus.textContent='Location found. Your coordinates stay in this browser until you choose to open Google Maps.';
-    locationButton.disabled=false;
-    lucide.createIcons();
+  discoveryLocationStatus.textContent='Waiting for your browser’s location permission…';
+  const button=document.getElementById('useDiscoveryLocation');
+  button.disabled=true;
+  navigator.geolocation.getCurrentPosition(()=>{
+    discoveryLocationStatus.textContent='Location permission granted. To protect your privacy, Timuverse does not send or store your GPS coordinates. Please confirm your State and LGA below so we can match them to the listings currently available.';
+    locationStatus.textContent='Location permission granted. Confirm your area to see matching listings.';
+    button.disabled=false;
   },error=>{
-    const messages={1:'You chose not to share your location. That is completely fine — you can browse by area instead.',2:'Your location could not be determined. Please try again or browse by area.',3:'The location request timed out. Please try again.'};
-    locationStatus.textContent=messages[error.code]||'We could not access your location. You can browse by area instead.';
-    locationButton.disabled=false;
+    const messages={1:'You chose not to share your location. That is completely fine — enter your area below or browse without setting it.',2:'Your location could not be determined. You can enter your area manually.',3:'The location request timed out. You can enter your area manually.'};
+    discoveryLocationStatus.textContent=messages[error.code]||'We could not access your location. You can enter your area manually.';
+    button.disabled=false;
   },{enableHighAccuracy:false,timeout:12000,maximumAge:300000});
 });
+function ensureFilterOption(select,value){
+  if(!value)return;
+  const match=[...select.options].find(option=>normaliseSearch(option.value)===normaliseSearch(value));
+  if(match){select.value=match.value;return;}
+  const option=document.createElement('option');
+  option.value=value;option.textContent=value;
+  select.appendChild(option);select.value=value;
+}
+discoveryForm.addEventListener('submit',event=>{
+  event.preventDefault();
+  const state=discoveryState.value.trim();
+  const lga=discoveryLga.value.trim();
+  const interest=discoveryForm.querySelector('input[name="discoveryInterest"]:checked')?.value||'all';
+  if(!state){discoveryLocationStatus.textContent='Please choose a State, or use “Browse without setting my area”.';return;}
+  ensureFilterOption(listingStateFilter,state);
+  if(lga) ensureFilterOption(listingLgaFilter,lga);
+  else listingLgaFilter.value='';
+  founderSearch.value='';
+  selectedListingCategory='';
+  if(interest==='services') selectedListingCategory='Professional Services';
+  if(interest==='professionals') selectedListingCategory='Professional Services';
+  filterFounderListings();
+  if(interest==='professionals'){
+    founderCards.forEach(card=>{
+      const cats=(card.dataset.category||'').split('|').map(value=>value.trim());
+      const eligible=cats.includes('Professional Services')||cats.includes('Events & Creativity');
+      if(card.hidden===false&&!eligible)card.hidden=true;
+    });
+  }
+  const interestLabel={all:'Everything',businesses:'Businesses',services:'Services',professionals:'Professionals'}[interest];
+  const areaLabel=[discoveryArea.value.trim(),lga,state].filter(Boolean).join(', ');
+  locationStatus.textContent='Showing available '+interestLabel.toLowerCase()+' in '+areaLabel+'.';
+  founderSearchStatus.textContent='Recommendations for '+interestLabel+' in '+areaLabel+'. Only listings currently published on Timuverse can appear here.';
+  try{localStorage.setItem(discoveryStorageKey,JSON.stringify({state,lga,area:discoveryArea.value.trim(),interest}));}catch(error){}
+  closeDiscovery();
+  document.getElementById('founding-listings').scrollIntoView({behavior:'smooth',block:'start'});
+});
+try{
+  const previous=localStorage.getItem(discoveryStorageKey);
+  if(previous&&previous!=='skipped'){
+    const saved=JSON.parse(previous);
+    if(saved.state)discoveryState.value=saved.state;
+    if(saved.lga)discoveryLga.value=saved.lga;
+    if(saved.area)discoveryArea.value=saved.area;
+    if(saved.interest){const radio=discoveryForm.querySelector('input[name="discoveryInterest"][value="'+saved.interest+'"]');if(radio)radio.checked=true;}
+  }
+  if(!previous)openDiscovery();
+}catch(error){openDiscovery();}
 
 const states=['Abia','Adamawa','Akwa Ibom','Anambra','Bauchi','Bayelsa','Benue','Borno','Cross River','Delta','Ebonyi','Edo','Ekiti','Enugu','Gombe','Imo','Jigawa','Kaduna','Kano','Katsina','Kebbi','Kogi','Kwara','Lagos','Nasarawa','Niger','Ogun','Ondo','Osun','Oyo','Plateau','Rivers','Sokoto','Taraba','Yobe','Zamfara','Abuja (FCT)'];document.querySelectorAll('.state').forEach(s=>states.forEach(v=>{const o=document.createElement('option');o.value=v;o.textContent=v;s.appendChild(o)}));
 
