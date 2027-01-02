@@ -419,13 +419,16 @@ clearCategorySearch.addEventListener('click',()=>{categorySearch.value='';filter
 
 /* Category cards filter the actual listing results and keep the request form available. */
 document.querySelectorAll('.category-link').forEach(card=>{
-  card.addEventListener('click',()=>{
+  card.addEventListener('click',event=>{
     const category=card.dataset.listingCategory||'';
     if(category){
+      event.preventDefault();
       selectedListingCategory=category;
       if(founderSearch) founderSearch.value='';
       if(categorySearch) categorySearch.value='';
-      filterTimuCategories();
+      categoryCards.forEach(item=>{item.hidden=false;});
+      categoryEmpty.hidden=true;
+      if(categorySearchStatus) categorySearchStatus.textContent='Showing directory listings in '+category+'.';
       filterFounderListings();
       document.getElementById('founding-listings')?.scrollIntoView({behavior:'smooth',block:'start'});
     } else {
