@@ -1,0 +1,1 @@
+Store optimised public Timuverse brand and listing images here during the static pilot. For larger-scale listings, use managed object storage such as Supabase Storage.
