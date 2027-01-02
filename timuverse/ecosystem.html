@@ -416,7 +416,89 @@ footer{background:#21172F;border-color:rgba(255,255,255,.10);color:#BEB5C9}
 .share-status{font-size:11px;color:#25845b;margin-top:9px;min-height:16px}
 @media(max-width:650px){.community-share,.assist-panel{padding:17px}.assist-panel{grid-template-columns:1fr}.assist-panel .btn{justify-self:start}}
 
-.page-hero{padding:72px 0 48px;background:linear-gradient(120deg,#f7f5fb,#eae5f4);border-bottom:1px solid var(--line)}.page-hero .hero-inner{max-width:850px}.page-hero h1{font-size:clamp(36px,5.6vw,62px);line-height:1.08;letter-spacing:-2px;margin:0 0 18px;color:#24163D}.page-hero .lead{font-size:17px;max-width:740px;color:#625a70}.page-content{padding:54px 0 76px}.page-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.page-grid .form-card{display:flex;flex-direction:column;align-items:flex-start}.page-grid .form-card .btn{margin-top:auto}.page-actions{display:flex;gap:11px;flex-wrap:wrap;margin-top:26px}.page-grid .category{min-height:190px}.assist-panel{margin-top:26px;padding:22px;border:1px solid rgba(57,39,86,.12);border-radius:12px;background:linear-gradient(120deg,#eee9f7,#e4f3ef);display:grid;grid-template-columns:1fr auto;align-items:center;gap:18px}.assist-panel h3{font-size:19px;color:#2b2040}.assist-panel p{font-size:12px;color:#716982}.assist-panel .assist-label{font:10px 'DM Mono',monospace;letter-spacing:1.2px;color:#684bc5;margin-bottom:6px}@media(max-width:850px){.page-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:650px){.page-grid{grid-template-columns:1fr}.page-content{padding:38px 0 58px}.assist-panel{grid-template-columns:1fr}.page-hero{padding:55px 0 38px}}</style></head><body><header><div class="container nav"><a class="brand" href="index.html#home" aria-label="Timuverse home"><span class="brand-mark" aria-hidden="true">T</span><span>TIMUVERSE<small>YOUR WORLD · WITHIN REACH</small></span></a><button class="menu" id="menu" aria-label="Toggle menu"><i data-lucide="menu"></i></button><ul class="navlinks" id="navlinks"><li><a href="index.html#home" data-page="home">Home</a></li><li><a href="discover.html" data-page="discover">Explore categories</a></li><li><a href="ecosystem.html" data-page="ecosystem">Our ecosystem</a></li><li><a href="property.html" data-page="property">Property</a></li><li><a href="community.html" data-page="community">Community</a></li><li><a href="how-it-works.html" data-page="how">How it works</a></li><li><a href="get-connected.html" data-page="join">Get connected</a></li><li><a class="nav-cta" href="get-connected.html">Be part of Timuverse</a></li></ul></div></header><main><section class="page-hero"><div class="container hero-inner"><p class="eyebrow">ONE CONNECTED LOCAL NETWORK</p><h1>More than discovery. A way to get things done.</h1><p class="lead">Timuverse connects local discovery, trusted information, community knowledge and real-world follow-through. Each part becomes more useful when it works with the others.</p></div></section><section class="page-content"><div class="container"><div class="page-grid">
+.page-hero{padding:72px 0 48px;background:linear-gradient(120deg,#f7f5fb,#eae5f4);border-bottom:1px solid var(--line)}.page-hero .hero-inner{max-width:850px}.page-hero h1{font-size:clamp(36px,5.6vw,62px);line-height:1.08;letter-spacing:-2px;margin:0 0 18px;color:#24163D}.page-hero .lead{font-size:17px;max-width:740px;color:#625a70}.page-content{padding:54px 0 76px}.page-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.page-grid .form-card{display:flex;flex-direction:column;align-items:flex-start}.page-grid .form-card .btn{margin-top:auto}.page-actions{display:flex;gap:11px;flex-wrap:wrap;margin-top:26px}.page-grid .category{min-height:190px}.assist-panel{margin-top:26px;padding:22px;border:1px solid rgba(57,39,86,.12);border-radius:12px;background:linear-gradient(120deg,#eee9f7,#e4f3ef);display:grid;grid-template-columns:1fr auto;align-items:center;gap:18px}.assist-panel h3{font-size:19px;color:#2b2040}.assist-panel p{font-size:12px;color:#716982}.assist-panel .assist-label{font:10px 'DM Mono',monospace;letter-spacing:1.2px;color:#684bc5;margin-bottom:6px}@media(max-width:850px){.page-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:650px){.page-grid{grid-template-columns:1fr}.page-content{padding:38px 0 58px}.assist-panel{grid-template-columns:1fr}.page-hero{padding:55px 0 38px}}
+/* Navigation layout repair: prevent desktop wrapping and provide a clean tablet/mobile menu. */
+header{position:sticky;top:0;z-index:1000}
+header .container.nav{
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:clamp(14px,2vw,28px);
+  min-height:78px;
+  height:auto;
+  padding-top:12px;
+  padding-bottom:12px;
+}
+header .brand{flex:0 0 auto;min-width:max-content;white-space:nowrap}
+header .brand-mark{flex:0 0 42px}
+header .navlinks{
+  flex:1 1 auto;
+  min-width:0;
+  display:flex;
+  align-items:center;
+  justify-content:flex-end;
+  flex-wrap:nowrap;
+  gap:clamp(9px,1.05vw,18px);
+  margin:0;
+  padding:0;
+  font-size:clamp(11px,.78vw,13px);
+}
+header .navlinks li{flex:0 0 auto;min-width:0;white-space:nowrap}
+header .navlinks a{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;line-height:1.35}
+header .navlinks .nav-cta{padding:11px 15px;border-radius:9px}
+header .menu{
+  display:none;
+  flex:0 0 42px;
+  width:42px;height:42px;
+  align-items:center;justify-content:center;
+  border:1px solid var(--line);
+  border-radius:11px;
+  background:#fff;
+  color:#24163D;
+  cursor:pointer;
+}
+header .menu i,header .menu svg{width:21px;height:21px}
+@media(max-width:1180px){
+  header .container.nav{min-height:72px}
+  header .menu{display:inline-flex}
+  header .navlinks{
+    display:none;
+    position:absolute;
+    top:calc(100% + 8px);
+    left:0;right:0;
+    z-index:1001;
+    flex-direction:column;
+    align-items:stretch;
+    justify-content:flex-start;
+    gap:4px;
+    max-height:min(72vh,560px);
+    overflow-y:auto;
+    padding:14px;
+    background:#FAF9FC;
+    border:1px solid rgba(48,31,72,.13);
+    border-radius:15px;
+    box-shadow:0 18px 42px rgba(36,22,61,.16);
+    font-size:14px;
+  }
+  header .navlinks.open{display:flex}
+  header .navlinks li{width:100%;white-space:normal}
+  header .navlinks a{display:flex;width:100%;justify-content:flex-start;padding:11px 12px;border-radius:9px;white-space:normal}
+  header .navlinks a:hover,header .navlinks a.active{background:#F0ECF8}
+  header .navlinks .nav-cta{justify-content:center;margin-top:5px;padding:13px 15px;background:#7657D6;color:#fff}
+}
+@media(max-width:600px){
+  header .container.nav{min-height:68px;padding-top:9px;padding-bottom:9px}
+  header .brand{gap:9px;font-size:14px}
+  header .brand-mark{width:39px;height:39px;flex-basis:39px}
+  header .brand small{font-size:8px;letter-spacing:1.1px}
+  header .navlinks{left:0;right:0}
+}
+@media(prefers-reduced-motion:reduce){
+  header .navlinks,header .menu{transition:none!important}
+}
+
+</style></head><body><header><div class="container nav"><a class="brand" href="index.html#home" aria-label="Timuverse home"><span class="brand-mark" aria-hidden="true">T</span><span>TIMUVERSE<small>YOUR WORLD · WITHIN REACH</small></span></a><button class="menu" id="menu" aria-label="Toggle menu"><i data-lucide="menu"></i></button><ul class="navlinks" id="navlinks"><li><a href="index.html#home" data-page="home">Home</a></li><li><a href="discover.html" data-page="discover">Explore categories</a></li><li><a href="ecosystem.html" data-page="ecosystem">Our ecosystem</a></li><li><a href="property.html" data-page="property">Property</a></li><li><a href="community.html" data-page="community">Community</a></li><li><a href="how-it-works.html" data-page="how">How it works</a></li><li><a href="get-connected.html" data-page="join">Get connected</a></li><li><a class="nav-cta" href="get-connected.html">Be part of Timuverse</a></li></ul></div></header><main><section class="page-hero"><div class="container hero-inner"><p class="eyebrow">ONE CONNECTED LOCAL NETWORK</p><h1>More than discovery. A way to get things done.</h1><p class="lead">Timuverse connects local discovery, trusted information, community knowledge and real-world follow-through. Each part becomes more useful when it works with the others.</p></div></section><section class="page-content"><div class="container"><div class="page-grid">
 <article class="step"><p class="step-no">01 / DISCOVER</p><h3>Find local options</h3><p>Explore businesses, products, services, professionals, property, events and opportunities by category and location.</p></article>
 <article class="step"><p class="step-no">02 / RESOLVE</p><h3>Explain what you need</h3><p>Describe a need and, as the service is built, receive relevant provider matches, quotations and options to compare.</p></article>
 <article class="step"><p class="step-no">03 / TRUST</p><h3>Understand who you contact</h3><p>Clear listing status, contact checks, authority review where relevant, freshness signals, reports and genuine feedback.</p></article>
@@ -426,8 +508,25 @@ footer{background:#21172F;border-color:rgba(255,255,255,.10);color:#BEB5C9}
 </div>
 <div class="notice"><i data-lucide="shield-check"></i><div><strong>Built around trust, not hype.</strong><p>Verification, matching, AI support and live community features will only be described as operational when the required backend and review processes are live.</p></div></div>
 <div class="page-actions"><a class="btn btn-primary" href="how-it-works.html">See how it works</a><a class="btn btn-outline" href="community.html">Explore Community</a></div></div></section></main><footer><div class="container foot"><span>© <span id="year"></span> <strong>TIMUVERSE</strong> · Created by <strong>LUXAIM DIGITAL</strong></span><a class="back" href="../index.html">← Back to Luxaim Digital</a><span class="mono">DISCOVER. CONNECT. GET THINGS DONE.</span><a class="back" href="https://x.com/luxaimdigital" target="_blank" rel="noopener noreferrer">Follow @luxaimdigital on X</a></div></footer><script>
-const menu=document.getElementById('menu'),links=document.getElementById('navlinks');
-menu.addEventListener('click',()=>{links.classList.toggle('open');menu.innerHTML=links.classList.contains('open')?'<i data-lucide="x"></i>':'<i data-lucide="menu"></i>';lucide.createIcons()});
+const menu=document.getElementById('menu');
+const links=document.getElementById('navlinks');
+if(menu&&links){
+  const setMenuOpen=open=>{
+    links.classList.toggle('open',open);
+    menu.setAttribute('aria-expanded',String(open));
+    menu.setAttribute('aria-label',open?'Close navigation menu':'Open navigation menu');
+    menu.innerHTML=open?'<i data-lucide="x"></i>':'<i data-lucide="menu"></i>';
+    if(window.lucide) lucide.createIcons();
+  };
+  menu.setAttribute('aria-expanded','false');
+  menu.addEventListener('click',()=>setMenuOpen(!links.classList.contains('open')));
+  links.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>setMenuOpen(false)));
+  document.addEventListener('keydown',event=>{if(event.key==='Escape')setMenuOpen(false)});
+  document.addEventListener('click',event=>{
+    if(links.classList.contains('open')&&!links.contains(event.target)&&!menu.contains(event.target))setMenuOpen(false);
+  });
+  window.addEventListener('resize',()=>{if(window.innerWidth>1180)setMenuOpen(false)});
+}
 const currentPage=location.pathname.split('/').pop();
 links.querySelectorAll('a').forEach(a=>{const target=new URL(a.href).pathname.split('/').pop();if(target===currentPage&&!a.classList.contains('nav-cta'))a.classList.add('active');a.addEventListener('click',()=>links.classList.remove('open'));});
 document.getElementById('year').textContent=new Date().getFullYear();
