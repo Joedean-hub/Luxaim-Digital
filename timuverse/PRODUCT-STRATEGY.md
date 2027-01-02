@@ -1,7 +1,9 @@
 # Timuverse — Product Strategy & Implementation Plan
 
 ## Product commitment
-- **Market:** Nigeria only (NG-only). Initial launch market: Kaduna State.
+- **Brand and product ambition:** International from the outset; Timuverse is not a Nigeria-only brand or platform.
+- **Initial operating market:** Kaduna State, Nigeria. Build local density and prove trust, discovery and resolution workflows there before expanding into other Nigerian locations and international markets.
+- **Coverage principle:** The product architecture should support multiple countries, currencies, phone formats, languages where needed, and country-specific location hierarchies. Only advertise live coverage where listings and operations genuinely exist.
 - **Beneficiaries:** Consumers and businesses/professionals equally.
 - **Competitive advantage:** A connected local ecosystem, not a standalone directory.
 - **Promise:** Find it. Connect. Get it done.
@@ -50,8 +52,8 @@ Cover all legitimate business and service types, including retail, food, fashion
 - Do not present static sample listings or submissions as a live searchable database.
 - Do not claim a community feed is live until there is a real moderated publishing backend.
 
-## Nigerian market operating principles
-- NG-only listings, Nigerian states/FCT, Nigerian phone formats and NGN pricing by default.
+## Initial Nigeria launch operating principles
+- For the first operating market, support Nigerian states/FCT, Nigerian phone formats and NGN pricing. Keep country, currency, phone and location rules configurable so other markets can be added without redesigning the platform.
 - WhatsApp/phone contact, low-bandwidth pages, compressed media and shareable listing URLs.
 - Accept informal and home-based businesses; a website is not required.
 - Consent-based location; allow manual location choice.
@@ -162,11 +164,11 @@ Security is a release requirement, not a later enhancement. Before public accoun
 
 ## National coverage strategy
 
-The product taxonomy and location model should support all 36 states and the FCT from the start. Nigeria-only means listings and service coverage are in Nigeria; it does not mean pretending to have active inventory in every state. Launch by building dense, accurate clusters in Kaduna, prove the operating model, then onboard state-by-state with local agents, managers, business associations and community contributors. Show coverage truthfully at state/LGA/neighbourhood level.
+Timuverse is an international product, not a Nigeria-only service. Its architecture should support multiple countries and their location hierarchies from the start. Operational coverage must remain truthful: launch with dense, accurate clusters in Kaduna, expand across Nigeria as supply and operations mature, then enter additional countries deliberately. Never imply that a location has active listings, verified providers or local support until those capabilities genuinely exist.
 
 ## Updated implementation sequence
 
-1. **Now — visible intake and validation:** property listing/request forms, agent and manager recruitment, community submission review, clear NG-only positioning, Kaduna supply-building and manual verification.
+1. **Now — visible intake and validation:** property listing/request forms, agent and manager recruitment, community submission review, clear international positioning, Kaduna pilot supply-building and manual verification.
 2. **Backend foundation:** production Supabase project, migrations, Auth, role model, RLS tests, private/public storage separation, admin review tools, logs and backups. Do not connect live personal data until tested.
 3. **Property MVP:** property-specific data model, agent/agency/manager profiles, authorised representative links, listings, availability updates, seeker requests, saved searches and contact/inspection enquiries.
 4. **Community MVP:** authenticated posts, local groups, comments/reactions, location and timestamp metadata, moderation queue, reports, block/mute, expiry and official-source labels.
