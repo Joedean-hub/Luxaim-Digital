@@ -175,3 +175,37 @@ The product taxonomy and location model should support all 36 states and the FCT
 
 ## Current implementation status update
 The GitHub Pages frontend now includes a property information section and property listing/property-seeker request intake forms, plus expanded community update messaging. These forms route submissions to existing Formspree inboxes for manual review. They do not yet create searchable live property inventory, agent accounts, automated matching, real-time community posts or a secure property-management backend. The existing Supabase SQL foundation is a starting point only; it must be deployed, reviewed, extended and security-tested before production use.
+
+
+## Community distribution, external posts and support
+
+### Community product direction
+Timuverse Community is intended to become an open, location-aware Nigerian community for public conversations, questions, recommendations, local updates, events, polls and useful opportunities. It should not be a Twitter clone or an unmoderated gossip wall. Timuverse owns the canonical post and discussion; external platforms are distribution channels that bring people back to the original conversation.
+
+### Cross-platform sharing
+- Every public Timuverse post should have a stable, shareable permalink and appropriate Open Graph title, description and image metadata.
+- Support native device sharing where available, plus direct share links for X, Facebook, WhatsApp and Telegram, and a copy-link fallback.
+- Prioritise WhatsApp for practical Nigerian word-of-mouth distribution, X for public conversations and discovery, and Facebook for neighbourhood/business communities. Do not make the product dependent on one platform.
+- Allow users to submit a public external post URL. Show an attributed link card and source link by default; use an official embed only when the platform permits it and the required access is available.
+- Never scrape private accounts, bypass access controls, or copy protected media without permission. Clearly label external material and distinguish it from original Timuverse posts.
+- Direct OAuth cross-posting, account synchronisation and deeper X/Facebook API integrations are later capabilities subject to developer access, pricing, platform policies and user consent. Do not promise them as available until implemented and approved.
+
+### Timuverse Assist and human support
+- Assist should help users understand Timuverse listings, describe a need, discover relevant services, compare available options, prepare requests and navigate support.
+- Answers and recommendations must be grounded in approved Timuverse records and current data. Never invent a business, provider, price, availability, verification status or successful match.
+- Keep AI credentials and privileged operations server-side. Apply authentication/abuse controls where needed, log support cases safely, and minimise retained personal data.
+- Provide an explicit handoff to a human. Transfer only the context needed and obtain consent before sharing personal information. A support inbox/case dashboard, assignment, status and follow-up workflow are required before promising staffed live chat.
+- Until the backend and AI service are built, the website must clearly describe Assist as planned and offer the existing direct WhatsApp contact as the current human-support route.
+
+### Community launch and safety
+- Public reading may be open; posting, replying, reacting, reposting and voting should require an account.
+- Start with posts, comments/replies, reactions, sharing, basic polls, topic/location tags, bookmarks and report/block. Add groups, following, quote-posts, trending and advanced discovery after moderation capacity is proven.
+- Build moderation queues, rate limits, anti-spam and impersonation controls, appeals, correction history and content expiry for time-sensitive updates.
+- Give each local update a location scope, observation time, source and status (unverified, corroborated, official/source-confirmed, resolved or expired). Do not amplify unverified emergency claims as confirmed facts.
+- External sharing must always link to the original Timuverse post so comments, corrections and moderation remain in one canonical place.
+
+### Distribution loop
+A useful Timuverse post or listing is published → the author shares its permalink to WhatsApp, X or Facebook → recipients open the canonical Timuverse page → some join the discussion or contribute useful local knowledge → the network becomes more useful and shareable. Measure referred visits, registration/contribution conversion, share-to-open rate and repeat visits, not just share-button clicks.
+
+### Current sharing/support implementation status
+The current static page now has working outbound share links for the Timuverse landing page (native share where supported, X, Facebook, WhatsApp, Telegram and copy link), and a community contribution form can include an external public-post URL for manual review. This is not automated social cross-posting, OAuth integration, external-content embedding, or a live community feed. The Assist panel describes the planned grounded AI workflow; the current human contact is a direct WhatsApp link. No production AI assistant or staffed support inbox is live yet.
