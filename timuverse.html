@@ -403,16 +403,17 @@ function filterTimuCategories(){
     card.hidden=!match;
     if(match) visible++;
   });
-  categoryEmpty.hidden=visible!==0;
   clearCategorySearch.hidden=!query;
-  if(categorySearchStatus) categorySearchStatus.textContent=query
-    ? visible+' matching categor'+(visible===1?'y':'ies')+' guide'+(visible===1?'':'s')+'. Matching published listings appear in the directory below.'
-    : 'Search categories or services. Matching listings appear in the directory below.';
   if(founderSearch){
     founderSearch.value=categorySearch.value;
     selectedListingCategory='';
     filterFounderListings();
   }
+  const listingMatches=founderCards.filter(card=>!card.hidden).length;
+  categoryEmpty.hidden=visible!==0||listingMatches!==0;
+  if(categorySearchStatus) categorySearchStatus.textContent=query
+    ? visible+' category guide'+(visible===1?'':'s')+' and '+listingMatches+' matching listing'+(listingMatches===1?'':'s')+'.'
+    : 'Search categories or services. Matching listings appear in the directory below.';
 }
 categorySearch.addEventListener('input',filterTimuCategories);
 clearCategorySearch.addEventListener('click',()=>{categorySearch.value='';filterTimuCategories();categorySearch.focus();});
