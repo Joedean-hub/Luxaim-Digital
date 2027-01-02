@@ -35,7 +35,7 @@ header{position:sticky;top:0;z-index:20;background:rgba(16,27,43,.92);backdrop-f
 .founder-note{font-size:11px;color:var(--muted);margin-top:18px}
 @media(max-width:850px){.founder-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:650px){.founder-grid{grid-template-columns:1fr}.founder-card{min-height:0}}
-/* Keep form controls and consent text within each card. */
+.directory-filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:14px}.directory-filters .field{min-width:0}.directory-filters select{width:100%;padding:12px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--cream)}.founder-card[hidden]{display:none!important}@media(max-width:650px){.directory-filters{grid-template-columns:1fr}}\n/* Keep form controls and consent text within each card. */
 .forms { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
 .form-card, .fields, .field { min-width: 0; }
 .fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -247,24 +247,24 @@ footer{background:#E7E2EF;border-color:var(--line);color:#716982}
   <p class="timu-search-hint" id="categorySearchStatus" aria-live="polite">Search category names and descriptions. Individual business listings are still being onboarded.</p>
 </div>
 <div class="category-grid" id="timuCategoryGrid">
-<a class="category category-link" href="#requestForm" data-category="Product" data-search="clothing, shoes, boutiques, jewellery or watches" aria-label="Find fashion and shopping products"><span class="icon"><i data-lucide="shopping-bag"></i></span><h3>Fashion & Shopping</h3><p>Clothing, shoes, boutiques, jewellery, watches and everyday products.</p><span class="category-action">Explore this category <i data-lucide="arrow-up-right"></i></span></a>
-<a class="category category-link" href="#requestForm" data-category="Service" data-search="a beauty or personal care professional" aria-label="Find beauty and personal care services"><span class="icon"><i data-lucide="sparkles"></i></span><h3>Beauty & Personal Care</h3><p>Nail techs, barbers, hairstylists, makeup artists, skincare and wellness.</p><span class="category-action">Explore this category <i data-lucide="arrow-up-right"></i></span></a>
-<a class="category category-link" href="#requestForm" data-category="Business" data-search="a food business, caterer, restaurant or hotel" aria-label="Find food and hospitality businesses"><span class="icon"><i data-lucide="utensils"></i></span><h3>Food & Hospitality</h3><p>Restaurants, caterers, food vendors, hotels, lounges and event venues.</p><span class="category-action">Explore this category <i data-lucide="arrow-up-right"></i></span></a>
-<a class="category category-link" href="#requestForm" data-category="Service" data-search="transport, logistics, a driver or automotive service" aria-label="Find transport and automotive services"><span class="icon"><i data-lucide="car-front"></i></span><h3>Transport & Automotive</h3><p>Drivers, rentals, logistics, car dealers, mechanics and spare parts.</p><span class="category-action">Explore this category <i data-lucide="arrow-up-right"></i></span></a>
-<a class="category category-link" href="#requestForm" data-category="Service" data-search="property, accommodation or a home service" aria-label="Find property and home services"><span class="icon"><i data-lucide="house"></i></span><h3>Property & Home</h3><p>Real estate, rentals, plumbers, electricians, cleaners and artisans.</p><span class="category-action">Explore this category <i data-lucide="arrow-up-right"></i></span></a>
-<a class="category category-link" href="#requestForm" data-category="Professional" data-search="a technology professional, device repair or digital service" aria-label="Find technology services and professionals"><span class="icon"><i data-lucide="laptop"></i></span><h3>Technology</h3><p>Devices, repairs, developers, IT support and digital services.</p><span class="category-action">Explore this category <i data-lucide="arrow-up-right"></i></span></a>
-<a class="category category-link" href="#requestForm" data-category="Job / Opportunity" data-search="education, training, a tutor or career opportunity" aria-label="Find learning and career opportunities"><span class="icon"><i data-lucide="graduation-cap"></i></span><h3>Learning & Careers</h3><p>Schools, tutors, training, jobs, professional skills and opportunities.</p><span class="category-action">Explore this category <i data-lucide="arrow-up-right"></i></span></a>
-<a class="category category-link" href="#requestForm" data-category="Service" data-search="an event vendor, photographer, DJ or creative professional" aria-label="Find event and creative services"><span class="icon"><i data-lucide="camera"></i></span><h3>Events & Creativity</h3><p>Photographers, DJs, decorators, planners, creatives and entertainers.</p><span class="category-action">Explore this category <i data-lucide="arrow-up-right"></i></span></a>
-<a class="category category-link" href="#requestForm" data-category="Business" data-search="an agricultural supplier, farmer or produce vendor" aria-label="Find agriculture and supply businesses"><span class="icon"><i data-lucide="sprout"></i></span><h3>Agriculture & Supply</h3><p>Farmers, produce, livestock, suppliers, wholesalers and distributors.</p><span class="category-action">Explore this category <i data-lucide="arrow-up-right"></i></span></a>
-<a class="category category-link" href="#requestForm" data-category="Professional" data-search="a consultant, lawyer, accountant, engineer or specialist" aria-label="Find professional services"><span class="icon"><i data-lucide="briefcase-business"></i></span><h3>Professional Services</h3><p>Consultants, lawyers, accountants, engineers and other specialists.</p><span class="category-action">Explore this category <i data-lucide="arrow-up-right"></i></span></a>
-<a class="category category-link" href="#requestForm" data-category="Professional" data-search="a freelancer, skilled worker or independent professional" aria-label="Find people and professionals"><span class="icon"><i data-lucide="users"></i></span><h3>People & Professionals</h3><p>Independent experts, freelancers, skilled workers and collaborators.</p><span class="category-action">Explore this category <i data-lucide="arrow-up-right"></i></span></a>
-<a class="category category-link" href="#requestForm" data-category="Other" data-search="something else in Kaduna" aria-label="Request something else"><span class="icon"><i data-lucide="compass"></i></span><h3>More to discover</h3><p>Have something unique? There is room for businesses and services of all kinds.</p><span class="category-action">Explore this category <i data-lucide="arrow-up-right"></i></span></a>
+<a class="category category-link" href="#requestForm" data-category="Product" data-search="clothing, shoes, boutiques, jewellery or watches" data-listing-category="Retail & Shopping" aria-label="Find fashion and shopping products"><span class="icon"><i data-lucide="shopping-bag"></i></span><h3>Fashion & Shopping</h3><p>Clothing, shoes, boutiques, jewellery, watches and everyday products.</p><span class="category-action">Explore this category <i data-lucide="arrow-up-right"></i></span></a>
+<a class="category category-link" href="#requestForm" data-category="Service" data-search="a beauty or personal care professional" data-listing-category="Beauty & Personal Care" aria-label="Find beauty and personal care services"><span class="icon"><i data-lucide="sparkles"></i></span><h3>Beauty & Personal Care</h3><p>Nail techs, barbers, hairstylists, makeup artists, skincare and wellness.</p><span class="category-action">Explore this category <i data-lucide="arrow-up-right"></i></span></a>
+<a class="category category-link" href="#requestForm" data-category="Business" data-search="a food business, caterer, restaurant or hotel" data-listing-category="Food & Hospitality" aria-label="Find food and hospitality businesses"><span class="icon"><i data-lucide="utensils"></i></span><h3>Food & Hospitality</h3><p>Restaurants, caterers, food vendors, hotels, lounges and event venues.</p><span class="category-action">Explore this category <i data-lucide="arrow-up-right"></i></span></a>
+<a class="category category-link" href="#requestForm" data-category="Service" data-search="transport, logistics, a driver or automotive service" data-listing-category="Transport & Automotive" aria-label="Find transport and automotive services"><span class="icon"><i data-lucide="car-front"></i></span><h3>Transport & Automotive</h3><p>Drivers, rentals, logistics, car dealers, mechanics and spare parts.</p><span class="category-action">Explore this category <i data-lucide="arrow-up-right"></i></span></a>
+<a class="category category-link" href="#requestForm" data-category="Service" data-search="property, accommodation or a home service" data-listing-category="Property & Home" aria-label="Find property and home services"><span class="icon"><i data-lucide="house"></i></span><h3>Property & Home</h3><p>Real estate, rentals, plumbers, electricians, cleaners and artisans.</p><span class="category-action">Explore this category <i data-lucide="arrow-up-right"></i></span></a>
+<a class="category category-link" href="#requestForm" data-category="Professional" data-search="a technology professional, device repair or digital service" data-listing-category="Technology" aria-label="Find technology services and professionals"><span class="icon"><i data-lucide="laptop"></i></span><h3>Technology</h3><p>Devices, repairs, developers, IT support and digital services.</p><span class="category-action">Explore this category <i data-lucide="arrow-up-right"></i></span></a>
+<a class="category category-link" href="#requestForm" data-category="Job / Opportunity" data-search="education, training, a tutor or career opportunity" data-listing-category="Learning & Careers" aria-label="Find learning and career opportunities"><span class="icon"><i data-lucide="graduation-cap"></i></span><h3>Learning & Careers</h3><p>Schools, tutors, training, jobs, professional skills and opportunities.</p><span class="category-action">Explore this category <i data-lucide="arrow-up-right"></i></span></a>
+<a class="category category-link" href="#requestForm" data-category="Service" data-search="an event vendor, photographer, DJ or creative professional" data-listing-category="Events & Creativity" aria-label="Find event and creative services"><span class="icon"><i data-lucide="camera"></i></span><h3>Events & Creativity</h3><p>Photographers, DJs, decorators, planners, creatives and entertainers.</p><span class="category-action">Explore this category <i data-lucide="arrow-up-right"></i></span></a>
+<a class="category category-link" href="#requestForm" data-category="Business" data-search="an agricultural supplier, farmer or produce vendor" data-listing-category="Agriculture & Supply" aria-label="Find agriculture and supply businesses"><span class="icon"><i data-lucide="sprout"></i></span><h3>Agriculture & Supply</h3><p>Farmers, produce, livestock, suppliers, wholesalers and distributors.</p><span class="category-action">Explore this category <i data-lucide="arrow-up-right"></i></span></a>
+<a class="category category-link" href="#requestForm" data-category="Professional" data-search="a consultant, lawyer, accountant, engineer or specialist" data-listing-category="Professional Services" aria-label="Find professional services"><span class="icon"><i data-lucide="briefcase-business"></i></span><h3>Professional Services</h3><p>Consultants, lawyers, accountants, engineers and other specialists.</p><span class="category-action">Explore this category <i data-lucide="arrow-up-right"></i></span></a>
+<a class="category category-link" href="#requestForm" data-category="Professional" data-search="a freelancer, skilled worker or independent professional" data-listing-category="Professional Services" aria-label="Find people and professionals"><span class="icon"><i data-lucide="users"></i></span><h3>People & Professionals</h3><p>Independent experts, freelancers, skilled workers and collaborators.</p><span class="category-action">Explore this category <i data-lucide="arrow-up-right"></i></span></a>
+<a class="category category-link" href="#requestForm" data-category="Other" data-search="something else in Kaduna" data-listing-category="" aria-label="Request something else"><span class="icon"><i data-lucide="compass"></i></span><h3>More to discover</h3><p>Have something unique? There is room for businesses and services of all kinds.</p><span class="category-action">Explore this category <i data-lucide="arrow-up-right"></i></span></a>
 </div></div></section>
-<section class="section founder-listings" id="founding-listings"><div class="container"><div class="section-head"><p class="label">OUR FIRST PROFESSIONAL LISTINGS</p><h2>Starting with the people <span class="accent">building the connection.</span></h2><p>Meet the first independent professionals and digital businesses joining Timuverse. Each listing is organised around the services people may be searching for.</p></div><div class="listing-search"><label class="field full" for="founderSearch">Search current professional and business listings<input id="founderSearch" type="search" placeholder="Try web developer, graphic design, branding or digital marketing" autocomplete="off"></label><p id="founderSearchStatus" class="founder-note" aria-live="polite">Search the current founding service listings below.</p></div><div class="founder-grid">
-<article class="founder-card"><p class="listing-type">Technology · Web & App Development</p><h3>Joseph Lucky Timothy</h3><p class="provider">Full-Stack Developer & Digital Creative</p><p class="description">Builds responsive websites, web applications and digital solutions for businesses and individuals. Services include front-end and back-end development, UI/UX design, database-backed solutions, website maintenance and digital project support.</p><div class="listing-meta"><span>📍 Kaduna, Nigeria · Remote projects considered</span><span>Portfolio: joedean-hub.github.io/Luxaim-Digital</span><span>Self-submitted founding listing · Details subject to review</span></div><div class="listing-actions"><a class="btn btn-primary" href="https://wa.me/2349038784873?text=Hello%2C%20I%20found%20your%20developer%20listing%20on%20Timuverse.%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer">Contact on WhatsApp</a><a class="btn btn-outline" href="https://joedean-hub.github.io/Luxaim-Digital/" target="_blank" rel="noopener noreferrer">View portfolio</a></div></article>
-<article class="founder-card"><p class="listing-type">Creative Services · Graphic Design</p><h3>Joseph Lucky Timothy</h3><p class="provider">Graphic Design, UI/UX & Brand Identity</p><p class="description">Creative design for business and promotional materials, social media graphics, logo and visual identity development, brand assets and user-interface design support.</p><div class="listing-meta"><span>📍 Kaduna, Nigeria · Remote projects considered</span><span>Portfolio: joedean-hub.github.io/Luxaim-Digital</span><span>Self-submitted founding listing · Details subject to review</span></div><div class="listing-actions"><a class="btn btn-primary" href="https://wa.me/2349038784873?text=Hello%2C%20I%20found%20your%20graphic%20design%20listing%20on%20Timuverse.%20I%27d%20like%20to%20discuss%20a%20design%20project." target="_blank" rel="noopener noreferrer">Contact on WhatsApp</a><a class="btn btn-outline" href="https://joedean-hub.github.io/Luxaim-Digital/" target="_blank" rel="noopener noreferrer">View portfolio</a></div></article>
-<article class="founder-card"><p class="listing-type">Digital Services · Digital Marketing</p><h3>Joseph Lucky Timothy</h3><p class="provider">Digital Marketing & Online Visibility</p><p class="description">Digital presence support for businesses, including content and promotional creative planning, social media support, basic SEO guidance and practical ways to help customers discover a brand online.</p><div class="listing-meta"><span>📍 Kaduna, Nigeria · Remote projects considered</span><span>Portfolio: joedean-hub.github.io/Luxaim-Digital</span><span>Self-submitted founding listing · Details subject to review</span></div><div class="listing-actions"><a class="btn btn-primary" href="https://wa.me/2349038784873?text=Hello%2C%20I%20found%20your%20digital%20marketing%20listing%20on%20Timuverse.%20I%27d%20like%20to%20discuss%20support%20for%20my%20business." target="_blank" rel="noopener noreferrer">Contact on WhatsApp</a><a class="btn btn-outline" href="https://x.com/luxaimdigital" target="_blank" rel="noopener noreferrer">Follow on X</a></div></article>
-<article class="founder-card" data-keywords="Luxaim Digital digital studio digital agency web development website design web apps mobile apps UI UX graphic design branding logo design WordPress SEO search engine optimisation website maintenance digital marketing project management Nigeria Kaduna Abuja">
+<section class="section founder-listings" id="founding-listings"><div class="container"><div class="section-head"><p class="label">OUR FIRST PROFESSIONAL LISTINGS</p><h2>Starting with the people <span class="accent">building the connection.</span></h2><p>Meet the first independent professionals and digital businesses joining Timuverse. Each listing is organised around the services people may be searching for.</p></div><div class="listing-search"><label class="field full" for="founderSearch">Search all available listings<input id="founderSearch" type="search" placeholder="Try web developer, website design, mechanic, nail technician..." autocomplete="off"></label><div class="directory-filters"><label class="field">State<select id="listingStateFilter"><option value="">All states</option><option value="Kaduna">Kaduna</option></select></label><label class="field">LGA<select id="listingLgaFilter"><option value="">All LGAs</option><option>Birnin Gwari</option><option>Chikun</option><option>Giwa</option><option>Igabi</option><option>Ikara</option><option>Jaba</option><option>Jema’a</option><option>Kachia</option><option>Kaduna North</option><option>Kaduna South</option><option>Kagarko</option><option>Kajuru</option><option>Kaura</option><option>Kauru</option><option>Kubau</option><option>Kudan</option><option>Lere</option><option>Makarfi</option><option>Sabon Gari</option><option>Sanga</option><option>Soba</option><option>Zangon Kataf</option><option>Zaria</option></select></label><label class="field">Sort results<select id="listingSort"><option value="location-name">Location, then A–Z</option><option value="name">Name A–Z</option></select></label></div><p id="founderSearchStatus" class="founder-note" aria-live="polite">Browse all available founding listings. Results are grouped by location and then sorted alphabetically.</p><p id="directoryEmpty" class="founder-note" hidden>No matching listings yet. Try another keyword or category, or tell us what you need.</p></div><div class="founder-grid" id="founderResults">
+<article class="founder-card" data-category="Technology" data-state="Kaduna" data-keywords="web developer website developer website development web design software developer software engineer full stack full-stack frontend front-end backend back-end programmer coding web application mobile app app development React Node.js PHP JavaScript HTML CSS database developer IT support API developer responsive website e-commerce website website maintenance UI UX developer digital solutions"><p class="listing-type">Technology · Web & App Development</p><h3>Joseph Lucky Timothy</h3><p class="provider">Full-Stack Developer & Digital Creative</p><p class="description">Builds responsive websites, web applications and digital solutions for businesses and individuals. Services include front-end and back-end development, UI/UX design, database-backed solutions, website maintenance and digital project support.</p><div class="listing-meta"><span>📍 Kaduna, Nigeria · Remote projects considered</span><span>Portfolio: joedean-hub.github.io/Luxaim-Digital</span><span>Self-submitted founding listing · Details subject to review</span></div><div class="listing-actions"><a class="btn btn-primary" href="https://wa.me/2349038784873?text=Hello%2C%20I%20found%20your%20developer%20listing%20on%20Timuverse.%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer">Contact on WhatsApp</a><a class="btn btn-outline" href="https://joedean-hub.github.io/Luxaim-Digital/" target="_blank" rel="noopener noreferrer">View portfolio</a></div></article>
+<article class="founder-card" data-category="Events & Creativity" data-state="Kaduna" data-keywords="graphic designer graphic design logo design branding brand identity visual identity UI UX designer user interface user experience social media design flyer poster banner business card creative designer illustrator digital design"><p class="listing-type">Creative Services · Graphic Design</p><h3>Joseph Lucky Timothy</h3><p class="provider">Graphic Design, UI/UX & Brand Identity</p><p class="description">Creative design for business and promotional materials, social media graphics, logo and visual identity development, brand assets and user-interface design support.</p><div class="listing-meta"><span>📍 Kaduna, Nigeria · Remote projects considered</span><span>Portfolio: joedean-hub.github.io/Luxaim-Digital</span><span>Self-submitted founding listing · Details subject to review</span></div><div class="listing-actions"><a class="btn btn-primary" href="https://wa.me/2349038784873?text=Hello%2C%20I%20found%20your%20graphic%20design%20listing%20on%20Timuverse.%20I%27d%20like%20to%20discuss%20a%20design%20project." target="_blank" rel="noopener noreferrer">Contact on WhatsApp</a><a class="btn btn-outline" href="https://joedean-hub.github.io/Luxaim-Digital/" target="_blank" rel="noopener noreferrer">View portfolio</a></div></article>
+<article class="founder-card" data-category="Professional Services" data-state="Kaduna" data-keywords="digital marketing social media marketing SEO search engine optimisation online visibility content marketing digital strategy social media manager business promotion online advertising marketing consultant"><p class="listing-type">Digital Services · Digital Marketing</p><h3>Joseph Lucky Timothy</h3><p class="provider">Digital Marketing & Online Visibility</p><p class="description">Digital presence support for businesses, including content and promotional creative planning, social media support, basic SEO guidance and practical ways to help customers discover a brand online.</p><div class="listing-meta"><span>📍 Kaduna, Nigeria · Remote projects considered</span><span>Portfolio: joedean-hub.github.io/Luxaim-Digital</span><span>Self-submitted founding listing · Details subject to review</span></div><div class="listing-actions"><a class="btn btn-primary" href="https://wa.me/2349038784873?text=Hello%2C%20I%20found%20your%20digital%20marketing%20listing%20on%20Timuverse.%20I%27d%20like%20to%20discuss%20support%20for%20my%20business." target="_blank" rel="noopener noreferrer">Contact on WhatsApp</a><a class="btn btn-outline" href="https://x.com/luxaimdigital" target="_blank" rel="noopener noreferrer">Follow on X</a></div></article>
+<article class="founder-card" data-category="Technology" data-state="Kaduna" data-keywords="digital studio digital agency web development website design web apps mobile apps UI UX graphic design branding logo design WordPress SEO search engine optimisation website maintenance digital marketing project management Nigeria Kaduna Abuja">
 <p class="listing-type">Digital Studio · Technology & Creative Services</p>
 <h3>Luxaim Digital</h3>
 <p class="provider">Independent Digital Studio</p>
@@ -323,24 +323,66 @@ locationButton.addEventListener('click',()=>{
 
 const states=['Abia','Adamawa','Akwa Ibom','Anambra','Bauchi','Bayelsa','Benue','Borno','Cross River','Delta','Ebonyi','Edo','Ekiti','Enugu','Gombe','Imo','Jigawa','Kaduna','Kano','Katsina','Kebbi','Kogi','Kwara','Lagos','Nasarawa','Niger','Ogun','Ondo','Osun','Oyo','Plateau','Rivers','Sokoto','Taraba','Yobe','Zamfara','Abuja (FCT)'];document.querySelectorAll('.state').forEach(s=>states.forEach(v=>{const o=document.createElement('option');o.value=v;o.textContent=v;s.appendChild(o)}));
 
-/* Search the current founding professional listings. This is a small static directory search, not a live database. */
+/* Unified founding-listing discovery: keyword, category and location filters. */
 const founderSearch=document.getElementById('founderSearch');
 const founderSearchStatus=document.getElementById('founderSearchStatus');
-const founderCards=[...document.querySelectorAll('#founding-listings .founder-card')];
-if(founderSearch){
-  founderSearch.addEventListener('input',()=>{
-    const q=founderSearch.value.trim().toLocaleLowerCase();
-    let count=0;
-    founderCards.forEach(card=>{
-      const match=!q||(card.innerText+' '+(card.dataset.keywords||'')).toLocaleLowerCase().includes(q);
-      card.hidden=!match;
-      if(match) count++;
-    });
-    founderSearchStatus.textContent=q
-      ? count+' professional service listing'+(count===1?'':'s')+' found. These are current founding listings; more providers will be added as details are collected.'
-      : 'Search the current founding service listings below.';
+const founderGrid=document.getElementById('founderResults');
+const founderCards=[...document.querySelectorAll('#founderResults .founder-card')];
+const listingStateFilter=document.getElementById('listingStateFilter');
+const listingLgaFilter=document.getElementById('listingLgaFilter');
+const listingSort=document.getElementById('listingSort');
+const directoryEmpty=document.getElementById('directoryEmpty');
+let selectedListingCategory='';
+function normaliseSearch(value){
+  return String(value||'').toLocaleLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+}
+function sortDirectoryCards(cards){
+  const mode=listingSort?.value||'location-name';
+  return cards.sort((a,b)=>{
+    const text=(el,selector)=>el.querySelector(selector)?.textContent?.trim()||'';
+    if(mode==='location-name'){
+      const locationA=[a.dataset.state,a.dataset.lga,a.dataset.area].join(' ');
+      const locationB=[b.dataset.state,b.dataset.lga,b.dataset.area].join(' ');
+      const locationCompare=locationA.localeCompare(locationB,undefined,{sensitivity:'base'});
+      if(locationCompare) return locationCompare;
+    }
+    const nameCompare=text(a,'h3').localeCompare(text(b,'h3'),undefined,{sensitivity:'base'});
+    return nameCompare||text(a,'.provider').localeCompare(text(b,'.provider'),undefined,{sensitivity:'base'});
   });
 }
+function filterFounderListings(){
+  if(!founderGrid) return;
+  const query=normaliseSearch(founderSearch?.value||'');
+  const terms=query.split(/\\s+/).filter(Boolean);
+  const state=listingStateFilter?.value||'';
+  const lga=listingLgaFilter?.value||'';
+  let visible=0;
+  const matches=[];
+  founderCards.forEach(card=>{
+    const haystack=normaliseSearch([card.innerText,card.dataset.keywords,card.dataset.category,card.dataset.state,card.dataset.lga,card.dataset.area].join(' '));
+    const keywordMatch=terms.every(term=>haystack.includes(term));
+    const categoryMatch=!selectedListingCategory||card.dataset.category===selectedListingCategory;
+    const stateMatch=!state||card.dataset.state===state;
+    const lgaMatch=!lga||card.dataset.lga===lga;
+    const match=keywordMatch&&categoryMatch&&stateMatch&&lgaMatch;
+    card.hidden=!match;
+    if(match){visible++;matches.push(card);}
+  });
+  sortDirectoryCards(matches).forEach(card=>founderGrid.appendChild(card));
+  if(directoryEmpty) directoryEmpty.hidden=visible!==0;
+  if(founderSearchStatus){
+    const filters=[selectedListingCategory,state,lga].filter(Boolean);
+    founderSearchStatus.textContent=visible+' matching listing'+(visible===1?'':'s')+
+      (query?' for “'+founderSearch.value.trim()+'”':'')+
+      (filters.length?' · '+filters.join(' · '):'')+
+      '. Results are sorted by location, then alphabetically.';
+  }
+}
+[founderSearch,listingStateFilter,listingLgaFilter,listingSort].forEach(control=>{
+  control?.addEventListener('input',filterFounderListings);
+  control?.addEventListener('change',filterFounderListings);
+});
+filterFounderListings();
 
 /* Search the available Timuverse categories. This filters category guides only; it does not claim to search a live business database. */
 const categorySearch=document.getElementById('categorySearch');
@@ -353,31 +395,46 @@ categoryEmpty.hidden=true;
 categoryEmpty.innerHTML='<strong>No category found for that search.</strong>Tell us what you need and we will review your request.<a href="#requestForm">Make a request →</a>';
 document.getElementById('timuCategoryGrid').appendChild(categoryEmpty);
 function filterTimuCategories(){
-  const query=categorySearch.value.trim().toLocaleLowerCase();
+  const query=normaliseSearch(categorySearch.value);
   let visible=0;
   categoryCards.forEach(card=>{
-    const searchable=(card.innerText+' '+(card.dataset.search||'')).toLocaleLowerCase();
-    const match=!query||searchable.includes(query);
+    const searchable=normaliseSearch((card.innerText+' '+(card.dataset.search||'')));
+    const match=!query||query.split(/\\s+/).every(term=>searchable.includes(term));
     card.hidden=!match;
     if(match) visible++;
   });
   categoryEmpty.hidden=visible!==0;
   clearCategorySearch.hidden=!query;
-  categorySearchStatus.textContent=query
-    ? visible+' categor'+(visible===1?'y':'ies')+' found. Search covers category names and descriptions; individual business listings are still being onboarded.'
-    : 'Search category names and descriptions. Individual business listings are still being onboarded.';
+  if(categorySearchStatus) categorySearchStatus.textContent=query
+    ? visible+' matching categor'+(visible===1?'y':'ies')+' guide'+(visible===1?'':'s')+'. Matching published listings appear in the directory below.'
+    : 'Search categories or services. Matching listings appear in the directory below.';
+  if(founderSearch){
+    founderSearch.value=categorySearch.value;
+    selectedListingCategory='';
+    filterFounderListings();
+  }
 }
 categorySearch.addEventListener('input',filterTimuCategories);
 clearCategorySearch.addEventListener('click',()=>{categorySearch.value='';filterTimuCategories();categorySearch.focus();});
 
-/* Category cards guide visitors into the working request form. */
+/* Category cards filter the actual listing results and keep the request form available. */
 document.querySelectorAll('.category-link').forEach(card=>{
   card.addEventListener('click',()=>{
-    const form=document.getElementById('requestForm');
-    const what=form.querySelector('[name="What are you looking for"]');
-    const category=form.querySelector('[name="Category"]');
-    if(what) what.value=card.dataset.search||'';
-    if(category) category.value=card.dataset.category||'Other';
+    const category=card.dataset.listingCategory||'';
+    if(category){
+      selectedListingCategory=category;
+      if(founderSearch) founderSearch.value='';
+      if(categorySearch) categorySearch.value='';
+      filterTimuCategories();
+      filterFounderListings();
+      document.getElementById('founding-listings')?.scrollIntoView({behavior:'smooth',block:'start'});
+    } else {
+      const form=document.getElementById('requestForm');
+      const what=form?.querySelector('[name="What are you looking for"]');
+      const categoryField=form?.querySelector('[name="Category"]');
+      if(what) what.value=card.dataset.search||'';
+      if(categoryField) categoryField.value=card.dataset.category||'Other';
+    }
   });
 });
 
