@@ -596,6 +596,9 @@ discoveryForm.addEventListener('submit',event=>{
   closeDiscovery();
   document.getElementById('founding-listings').scrollIntoView({behavior:'smooth',block:'start'});
 });
+
+
+const states=['Abia','Adamawa','Akwa Ibom','Anambra','Bauchi','Bayelsa','Benue','Borno','Cross River','Delta','Ebonyi','Edo','Ekiti','Enugu','Gombe','Imo','Jigawa','Kaduna','Kano','Katsina','Kebbi','Kogi','Kwara','Lagos','Nasarawa','Niger','Ogun','Ondo','Osun','Oyo','Plateau','Rivers','Sokoto','Taraba','Yobe','Zamfara','Abuja (FCT)'];document.querySelectorAll('.state').forEach(s=>states.forEach(v=>{const o=document.createElement('option');
 try{
   const previous=localStorage.getItem(discoveryStorageKey);
   if(previous&&previous!=='skipped'){
@@ -607,8 +610,7 @@ try{
   }
   if(!previous)openDiscovery();
 }catch(error){openDiscovery();}
-
-const states=['Abia','Adamawa','Akwa Ibom','Anambra','Bauchi','Bayelsa','Benue','Borno','Cross River','Delta','Ebonyi','Edo','Ekiti','Enugu','Gombe','Imo','Jigawa','Kaduna','Kano','Katsina','Kebbi','Kogi','Kwara','Lagos','Nasarawa','Niger','Ogun','Ondo','Osun','Oyo','Plateau','Rivers','Sokoto','Taraba','Yobe','Zamfara','Abuja (FCT)'];document.querySelectorAll('.state').forEach(s=>states.forEach(v=>{const o=document.createElement('option');o.value=v;o.textContent=v;s.appendChild(o)}));
+o.value=v;o.textContent=v;s.appendChild(o)}));
 
 
 /* Keep only one profile expanded at a time for a calmer directory experience. */
