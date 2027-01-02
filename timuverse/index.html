@@ -576,6 +576,7 @@ discoveryForm.addEventListener('submit',event=>{
   ensureFilterOption(listingStateFilter,state);
   if(lga) ensureFilterOption(listingLgaFilter,lga);
   else listingLgaFilter.value='';
+  selectedDiscoveryArea=discoveryArea.value.trim();
   founderSearch.value='';
   selectedListingCategory='';
   if(interest==='services') selectedListingCategory='Professional Services';
@@ -605,7 +606,7 @@ try{
     const saved=JSON.parse(previous);
     if(saved.state)discoveryState.value=saved.state;
     if(saved.lga)discoveryLga.value=saved.lga;
-    if(saved.area)discoveryArea.value=saved.area;
+    if(saved.area){discoveryArea.value=saved.area;selectedDiscoveryArea=saved.area;}
     if(saved.interest){const radio=discoveryForm.querySelector('input[name="discoveryInterest"][value="'+saved.interest+'"]');if(radio)radio.checked=true;}
   }
   if(!previous)openDiscovery();
@@ -633,6 +634,7 @@ const listingLgaFilter=document.getElementById('listingLgaFilter');
 const listingSort=document.getElementById('listingSort');
 const directoryEmpty=document.getElementById('directoryEmpty');
 let selectedListingCategory='';
+let selectedDiscoveryArea='';
 function normaliseSearch(value){
   return String(value||'').toLocaleLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
 }
@@ -656,6 +658,7 @@ function filterFounderListings(){
   const terms=query.split(/\\s+/).filter(Boolean);
   const state=listingStateFilter?.value||'';
   const lga=listingLgaFilter?.value||'';
+  const areaMatchForCard=card=>!selectedDiscoveryArea||normaliseSearch(card.dataset.area||'').includes(normaliseSearch(selectedDiscoveryArea));
   let visible=0;
   const matches=[];
   founderCards.forEach(card=>{
@@ -665,12 +668,13 @@ function filterFounderListings(){
     const categoryMatch=!selectedListingCategory||categories.includes(selectedListingCategory);
     const stateMatch=!state||card.dataset.state===state;
     const lgaMatch=!lga||card.dataset.lga===lga;
+    const areaMatch=areaMatchForCard(card);
     // Keep the directory intentionally quiet on first load: show only the
     // founder profile until a visitor actively searches or applies a filter.
-    const hasActiveSearch=Boolean(query||selectedListingCategory||state||lga);
+    const hasActiveSearch=Boolean(query||selectedListingCategory||state||lga||selectedDiscoveryArea);
     const isFounder=card.querySelector('h3')?.textContent?.trim()==='Joseph Lucky Timothy';
     const match=hasActiveSearch
-      ? keywordMatch&&categoryMatch&&stateMatch&&lgaMatch
+      ? keywordMatch&&categoryMatch&&stateMatch&&lgaMatch&&areaMatch
       : isFounder;
     card.hidden=!match;
     if(match){visible++;matches.push(card);}
@@ -678,7 +682,7 @@ function filterFounderListings(){
   sortDirectoryCards(matches).forEach(card=>founderGrid.appendChild(card));
   if(directoryEmpty) directoryEmpty.hidden=visible!==0;
   if(founderSearchStatus){
-    const filters=[selectedListingCategory,state,lga].filter(Boolean);
+    const filters=[selectedListingCategory,state,lga,selectedDiscoveryArea].filter(Boolean);
     founderSearchStatus.textContent=hasActiveSearch
       ? visible+' matching listing'+(visible===1?'':'s')+
         (query?' for “'+founderSearch.value.trim()+'”':'')+
