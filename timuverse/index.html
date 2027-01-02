@@ -538,7 +538,13 @@ function filterFounderListings(){
     const categoryMatch=!selectedListingCategory||categories.includes(selectedListingCategory);
     const stateMatch=!state||card.dataset.state===state;
     const lgaMatch=!lga||card.dataset.lga===lga;
-    const match=keywordMatch&&categoryMatch&&stateMatch&&lgaMatch;
+    // Keep the directory intentionally quiet on first load: show only the
+    // founder profile until a visitor actively searches or applies a filter.
+    const hasActiveSearch=Boolean(query||selectedListingCategory||state||lga);
+    const isFounder=card.querySelector('h3')?.textContent?.trim()==='Joseph Lucky Timothy';
+    const match=hasActiveSearch
+      ? keywordMatch&&categoryMatch&&stateMatch&&lgaMatch
+      : isFounder;
     card.hidden=!match;
     if(match){visible++;matches.push(card);}
   });
@@ -546,10 +552,12 @@ function filterFounderListings(){
   if(directoryEmpty) directoryEmpty.hidden=visible!==0;
   if(founderSearchStatus){
     const filters=[selectedListingCategory,state,lga].filter(Boolean);
-    founderSearchStatus.textContent=visible+' matching listing'+(visible===1?'':'s')+
-      (query?' for “'+founderSearch.value.trim()+'”':'')+
-      (filters.length?' · '+filters.join(' · '):'')+
-      '. Results are sorted by location, then alphabetically.';
+    founderSearchStatus.textContent=hasActiveSearch
+      ? visible+' matching listing'+(visible===1?'':'s')+
+        (query?' for “'+founderSearch.value.trim()+'”':'')+
+        (filters.length?' · '+filters.join(' · '):'')+
+        '. Results are sorted by location, then alphabetically.'
+      : 'Search by name, service, product or location to discover more listings.';
   }
 }
 [founderSearch,listingStateFilter,listingLgaFilter,listingSort].forEach(control=>{
