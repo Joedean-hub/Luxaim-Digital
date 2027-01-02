@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#24163D">
-<meta name="description" content="Timuverse is a business and service discovery platform by Luxaim Digital, starting in Kaduna, Nigeria. Discover local businesses, products, services and professionals, or request help finding what you need.">
+<meta name="description" content="Timuverse is an international discovery, connection and community platform by Luxaim Digital. Discover businesses, services, professionals, opportunities and communities wherever Timuverse operates.">
 <title>Timuverse — Your World, Within Reach</title>
 <meta name="color-scheme" content="light">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -481,7 +481,7 @@ header .menu i,header .menu svg{width:21px;height:21px}
     <button class="discovery-close" id="closeDiscovery" type="button" aria-label="Close location preferences"><i data-lucide="x"></i></button>
     <p class="label">WELCOME TO TIMUVERSE</p>
     <h2 id="discoveryTitle">Let’s find what you need.</h2>
-    <p id="discoveryDescription" class="discovery-intro">Timuverse is built for Nigeria. Confirm your location so we can recommend relevant businesses, services, professionals and opportunities nearby.</p>
+    <p id="discoveryDescription" class="discovery-intro">Timuverse is built to connect people and useful opportunities across the world. Confirm your location so we can recommend relevant businesses, services, professionals and opportunities nearby.</p>
     <div class="discovery-location">
       <div><strong>Your area</strong><p>Use your device location for an approximate area lookup, or enter an area yourself. Location lookup uses OpenStreetMap; your precise coordinates are never displayed publicly.</p></div>
       <button class="btn btn-outline" id="useDiscoveryLocation" type="button"><i data-lucide="map-pin"></i> Use my location</button>
@@ -503,7 +503,7 @@ header .menu i,header .menu svg{width:21px;height:21px}
     </form>
   </section>
 </div>
-<section class="section" id="discover"><div class="container"><div class="section-head"><p class="label">A LITTLE BIT OF EVERYTHING</p><h2>A clearer way to discover <span class="accent">what your world has to offer.</span></h2><p>Timuverse is NG-only: built for Nigerian customers and Nigerian businesses. We welcome registered companies, informal traders, home businesses, market sellers, online vendors, artisans, freelancers and independent professionals. Our launch focus is Kaduna, with coverage expanding as local listings are reviewed.</p></div><div class="timu-search" role="search" aria-label="Search Timuverse categories">
+<section class="section" id="discover"><div class="container"><div class="section-head"><p class="label">A LITTLE BIT OF EVERYTHING</p><h2>A clearer way to discover <span class="accent">what your world has to offer.</span></h2><p>Timuverse is an international platform designed for people, businesses and professionals everywhere. We welcome registered companies, informal traders, home businesses, market sellers, online vendors, artisans, freelancers and independent professionals. Our first local launch is in Kaduna, Nigeria, while the platform is being built for expansion into more countries and markets.</p></div><div class="timu-search" role="search" aria-label="Search Timuverse categories">
   <label class="timu-search-label" for="categorySearch">SEARCH TIMUVERSE</label>
   <div class="timu-search-field">
     <i data-lucide="search" aria-hidden="true"></i>
@@ -565,7 +565,7 @@ header .menu i,header .menu svg{width:21px;height:21px}
 </div><p class="founder-note">The first three listings are separate professional service listings belonging to Joseph Lucky Timothy. Luxaim Digital is shown separately as an independent digital studio. These are self-submitted founding listings and do not represent third-party verification or endorsement. Please discuss project scope, timelines and fees directly before engaging. Timuverse identifies them as founding listings; this does not represent third-party verification or an endorsement. Please discuss project scope, timelines and fees directly before engaging.</p></div></section>
 
 <section class="section" id="ecosystem"><div class="container"><div class="section-head"><p class="label">ONE CONNECTED NIGERIAN ECOSYSTEM</p><h2>More than discovery. <span class="accent">A place to get things done.</span></h2><p>From the first search to the final connection, Timuverse is being built to serve everyday people and the businesses that keep Nigerian communities moving.</p></div><div class="ecosystem-grid">
-<article class="ecosystem-card"><span class="icon"><i data-lucide="search"></i></span><h3>Discover</h3><p>Find businesses, products, services, professionals, property, events and opportunities across Nigeria.</p></article>
+<article class="ecosystem-card"><span class="icon"><i data-lucide="search"></i></span><h3>Discover</h3><p>Find businesses, products, services, professionals, property, events and opportunities across supported locations.</p></article>
 <article class="ecosystem-card"><span class="icon"><i data-lucide="handshake"></i></span><h3>Resolve</h3><p>Describe what you need, receive relevant provider responses and compare quotations before making contact.</p></article>
 <article class="ecosystem-card"><span class="icon"><i data-lucide="shield-check"></i></span><h3>Trust</h3><p>Clear verification levels, accurate details, genuine feedback and reporting. A badge will never be sold as proof of quality.</p></article>
 <article class="ecosystem-card"><span class="icon"><i data-lucide="store"></i></span><h3>Business</h3><p>Help shops, informal traders, home businesses and professionals present what they offer and manage enquiries.</p></article>
@@ -712,7 +712,7 @@ document.getElementById('useDiscoveryLocation').addEventListener('click',()=>{
       if(response.ok){
         const place=await response.json();const a=place.address||{};
         if((a.country_code||'').toLowerCase()!=='ng'){
-          discoveryLocationStatus.textContent='Timuverse currently serves Nigeria only. Please choose a Nigerian state manually.';
+          discoveryLocationStatus.textContent='Location-based recommendations are currently being piloted in Nigeria. Please choose a supported location manually.';
           button.disabled=false;return;
         }
         const stateMap={'Federal Capital Territory':'Abuja (FCT)'};
