@@ -696,6 +696,23 @@ function filterFounderListings(){
   control?.addEventListener('change',filterFounderListings);
 });
 filterFounderListings();
+try{
+  const savedRaw=localStorage.getItem(discoveryStorageKey);
+  if(savedRaw&&savedRaw!=='skipped'){
+    const saved=JSON.parse(savedRaw);
+    if(saved.state)ensureFilterOption(listingStateFilter,saved.state);
+    if(saved.lga)ensureFilterOption(listingLgaFilter,saved.lga);
+    selectedDiscoveryArea=saved.area||'';
+    selectedListingCategory=(saved.interest==='services'||saved.interest==='professionals')?'Professional Services':'';
+    filterFounderListings();
+    if(saved.interest==='professionals'){
+      founderCards.forEach(card=>{
+        const cats=(card.dataset.category||'').split('|').map(value=>value.trim());
+        if(!cats.includes('Professional Services')&&!cats.includes('Events & Creativity'))card.hidden=true;
+      });
+    }
+  }
+}catch(error){}
 
 /* Search the available Timuverse categories. This filters category guides only; it does not claim to search a live business database. */
 const categorySearch=document.getElementById('categorySearch');
